@@ -23,6 +23,10 @@
         --ctrl-h: clamp(28px, calc(var(--s) / 12), 48px);
       }
     }
+  *{
+     overflow-wrap: break-word;
+     margin:0;
+  }
   html, body, * {
   -webkit-tap-highlight-color: transparent;
   }
@@ -41,15 +45,11 @@
     }
   
 
-    *{
-     overflow-wrap: break-word;
-    }
+    
     pre{
       white-space: pre-wrap;
       max-width: 100vw;
       overflow-wrap: anywhere;
-      line-height: 2.1;
-      text-underline-offset: calc(0.4 * var(--fontsize));
      }
     h1{
      color: #D55E00;
@@ -161,17 +161,14 @@
 .stopsection {
   position: relative;
   overflow: visible;               /* pre에서 잘리지 않게 */
+  font-weight: 1000;
   animation: none !important;
   text-align: right;
   opacity: 1;
   font-size: calc(1.3 * var(--fontsize));
-  letter-spacing: 0.12em;
   -webkit-text-stroke: 0;
-
   background: none;
   border: none;
-  padding-top: 0.1em;
-  margin-top: 0.7em;
 }
 
 /* 선 */
@@ -205,20 +202,22 @@
           mask-image: linear-gradient(to right, transparent 0%, #000 55%, #000 100%);
   pointer-events: none;
 }
- summary {
+ .bigsection {
   position: relative;
   isolation: isolate;   /* ::before의 z-index:-1을 summary 안에 가둠 */
   cursor: pointer;
   font-size: calc(1.618 * var(--fontsize));
-  font-weight: 600;
+  font-weight: 1000;
   font-style: italic;
   letter-spacing: 0.01em;
   padding-bottom: 0.1em;
   /* background-image 없음 ← 두꺼운 밴드는 ::before로 옮김 */
+  list-style: none;
+  cursor: pointer;
 }
 
 /* 두꺼운 형광펜 밴드 — 오른쪽으로 흐려짐 */
-summary::before {
+.bigsection::before {
   content: '';
   position: absolute;
   left: 0;
@@ -241,7 +240,7 @@ summary::before {
 }
 
 /* 얇은 밑줄 — 오른쪽으로 흐려짐 */
-summary::after {
+.bigsection::after {
   content: '';
   position: absolute;
   left: 0;
@@ -253,6 +252,7 @@ summary::after {
     #56B4E9 40%,
     rgba(86, 180, 233, 0) 100%);
   pointer-events: none;
+ 
 }
   /* 1) 닫힌 상태에서는 ::before(형광밴드) / ::after(밑줄) 그라데이션 제거 */
 details:not([open]) > summary::before,
@@ -278,6 +278,11 @@ details:not([open]) > summary {
      top:0px;
      z-index: 9999; 
     }
+  .preticsection {
+   font-size: calc(1.2 * var(--fontsize));
+   list-style: none;
+   cursor: pointer;
+  }
 
   .discord-btn {
    height: auto !important;
@@ -294,7 +299,7 @@ details:not([open]) > summary {
   color: #000000 !important;
   border: none;
   border-radius: 6px;
-  font-size: var(--fontsize);;
+  font-size: var(--fontsize); 
   font-weight: 1000;
   cursor: pointer;
   font-family: sans-serif;
@@ -367,6 +372,11 @@ details:not([open]) > summary {
   animation: none !important;
   color: inherit !important;
 }
+  p{
+   height: var(--fontsize);
+  }
+
+
  </style>
 
 </head>
@@ -690,202 +700,192 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
  
  </pre>
  <details open>
-  <summary> overview</summary>
-  <pre>- this document explain EASY DEMOCRATIC NEUTRAL SUPERIOR IAL called samin. this language is made by introvert who are OCD patient so i might noticed all problem that you will can notice. the all problem might be already fixed or will be fixed or objectly be not problem. this document and language is beta version. i made this IAL cuz i reject all other IAL.<pre class="stopsection">▲ overview</pre></pre>
+  <summary class="bigsection">overview</summary>
+  <p></p>
+  <pre>- this document explain EASY DEMOCRATIC NEUTRAL SUPERIOR IAL called samin. this language is made by introvert who are OCD patient so i might noticed all problem that you will can notice. the all problem might be already fixed or will be fixed or objectly be not problem. this document and language is beta version. i made this IAL cuz i reject all other IAL.</pre>
+  <p></p>
+   <pre class="stopsection">▲ overview</pre>
  </details>
  <details open>
-  <summary>how to support</summary>
-  <pre></pre>
+  <summary class="bigsection">how to support</summary>
+  <pre>
+  </pre>
   <button  class="discord-btn" onclick="window.open('https://discord.gg/A7B4983VQq', '_blank')">- button for join discord for feedback or etc</button>
-  <pre></pre>
+  <pre>
+  </pre>
   <button class="paypal-btn" onclick="window.open('https://paypal.me/sangminjeong544', '_blank')">- button for donate using paypal
   </button>
+  <p></p>
   <pre>- if you are korean.. 토스뱅크 1001-5397-0116(for donate)
-- we receiving money in exchange for advertisements to grow this language. The price is $1 per two months.(the Price can increase due to demand.)</pre><pre class="stopsection">▲ how to support</pre>
+- we receiving money in exchange for advertisements to grow this language. The price is $1 per two months.(the Price can increase due to demand.)</pre>
+  <p></p>
+  <pre class="stopsection">▲ how to support</pre>
  </details>
 
  <details open>
-  <summary> table of content</summary>
-  <pre>- overview. 
-- how to support. 
-- table of content.(here) 
-- persuading to learn samin. 
-- lesson. 
--- before we begin. 
+  <summary class="bigsection"> table of content</summary>
+<p></p>
+  <pre>- overview.
+- how to support.
+- table of content.(here)
+- persuading to learn samin.
+- lesson.
+-- before we begin.
 -- alphabet.
--- pronunciation. 
--- word formation rule. 
---- word length rule. 
---- The priority order of parts of speech to assign during word formation. 
---- suffix. 
----- suffix that can be freely used. 
----- suffixes that must be allowed to be used. 
----- how to change suffix into noun.
---- compound word. 
---- antonym. 
---- translating a word. 
--- capital letter rule. 
+-- pronunciation.
+-- word formation rule.
+--- The priority order of parts of speech to assign during word formation.
+--- how to change suffix into noun.
+--- compound word.
+--- antonym.
+--- translating a word.
+-- capital letter rule.
 -- grammar. 
---- part of speech. 
----- situation that a part of speech is changed. 
----- all the omissions. 
----- how to change word order. 
---- question. 
---- command. 
---- logic. 
---- noun phrase. 
--- relative pronoun and infinitive and gerund. 
---- subject relative pronoun. 
---- object relative pronoun. 
--- smoethimg that most language dont have using inferior. 
+-- question.
+-- command.
+-- noun phrase.
+-- relative pronoun and infinitive and gerund.
+-- something that most language dont have using inferior.
 --- spliting a meaning. 
---- marking a string.  
+--- tying a meaning. 
+--- marking a string.
 -- article. 
+-- example sentences. 
 -- tips. 
--- example setences. 
--- caution. 
+-- caution.
 - other site.
--- dictionary.
-- why other IAL must not be IAL. 
-- ☆ ~~《《 complaint resolution 》》~~ ☆. 
--- about the pronunciation. 
--- why perfectly logical IAL is impossible. 
---- how samin become perfectly logical IAL, if the world want. </pre>
+- why other IAL must not be IAL.
+- ☆ ~~《《 complaint resolution 》》~~ ☆.
+-- about the pronunciation.
+-- why perfectly logical IAL is impossible.
+--- how samin become perfectly logical IAL, if the world want.</pre>
+  <p></p>
   <pre class="stopsection">▲ table of content</pre>
+  </details>
  </details>
 
 <details open>
- <summary> persuading to learn samin</summary>
- <pre> - easy logical consistent perfect than most IAL. 
+ <summary class="bigsection"> persuading to learn samin</summary>
+ <p></p>
+ <pre>- easy logical consistent perfect than most IAL. 
 - no europe centric pronunciation. 
 - using common and neutral vocabually.(europe 52%. asia 50% africa 8% but africa use arabic and europe word lot so maybe 30%. global word 15%. oceania 8% gussed by AI)
 - equal vocabually that respend that its not racist. 
 - easy using consistent. 
 - high expressiveness. 
 - If there is a money profit, we promise to distribute it as follows. the creator = 0%. advertiser or content maker = 80%. developers = 20%. some advanced humans = 0%.(but can be changed freely). someone might think its stupid but i just wanna some diffrent from other IAL cuz its faild. 
-- it gonna have many contents in https://youtube.com/@in_veluil</pre>
+- it gonna have many contents in https://youtu.be/cFE2coNeoRY</pre>
+ <p></p>
  <pre class="stopsection">▲ persuading to learn samin</pre>
 </details>
 <details open>
-<summary> lesson</summary>
+<summary class="bigsection">lesson</summary>
+ <p></p>
  <details open>
-  <summary>- before we begin. </summary>
+  <summary class="bigsection">- before we begin. </summary><p></p>
   <pre>-- I will not cite academic grounds to persuade you because it would make the lecture too long. Do not worry, as most of my arguments are based on academic evidence. This constructed language works like a natural language. You can also help develop it a lot, and you can use it however you like. I will cover things you can figure out by thinking in the example sentence section or the tips section. ill dont use samin or samin words lot cuz it can be changed. you can search words using this. https://fhres126.github.io/w/al_worddictionary.html</pre>
+  <p></p>
   <pre class="stopsection">▲- before we begin</pre>
  </details>
  <details open>
-  <summary>- alphabet. </summary>
+  <summary class="bigsection">- alphabet. </summary>
+  <p></p>
   <pre>-- no f, k, q. only 23 letters.</pre>
+  <p></p>
   <pre class="stopsection">▲- alphabet</pre>
  </details>
  <details open>
-  <summary>- pronunciation</summary>
-  <pre>
+  <summary class="bigsection">- pronunciation</summary>
+  <pre> 
 -- A single character can covers a wide range of pronunciations.(b = /b/, /v/ and etc)
 -- no consonant digraph and diphthong and consonant cluster. You don't need to link the sounds. "bs" = [bɯsɯ], "b-s".. 
 -- s = "s" as in "street" and "spam" not "so" so sya = english sha. swi = english shi.
 -- y can make consonant a strong. "ys" = "s" as in "so". it is NOT PROUNCED if it is ALONE.("hay" = ha) 
 -- x = "ng". if it is in before final consonant, it is empty consonant(ax = ang. anxa = an.a) 
--- r = schwa among vocalized r in many natural language. "u" as in "pronunciation".(like german lang) 
+-- r = schwa among vocalized r in many natural language. "u" as in "pronunciation". 
 -- v = close back unrounded vowel, represented as [ɯ] in the IPA.(v was vowel in latin). 
 -- only b, d, g, l, m, n, x can be used as final consonant. 
 -- samin's "ala" = a.la.
 -- w and y that is in before vowel is vowel. 
--- example sentence:  "People who use Samin will probably understand pronunciation of something better without the international phonetic alphabet than those who use other international auxiliary language so as a result, this language is easier. " -> "pipl hu yuj samin wil plobabvlli rndrlstend plrnrnysieisyrn obv ysrmydix belrl widaud di intrnesyrnrl ypwrnetig alypwrbed den drj hu yuj adrl intrnesyrnrl ogjillirlli lexgwij yso rys r lijrlt diys lexgwij ij ijirl. ". but me and AI didnt know english pronunciation well.</pre><pre class="stopsection">▲- pronunciation</pre>
+-- example sentence:  "People who use Samin will probably understand pronunciation of something better without the international phonetic alphabet than those who use other international auxiliary language so as a result, this language is easier. " -> "pipl hu yuj samin wil plobabvlli rndrlstend plrnrnysieisyrn obv ysrmydix belrl widaud di intrnesyrnrl ypwrnetig alypwrbed den drj hu yuj adrl intrnesyrnrl ogjillirlli lexgwij yso rys r lijrlt diys lexgwij ij ijirl. ". but me and AI didnt know english pronunciation well.
+ </pre><pre class="stopsection">▲- pronunciation</pre>
  </details>
  <details open>
-  <summary>- word formation rule</summary>
+  <summary class="bigsection">- word formation rule</summary>
+  <p></p>
   <details open>
-   <summary>-- basic rule</summary>
+   <summary class="bigsection">-- basic rule</summary><p></p>
    <pre>--- homonyms and synonyms is prohibited. 
 --- word that is used lot must be short for practicality but word that can make conflict and damage and problem dont must be short so word for hate and drug and porn doesnt be short. 
 --- all the word must be easy to pronounce. 
 --- word that include whitespace cant be official word. 
---- the words list must be neutral excluding proper noun. </pre><pre class="stopsection">▲-- basic rule</pre>
+--- the words list must be neutral excluding proper noun. </pre><p></p><pre class="stopsection">▲-- basic rule</pre><p></p>
   </details>
   <details open>
-   <summary>-- The priority order of words to assign during word formation. </summary>
+   <summary class="bigsection">-- The priority order of words to assign during word formation. </summary><p></p>
    <pre>--- there are no enough suffix intendly so there are no suffix that make a noun into conjunction but there are suffix that make conjunction into noun so the developer must make conjunction fitstly. 
 
 ---  -> preposition -> conjunction -> concrete noun -> adjective -> verb -> caustive verb -> passive voice -> abstract noun -> adverb. 
 
---- word for explaining spacetime must be preposition firstly like in, at, under, on, until. </pre><pre class="stopsection">▲-- The priority order of words to assign during word formation</pre>
+--- word for explaining spacetime must be preposition firstly like in, at, under, on, until. </pre><p></p><pre class="stopsection">▲-- The priority order of words to assign during word formation</pre>
   </details>
    
    <details open>
-    <summary>-- how to change a suffix into noun</summary>
-    <pre>
---- if "r" is added before the suffix, it is noun. "r" + -ology = academic(science, math...) as in study or reserch. </pre><pre class="stopsection">▲-- how to change a suffix into noun</pre>
+    <summary class="bigsection">-- how to change a suffix into noun</summary><p></p>
+    <pre>--- if "r" is added before the suffix, it is noun. "r" + -ology = academic(science, math...) as in study or reserch. </pre><p></p><pre class="stopsection">▲-- how to change a suffix into noun</pre>
    </details>
 <details open>
- <summary>-- compound word</summary>
- <pre>
---- [verb] + [noun] = doing something toward the noun so "detect-light" can mean "see". 
+ <summary class="bigsection">-- compound word</summary><p></p>
+ <pre>--- [verb] + [noun] = doing something toward the noun so "detect-light" can mean "see". 
 --- [noun pharse] + [verb] is like following. "sound-enjoy" can mean "song" as "enjoyed song". 
---- the compound word's length can be compressed for utility so "anesthetize-whole-body"(general anesthesia) would can be "an-wh-body". if it is compressed, all the element words's length must be square of two. but the next word's length must be same or manier than previous element word. </pre><pre class="stopsection">▲-- compound word</pre>
+--- the compound word's length can be compressed for utility so "anesthetize-whole-body"(general anesthesia) would can be "an-wh-body". if it is compressed, all the element words's length must be square of two. but the next word's length must be same or manier than previous element word. </pre><p></p><pre class="stopsection">▲-- compound word</pre>
 </details>
   <details open>
-   <summary>-- antonym</summary>
-   <pre> --- the antonym can be made by inverse if the pronunciation of inversed word is easy to disringuish from the inverseless word and the other words. if "love" mean "to love" "evol" would mean "to hate". </pre>
+   <summary class="bigsection">-- antonym</summary>
+   <p></p><pre> --- the antonym can be made by inverse if the pronunciation of inversed word is easy to disringuish from the inverseless word and the other words. if "love" mean "to love" "evol" would mean "to hate". </pre><p></p>
    <pre class="stopsection">▲-- antonym</pre>
-  </details>
+  </details><p></p>
  <pre class="stopsection">▲- word formation rule</pre>
  </details>
  <details open>
-  <summary>- capital letter rule</summary>
-  <pre>
--- the abbreviations start with capital letter. 
--- we defaulty use only lowercase or capital letter. </pre><pre class="stopsection">▲- capital letter rule</pre>
+  <summary class="bigsection">- capital letter rule</summary><p></p>
+  <pre>-- the abbreviations start with capital letter. 
+-- we defaulty use only lowercase or capital letter. </pre><p></p><pre class="stopsection">▲- capital letter rule</pre>
  </details>
  <details open>
-  <summary>- grammar</summary>
+  <summary class="bigsection">- grammar</summary><p></p><pre>--subject -> verb -> object -> preposition -> phrase. 
+-- all word have only one part of speech defaulty.  </pre><p></p>
+  <pre class="stopsection">▲- grammar</pre></details></details>
   <details open>
-   <summary>-- part of speech</summary>
-   <pre>--- all word have only one part of speech except this following situation.</pre>
-   <details open>
-    <summary>--- situation that a part of speech is changed</summary>
-    <pre>---- 1. some adjective can work as adverb.(word quick is) 
----- 2. word "v" can unite words. example sentence : "les v su e clya. al les no ab su cu zi" mean "word like is verb. all word cant like some thing". the united word is defautly noun but if other part of speech full, then it is the part of speech. example sentence : "in IAL, p yo ti mo ZLEI e gut AMA bia laj bya les v su AS ismu c cu te" mean "in IAL, having one PART OF SPEECH is good BUT we must express word love AS noun sometime". </pre>
-    <pre class="stopsection">▲--- situation that a part of speech is changed</pre>
-   </details>
-   <details open>
-    <summary>--- relative pronoun</summary>
-    <pre>
----- p = subject relative pronoun. 
------ you can make a gerund using it cuz "loving me" can mean "something that love me". The preposition after the subject relative pronoun is considered a verb so "g in A" mean "thing that is in A". if it is noun, the be verb can be omitted so "[first noun] g [second noun]" mean "first noun that is second noun". 
----- n = object relative pronoun so you can use it as word for what cuz "what i love" mean "something that i love". The preposition after the object relative pronoun is considered a noun phrase so "n in A love" mean "what something that is in A love". </pre>
-    <pre class="stopsection">▲-- relative pronoun</pre>
-   </details>
-   <pre class="stopsection">▲-- part of speech</pre>
-  </details>
-  <details open>
-   <summary>-- noun phrase</summary>
+   <summary class="bigsection">-- noun phrase</summary>
    <pre>--- only a verb can break noun phrase so "person i see" isnt a noun phrase. and "i the good car" isnt awkard. 
 --- we tend to say more big firstly. </pre><pre class="stopsection">▲-- noun phrase</pre>
-  </details><pre class="stopsection">▲- grammar</pre>
  </details>
  <details open>
-  <summary>- logic</summary>
+  <summary class="bigsection">- logic</summary>
  <pre>
 -- if there are "your name and car" as this language sentence, it is ambigious sentence. if you wanna clarify it you can split some word or comma. "your name and 'A' car" mean "(your name) and car". </pre><pre class="stopsection">▲- logic</pre>
  </details>
+ <details open><summary class="bigsection">- something that most language dont have using inferior</summary>
  <details open>
-  <summary>- splliting a mean</summary>
-  <pre>-- you can tie a meaning. if there are "A and B or C" then its a ambigious so its needed. m [word that will finish it] blahblahblahblah [the word]. so "A and (m 1 B or C 1)" isnt ambigious. </pre><pre class="stopsection">▲- spliting a mean</pre>
+  <summary class="bigsection">-- splliting a mean</summary><p></p>
+  <pre>--- you can tie a meaning. if there are "A and B or C" then its a ambigious so its needed. m [word that will finish it] blahblahblahblah [the word]. so "A and (m 1 B or C 1)" isnt ambigious. </pre><pre class="stopsection">▲-- spliting a mean</pre><p></p>
  </details>
+  <details open>
+   <summary class = "bigsection">-- tying a meaning</summary><p></p><p></p><pre class = "stopsection">▲-- tying a meaning</pre>
+  </details>
  <details open>
-  <summary>- marking string</summary>
-  <pre>
--- you can assert something is string to avoid a misunderstanding. "he say 'i love you'" mean "he say he love you". "he say i love you" mean "he said the speaker love you". (j 1 blahblahblah 1) = "blahblahblah"(string). </pre><pre class="stopsection">▲- marking string</pre>
- </details>
+  <summary class="bigsection">-- marking string</summary><p></p>
+  <pre>--- you can assert something is string to avoid a misunderstanding. "he say 'i love you'" mean "he say he love you". "he say i love you" mean "he said the speaker love you". (j 1 blahblahblah 1) = "blahblahblah"(string). </pre><p></p><pre class="stopsection">▲-- marking string</pre>
+ </details><pre class="stopsection">▲- something that most language dont have using inferior</pre></details>
  <details open>
-  <summary>- article </summary>
+  <summary class="bigsection">- article </summary>
   <pre>
 -- this lang dont have article "the" but there are temonstrative adjective version of article "the". it is "l". 
 -- the users doesnt must explain quantity of something defaulty. article "a" is not neccesarry. word for one can be used instead. </pre><pre class="stopsection">▲- article</pre>
  </details>
 <details open>
- <summary>- caution</summary>
+ <summary class="bigsection">- caution</summary>
  <pre>
 
 -- this lang say family name firstly cuz this lang tend to say bigger thing firstly. car key as example. but we can say name without family name so its not utility problem. 
@@ -898,17 +898,17 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 <pre class="stopsection">▲ lesson</pre>
 </details>
   <details open>
-   <summary>the other site</summary>
+   <summary class="bigsection">the other site</summary>
    <pre>- the dictionary: https://fhres126.github.io/w/al_worddictionary.html</pre>
    <pre class="stopsection">▲ other site</pre>
   </details>
  <details open>
-  <summary> ☆ ~《《 complaint resolution 》》~ ☆.</summary>
+  <summary class="bigsection"> ☆ ~《《 complaint resolution 》》~ ☆.</summary>
   <details open>
-   <summary>- why perfectly logical IAL is impossible.</summary>
+   <summary class="bigsection">- why perfectly logical IAL is impossible.</summary>
    <pre>-- cuz its too difficult and inefficient and there are lieature problem. we can use infix notation to make a language perfect logical but it might must have seperate word for and for noun, and for verb, and for conjunction. </pre>
    <details open>
-    <summary>-- how samin become perfectly logical IAL, if the world want. </summary>
+    <summary class="bigsection">-- how samin become perfectly logical IAL, if the world want. </summary>
     <pre>--- samin can be perfecrly logical IAL if the world want cuz it is already bit logical. we can use infix notation and OVS grammar. and we must defeine a setence into group of noun phrase. it might dont have verb so we must define word for love as something that love the parameter so "i love you" must become this sentence that include only noun pharse "i am something that love you". 
 
 ---- example sentence: "my name is elon musk" -> "(elon musk [word that unite words]) ((name i of) is)". 
