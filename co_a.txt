@@ -37,10 +37,9 @@ a mean adj.
 - -t= -ed.(function/verb only)(german,norway, turk, hungaryan,)
 - bu- = un-. =antonym marker.(china, korea)
 - -ist= -ist.(DoycisaElinisaEnglisaEspanisaFransesaIndonesisaParsisaPilipinasaRusisaTurkisa)
-- -ig =-ical. =-al. =-ic.(hindi, bengol, urdu, uzbek, many european,)
-- -elv = -er .(comparative degree only. eg bigger tool. 지파 언어 형태 IPA이란 페르시아어 -تر /tær/인도아리아 힌디어(문어) -तर /tər/인도아리아 산스크리트 -तर /tɐ.rɐ/헬레닉 그리스어 -τερος /te.ɾos/이탈릭 라틴어 -ter /ter/. europe -er)
+- -sci =-ical. =-al. =-ic =ish.(스와힐리어 (동아프리카): ki- (키-). 러시아어: -ский (스키)폴란드어: -ski (스키)체코어 / 슬로바키아어: -ský (스키)크로아티아어 / 세르비아어: -ski (스키))
 - -jr = -er.(as in lover. china, korea,)
-- -ix= -ing as in i cleaning home.(function/verb only. english, catalunya,)
+- -ya= -ing.(as in i cleaning home..... function/verb only. hausa: yana ~ / tana ~ (yana / tana) zulu / xhosa: ya- / -sa- (ya / sa), turkmen: ~ýar uzbek: ~yap. short is best here.)
 - -st=est .(function/verb only).(english, sweden, norway, dannish, dutch,)
 - -jm = -ism.//european,
 - -il = tool.
@@ -62,6 +61,7 @@ a mean adj.
 - -cul = grand-.(zulu)
 - -six = -cy.(chinese, english, africans, french, spainish, catalunya, galisia, swedish, norway, dannish, icelandic, tok pisin,)
 - [word]-lecx-[suffix] = literature marker.(from Reconquista, cuz sound good, just.)
+
 ▲-suffix that can be freely used
 
 ▼-suffixes that must be allowed to be used
@@ -81,18 +81,18 @@ a mean adj.
 }<- suffix
 
 - je !n,a=zero.(global word. zero sugar)
--- mo !n,a=one.(rusian, vietname, khmer, swahili,)
+-- mo !n,a=one.(vietname, khmer, swahili,)
 -- du !n,a=two.(romance, korea,persian)
 -- cr !n,a=three.(random)
 -- si !n,a=four.(korean, chinese, thai, lao,)
 -- pa !n,a=five.(english, persian, urdu,tajik, marati, gujarat,punjab, singhala, nepal,)(or se? spainish. lu ≈ u)
--- ses !n,a=six.(many european,persian)
+-- ses !n,a=six.(many european,persian, hebrew, )
 -- hit !n,a=seven.(hungary, malagsy, maory, hawai, piji, samoa,)
 -- balu !n,a=eight.(korean, china, gaungdung, malagsy, samoa,hawai, maori)
 -- nai !n,a=nine.(english, hindi, urdu, bengol, nepal, sinhala, german, norway, dannsih, ireland, bislama,)
 -- da !n,a=ten.(SI,)
 --- heg !n,a=hundred.(SI, korean,)
----- cilo !n,a= thousand.(SI,)
+---- cio !n,a= thousand.(SI,)
 
 - dwr = do.
 -- lwe = re.
@@ -178,8 +178,8 @@ time: no.
 - ain !r=eye.(ain /ain/: 아랍어·히브리어·암하라어 4억. 3글자, 셈어 대표. 다만 인두음 /ʕ/는 IAL에서 /a/로 단순화. english eye.)
 -- aiho !r=eyeblid.(eye + shell?)
 - wixc o!v=wink.(global)
-- adol = muscle.(Arabisa Parsisa Turkisa)
-- alupt = abrupt. =sudden. =abruptly. =suddenly.(german, eng, spain, french)
+- muscl = muscle.(very very many european. adil of middle east asian is good but similar pornounce problem)
+- alup = abrupt. =sudden. =abruptly. =suddenly.(german, eng, spain, french)
 - abone = subscribe.(DoycisaEspanisaFransesaIndonesisaParsisaRusisaTurkisa)
 
 }▲ a
@@ -262,7 +262,7 @@ time: no.
 - boja !r=food.(hindi,bengol,urdu)
 -- ajob = poison.(a)
 - bami o!r=invent.(china, korea, vietname, hindi, urdu, bengol, ponjab, maraty)
-- brtn = button.(global word)
+- brtn = button.(global word. youtube gold button, sliver button)
 - bija =visa.(global word)
 - brgrl = burger.(global word)
 - bole o,n!r=want.(DoycisaEnglisaEspanisaFransesaItalisaRusisa)
@@ -276,6 +276,7 @@ IndonesisaSwahilisaTurkisa)
 - binamla = humble. modest.(Banglasa Hindi Karnatakasa Telugusa)
 -- almanib = Arrogant.(a)
 - benci = toilet. 변기.(not room. tool. hausa, japan, korea. many lang no disting)
+- bawe = defend.
 
 }▲b
 
@@ -322,7 +323,7 @@ IndonesisaSwahilisaTurkisa)
 -- mrc o!p1=very.(a)
 --- mrcst !adj=most.(as in im most good person)
 -- mdanu !r=titan.(very + big + human)
---- msan = run.(very + fast + walk)
+--- mban = run.(very + fast + walk)
 //--- mrsmat = genious.(very + smart)
 //--- bonst !p1=great .(good + est)
 //--- !v=energetic.(very + excite)
@@ -334,7 +335,7 @@ IndonesisaSwahilisaTurkisa)
 -- ojuc !adj=opened.
 --- ojuci = open.(opened + caustive marker)
 - juh !r=behavior.(do + noun marker)
-- coloni !r=colony.(DoycisaEnglisaEspanisaFransesaHindi
+- colloni !r=colony.(DoycisaEnglisaEspanisaFransesaHindi
 IndonesisaNiponsaPilipinasaRusisaSwahilisaTurkisa)
 - cosna !r,a=consonant.(Doycisa EnglisaEspanisaFransesaIndonesisa Pilipinasa Swahilisa)
 - suge !v=feel cool.(latin, europe @ super. japan @ sugoi)
@@ -348,7 +349,7 @@ IndonesisaNiponsaPilipinasaRusisaSwahilisaTurkisa)
 //-- cotil = knife.(cut + tool marker)
 //-- atac = attach to. =connect.(a)
 - sujet = subject.(grammar. as in subject-verb-obj. Arabisa Englisa Espanisa Hindi Vyetnamsa) 
-- cumal = gamble.(Arabisa Bulgarisa plindi ParsisaSwahilisaTurkisa)
+- cyumali = gamble.(Arabisa Bulgarisa plindi ParsisaSwahilisaTurkisa)
 - cote = diameter.(hebrew, persian,)
 - cima = cost. =price.(Arabisa Hindi Indonesisa Turkisa)
 - yuju = universe.(china, japan, korea)
@@ -376,7 +377,7 @@ Indonesisa Turkisa)
 - cllrb = club.(global word)
 - coclit = concrete.(global)
 - condom = condom.(global)
-- curn = should.(thai,lao,khmer... or chinese ixga. but its like subject marker? 이가)
+- curn = should.(thai,lao,khmer... korean @ 조언????!?!?!?! cuz should is for 조언. or chinese ixga. but its like subject marker? 이가)
 - catap = shoulder.(arab, hebrew, hausa, japan, tagalog, sunda)
 
 }▲c
@@ -416,8 +417,8 @@ Indonesisa Turkisa)
 - d !r=timr marker.(random)
 - dag !r=mountain.(turkiye)
 //- den o,o!=then.(eng?)
-- daip = weak.(arab,indonesia,persia,swahili, turkiye)
--- piad = strong.
+- jaip = weak.(arab,indonesia,persia,swahili, turkiye)
+-- piaj = strong.(a)
 - damu = blood.(arab, hebrew, swahili, telugu)
 - dlama = drama.(global)
 - doto = doctor.(arab, germany, english, spain, france, hindi, indonesia, persia, russia, swahili, telugu, turkiye)
@@ -449,8 +450,8 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 
 ▼- e.proper noun{
 
--- espa = spain.
--- ella = greece.
+-- espanya = spain.(spain)
+-- ella = greece.(greek)
 -- espelanto = esperanto.
 -- eulo = europe.
 -- eabin syuwedixa = erwin schrödinger.
@@ -460,7 +461,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - oz !p1=belong.
 -- yo !r=have.(chinese)
 --- yoe !v=include.(s)
----- yoil = chest.(have + tool suffix)
+---- yotu = chest.(have + tool suffix)
 ---- yode = pregnancy.(include + baby)
 --- yor !r=association(s)
 - o !p1= of.
@@ -523,9 +524,10 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - glam = gram.(french,)
 - golo = moan. groan.(english, spain, hindi, indonesia, swahili)
 - plit !adj=fried.(many european,)
-- gatan = interjection.(chinese,indonesian,malay,thai)
+- gatanzi = interjection.(chinese,indonesian,malay,thai,korea)
 - gold = gold.(global word)
 - gamel = camel.(Arabisa Doycisa Pilipinasa Swahilisa)
+- girl = gear.(global)
 
 }▲g
 
@@ -536,7 +538,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 
 - h.proper noun{
 
--- hangu !u= korea.
+-- hangug !u= korea.
 -- hilagana = hiragana.
 -- huligana = hurigana.
 -- hyrnde = hyundai.
@@ -561,14 +563,13 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 -- jiwr !r=work. =작동(s)
 -- molv !adj=dead.(EnglisaEspanisaFransesaHindiParsisaRusisa)
 --- iehe, yehe = hunt.(kill + animal)
---- iun !r=off.
 ---- nui !r=on.
 - hata o!p1=even.(Arabisa Espanisa Swahilisa)
 - hula o!verb=cheer.
 -- aluh o!verb=curse.(a)
 - huc o!verb=judge.
 - haha !r,verb=laugh.(sound)
-- han !r=hand.(ger,eng,hindi,punjab)
+- hant !r=hand.( hant. ger,eng,hindi,punjab)
 -- hanz !r=hold.(hand + verb marker)
 - haya = pet.(arabic. ->global word pet?)
 - hupu = excite.
@@ -587,6 +588,9 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - huaji = chopstick.(bangladesh,japan,portuguese,china)
 - haj = need.(Arabisa Parsisa Swahilisa)
 - halv = escape.(india, east middle, turkiye)
+- hipotej = hypothesis.(Doycisa Elinisa Englisa Espanisa Fransesa Indonesisa Pilipinasa iRusisaTurkisa)
+- haulan = wolf.(Arabisa Doycisa Englisa Espanisa Fransesa Putunhwa)
+- halto = heart.(symbol ♡. global word)
 
 }▲h
 
@@ -595,7 +599,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - i.proper noun{
 
 -- ixgl = england.(english)
--- itali = italy.(italy)
+-- italia = italy.(italy)
 -- indonesia = indonesia.(indonesia)
 -- illon mrsc = elon musk.(english)
 -- inzrn = inchoen.(korea)
@@ -607,11 +611,18 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 ▲- i.proper noun
 
 - isi !r=smell.(igbo @ isi ísì)
-- na o,o!p1=in.(lingala @ na, hausa @ a, japanese @ ni. myanmar @ ne. african is few in basic word!!)
+- na o,o!p1=at.(lingala @ na, hausa @ a, japanese @ ni. myanmar @ ne. slavic, yorba, igbo, lingala, cicpngo, african is few in basic word!!)
 -- inh !r=inside.(in + noun marker)
 -- iaj o!r=stay.(in + exist)
-- i _= i.(english)
-- pem _r!=female. =girl. =women.(mongolian, Basque,global word)
+- i _= i.(europe, arab, yoruba, swahili, 
+- nyua _r!=female. =girl. =women.(china, korea/ vietname, [[[[ or pem...... mongolian, Basque,tamil, malayam, global word]]]] [[[[or 언어(어족) 단어 IPA 뜻
+중국어(중국티베트) 女 /ny˨˩˦/ 여성
+한국어(한국어족) 녀/여 /njʌ/ 여성
+베트남어(오스트로아시아) nữ /nɨˀ/ 여성
+핀란드어(우랄) nainen /ˈnɑi.nen/ 여성
+에스토니아어(우랄) naine /ˈnɑi.ne/ 여성
+헝가리어(우랄) nő /nøː/ 여성
+일본어(일본어족) 女 onna /on.na/ or nyo 여성]]]])
 - idi o,o!r=go.(many slavic, vietname)
 -- idilr = arrive.(go + finish marker)
 //- iy !r=mass.(turkish @ yığın)
@@ -651,7 +662,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 
 - laya o,n!p1=deserve.(chinese)
 -- lase o!p1=right to.(s)
-- ja !r=self. =themselves. =myself.(depending the subject. china, korea, japan)
+- ja !r=self. =themselves. =myself.(depending the subject. china, korea, japan. [[[[or. se of french and spain. se from portugal, italy, latin slavic, english, norway, finland, estonia, rumania. german, dannish.)
 - jo _s,n!r=hope.(veluil)
 -- joyr = hungry.(hope + eat)
 -- jabi o,n!r=wonder.(hope + know, but pronounce is change for suffix. and lit mean.)
@@ -691,6 +702,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - jrx = whole.(china, korea)
 - badi = body.(arab, persia, urdu, turk, ajer, turkmen, indonesia, malay, english)
 - jegani = straw.(indonesia, china)
+- jrst = just. =fair.(very very very many european)
 
 }▲j
 
@@ -702,13 +714,13 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 
 ▼- l.proper noun{
 
--- lasir = russia.(russia)
+-- lasiyr = russia.(russia)
 -- lrndrn = london.(english)
 -- lomwa = rome.(italy)
 -- lasputin = rasputin.(russian)
 -- lobvllogs = roblox.(eng)
 -- lugsembulvc = luxemburg.(rumsemburcian)
--- lenin = lenin.
+-- lyenin = lenin.
 
 ▲- l.proper noun
 
@@ -730,7 +742,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - pelv !r,v=fermented.
 -- pega !r=bread.(fermented + wheat)
 - lu o,n!p1=repeat.
-- lir o!p1=real .(english)
+- lial o!p1=real .(europe lot. bit global)
 - seudo o!p1=fake.(Doycisa Englisa Espanisa Fransesa RusisaTurkisa)
 - leg !r=law.
 - empu o,o,n!r=push.(portigal,spain,catalunya,)
@@ -764,6 +776,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - lca = there.(the + place marker)
 - lte = then.(the + time)
 - lesn = to lesson.(global word?)
+- leci = light.(as in weight, kg. slavic cuz seems too few. german, france, spain, portugal.)
+-- icel = heavy.(a)
 
 }▲l
 
@@ -803,7 +817,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 -- moam !r=meme.(trend + fun)
 - magi !r=magic.(germany,english,spain,france,indonesia,japan,philiphine,russia,telugu)
 - ama s,o!p3=but.(german,hawaian,arab,persia,turkiye)
-- ho s!conjunction=how.(japanese)
+- yaj s!conjunction=how.(method. mongol s yaj, hausa s yaya, thai s yaxlai, west slavic s yac. 3 letter is good cuz asking method isnt bad and lot used)
 -- hoya = principle.=method.(how + noun marker)
 -- hoha o!p1=how to be .
 - lajmi o,n!r=must.(아랍어(아프로아시아)페르시아어(인도유럽)우르두어(인도유럽)힌디어(인도유럽)터키어(투르크)스와힐리어(니제르콩고)하우사어(아프로아시아))
@@ -890,7 +904,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 -- iju !r=we. =me and you.(me + and + you)
 - hi o!p1=this.
 -- hiyo !r=here.(this + place marker)
--- hte !t=now.(this + time)
+-- ihte !t=now.(this + time. seems not used lot, cuz the time is defautly now and must ditinguish for "l te"(the time or then))
 -- !adj=recent.(this + time + near)
 - n _= what.(veluil)
 - no o!p1=no.
@@ -899,7 +913,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - nale o!r=soft.
 -- elan o!r=hard.(a)
 - tix o!p1=only .(chinese, vietname, polish, ukranine, latbian, lithuanian, )
--- nje o!p1!adv=just . =그저 .(zulu, xhosa. to dont be racist. the just mean for no reason)
+-- vnje o!p1!adv=just . =그저 .(zulu, xhosa. to dont be racist. the just mean for no reason)
 - nutr n!r= newton.
 -- nese n!t= century.
 - tabi !r=nature.(아랍어(아프로아시아.셈 르시아어(인도유럽.이란)우르두어(인도유럽.인도아리아)터키어(투르크)소말리어(아프로아시아.쿠시)하우사어(아프로아시아.차드)스와힐리어(니제르콩고). 하지만 중국어로거 jla도 고려중 왜냐면 많이 사용 예상)
@@ -933,6 +947,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 터키어(투르크) narkotik /naɾ.koˈtik/
 핀란드어(우랄) narkootikum /ˈnaɾ.koː.ti.kum/
 인도네시아어(오스트로네시아) narkotika /naɾ.koˈti.ka/)
+- napas !verb= breath.(인도네시아어 / 말레이어: bernapas / bernafas (베르나파스)우즈베크어 / 페르시아어: nafas olish (나파스 올리쉬) / نفس کشیدن (나파스 케쉬단) 튀르키예어 / 아제르바이잔어: nefes almak / nəfəs almaq (네페스 알막) 아랍어: يتنفس (야타나파스) [추가] 암하라어 (에티오피아): መተንፈስ (메텐페스) [추가] 소말리어 (소말리아): neefsan (네프산) [추가] 하우사어 (서아프리카): numfashi (눔파시))
 
 }▲n
 
@@ -971,7 +986,7 @@ o.proper noun{
 
 ▼- p.proper noun{
 
--- phrx = france.
+-- pvrxs = france.(france)
 -- polsca = poland.
 -- pwahi = paris.
 -- polvtu = protugal.
@@ -1006,7 +1021,7 @@ o.proper noun{
 -- pulah = pleasure.(enjoy + abstract noun marker)
 -- pubo o,n!r=feel  as taste or delicious.(enjoy + food)
 -- uan o,n!r=pain.
-- pom !r=form.=shape.
+- pom !r=form.=shape.(europe)
 -- pomlo = geometry.(shape + ology)
 - plla !r=plasma.
 - huir  !r=fire.(china, germany, sound)
@@ -1032,12 +1047,12 @@ o.proper noun{
 - pep !r=lung.
 - pas o!r=pass by.(무언가를 통과하여 지나가다)
 - piu !r=bird.
-- se = if.(around spain. not common but noise distinguishable)
+- se = if.(around spain. not common but noise distinguishable.  [[[[ or.. yoruba d bi. bambara s ni. polar s si. many european s si. hebrew s im. myanmar. ]]]])
 - pyes !r=foot.(spain, latin, german, hindi, italy)
 -- pepl = kick.
 -- peap !r=soccer.
 - pum !r=product.
-- pox o,o!p1= from .(china, german)
+- dij o,o!p1= from .(slavic s ij. rumania, spain, portugal, persian)
 - ja o,o=for.(many slavic.....or li? hindi, urdu, punjab, arab, hebrew, amharic..)
 - pocs = focus.(Doycisa Englisa Espanisa Fransesa Hindi Indonesisa Pilipinasa Rusisa)
 - pena = coward.
@@ -1071,6 +1086,9 @@ o.proper noun{
 - polvno = porn.(global)
 - pedal = pedal.(global)
 - poyela =pear. =pyrus.(DoycisaEnglisaEspanisaFransesaIndonesisaPilipinasaSwahilisaTelugusa)
+- pomecac = looks like.(form + be + like)
+- pon = cellphone.(invented in english country.)
+- polrm = forum.(global ig)
 
 }▲p
 
@@ -1092,8 +1110,7 @@ o.proper noun{
 
 ▲- r.proper noun
 
-- rn o,o!r,verb=answer.
-- al o!p1=all .(many, european, myanmar,hawaian, afrikans,)
+- al o!p1=all .(many european, myanmar,hawaian, afrikans,)
 -- alc = while.(all + when)
 -- aldin !t=everyday.(all + day)
 -- alte !t=always.(all + time)
@@ -1101,7 +1118,7 @@ o.proper noun{
 - yoa = give.(have + caustive verb)
 -- oyrl = recive.(a)
 - swi = city.(china, korea, japan, this word will be used lot so must short)
-- rmo = among.(indian "madhya" isnt bad but we think also utility so it must be short)
+-  cati = among.(스와힐리어 링갈라어 키콩고어 줄루어 코사어 쇼나어 치체와어. cuz african tooo few!! arab near lang's "bein" is also good. antle of indoeuope have antle. madya of indoeurope and dravida)
 
 }▲r
 
@@ -1141,12 +1158,11 @@ o.proper noun{
 - silu o!r=inhale.(china,indonesia)
 -- ulis o!r=emit.(a)
 --- ullu !adj=shine.(emit + light)
-//-- siga o!r=breathe.(inhale + gas)
 -- sili o!r=drink.(inhale + liquid)
 - sel n!r=°c.//swedish @ celsius
 //- s =  that  do .
-- hu o!p1=will. =shall. =going to.(chinese)
-- su o,n!r=like. platnic love.(hindi, indonesia, japan)
+- hwi o!p1=will. =shall. =going to.(chinese, english)
+- su o,n!r=like. platnic love.(hindi, indonesia, japan, khazah, malay, java, sinda)
 --- nepa o,n!r=hate. dislike.(arab, hindi, persia, turkiye)
 --- nepi !v= jealous of.(hate + strong)
 --- atla o,n!r=romantic love. .=feel  as attractive.(or sur)
@@ -1213,7 +1229,7 @@ o.proper noun{
 - sapi !adj= clean. =cleaned.
 -- ipas = dirty.
 - sis = system.
-- cac !prep=like as in "he sleep 'like' bear".(slavic. for subject. camo is best(west europe, middle east) but this word is used lot so it must be 3letters. and slavic is not many in this lang.)
+- cac !prep=like. as in "he sleep 'like' bear".(slavic, rumania, arabic, hausa, swahili, piji, tagalog, uzbek, for subject. camo is best(west europe, middle east) but this word is used lot so it must be 3letters. and slavic is not many in this lang.)
 -- cacz = similar to. =be like.(like + verb marker)
 //- si = what.(veluil's 11111000)
 - saci = disease.(south east asian)
@@ -1240,6 +1256,7 @@ o.proper noun{
 - sigalate = cigarette. =cigar.(global word. lot used word but harmful so dont need to be short)
 - syalabu = drink. =alcohol.(arab, persia, urdu, hindi, turkiye, swahili)
 - simponi = symphony.(global?)
+- syopa = sofa.(global)
 
 }▲s
 
@@ -1257,12 +1274,9 @@ o.proper noun{
 
 - hea !r=animal.
 - epe o,n!r=impact.
---- paho !r=speaker.
-- anc o,n!r= save .(arabic)
--- cna o,n!r= kill .
-- we s,n!r=why 2 is 1.(korean. word used lot must be short)
+- we s,n!r=why.(korean. word used lot must be short. and asking about why is civilationtic behave)
 - smo n!r=small.(english)
--- dai n!r=big.
+-- dai n!r=big.(china, korea, japan)
 --- dli !r=sea.(big + liquid)
 ---- dlas = navy.(sea + army)
 --- daba = treaty.(big + promise)
@@ -1275,7 +1289,7 @@ o.proper noun{
 -- tebe !r=inertia.
 -- baju o!r=remember.(remain + know)
 -- bayo o!r=keep.(remain + have)
--- sto o, t!r=stop. =이길 만에 중단한 것.
+-- sto o, t!r=stop. =이길 만에 중단한 것.(러시아어:остановиться (오스타노비차) 우크라이나어: зупинитися (주피니티샤) Polish: Zatrzymać (Zatszymach) Czech / Slovak: zastavit / zastaviť (zastavit) Croatian / Serbian: stati / zaustaviti (Stati / Zaustaviti))
 --- stbilr o!r=forgot.(stop + know +)
 --- styo o!r=lost.(stop + have)
 - rtu !r=tool.(a + tool marker)
@@ -1296,10 +1310,11 @@ o.proper noun{
  - tupyo o!r,verb=vote..
 - tlei = train. =training.
 - tigo = provide.(chinese.)
-- to = it.
-- tu = to-infinitive.
-- taji = crown.
-- tuwi = leg.
+- to = it.(slovacia, nepal, china)
+-- tes = so.(as in i think so. it + be + true)
+- tu = to-infinitive. =infinitive.(as in to learing history is hard)
+- taji = crown.(Arabisa Hindi Parsisa Swahilisa Turkisa)
+- calci = leg.(tamil, malayama, cannada, telugu, hausa, indonesia, malay, thai. african and south east asia is few)
 - tlox = tight.
 -- xolt =loose. =baggy. =roomy.(a)
 - tlen = train.
@@ -1312,7 +1327,7 @@ o.proper noun{
 - tena = again.(baseyu)
 -- tenaz = repeat.(again + verb marker)
 - tei = tea.(africa, europe. global word)
-- taige = tiger.(europe, hebrew, swahili, zulu, hausa, amharic)
+- tigvlisi = tiger.(europe, hebrew, swahili, zulu, hausa, amharic)
 - trn = turn.(global)
 - toile = toilet. =화장실.(global. room. )
 - tebal = lazy to.(Arabisa Parsisa Rumanisa Turkisa)
@@ -1462,7 +1477,7 @@ yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish
 - zwax = bed.(china, korea?)
 - zocola = chocolate.(arab, germany, english, spain, france, hindi, indonesia, korea, japan, persia, philphine, just global word)
 - ziju = cheese.(global)
-- zlei = part of speech.(china. cuz other lang express it as tooooooo long word)
+- zumsi = part of speech.(china. japan, korea. cuz other lang express it as tooooooo long word)
 - zuli = process.(china, japan, korea, vietname. cuz other lang is too long for lot used word. ploses?)
 - zyala = bait.(원어 전체 IPA 뜻
 인도유럽(인도아리아) 힌디어 चारा /ˈtʃaː.raː/ 미끼, 꼴
@@ -1474,5 +1489,6 @@ yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish
 니제르콩고(반투) 스와힐리어 chambo /ˈtʃam.bo/ 미끼
 니제르콩고(반투) 쇼나어 chitsa /ˈtʃi.tsa/ 미끼
 니제르콩고(반투) 치체와어 chinyengo /tʃiˈɲe.ŋɡo/ 미끼, 속임수)
+- zimi = turned off. =off.(스와힐리어 (동아프리카): imezimwa (이메짐와) / zima (지마)줄루어 (남아공): icishiwe (이치시웨) / cima (치마)코사어 (남아공): icinyiwe (이치니웨) / cima (치마)熄灭的 (시미에더))
 
 }▲z
