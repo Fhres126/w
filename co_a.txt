@@ -50,7 +50,7 @@ a mean adj.
 - -lr = finish. =done. make it(chinese. i learn+[this suffix] it= i learn it and know it)
 - -s = -s. plural marker.(some romance language)
 - = -ic
-- -i/wi = cause.
+- -z = -ify. causetice verb.
 //- rl = postfix marker.
 - -lo = -ology.
 - -a/wa = inversing order of prep.
@@ -181,8 +181,9 @@ time: no.
 - alup = abrupt. =sudden. =abruptly. =suddenly.(german, eng, spain, french)
 - abone = subscribe.(French (abonner, abonnement), German (abonnieren, Abonnement), Dutch (abonneren, abonnement), Spanish (abonar, abono), Portuguese (abonar, abono), Italian (abbonarsi, abbonamento), Catalan (abonar-se, abonament), Romanian (abona, abonament), Swedish (abonnera, abonnemang), Norwegian (abonnere, abonnement), Danish (abonnere, abonnement), Polish (abonować, abonament), Czech (abonovat, abonmá), Russian (абонемент - abonement), Ukrainian (абонемент - abonement), Bulgarian (абонирам се, абонамент - abonament), Serbian (abonirati se, abonman), Croatian (abonirati se, abonman), Turkish (abone olmak, abonelik), Azerbaijani (abunə olmaq, abunə), Uzbek (obuna boʻlmoq, obuna), Kazakh (абонемент - abonement), Albanian (abonohem, abonim), Maltese (abbona, abbonament), Indonesian (abonemen - loanword), Macedonian (абонира, абонамент - abonament))
 - abije = bee.(아(A): 스페인어(Abeja), 프랑스어(Abeille), 이탈리아어(Ape), 튀르키예어(Arı) 등 남유럽과 중앙아시아의 시작음입니다. 비(Bi): 영어(Bee), 독일어(Biene), 스웨덴어(Bi), 라트비아어(Bite) 등 북유럽과 영어권의 발음 그 자체입니다.)
-- painapal = pineapple.(English, Korean, Japanese, Irish, Welsh, Afrikaans, Zulu, French, German, Italian, Dutch, Portuguese, Russian, Ukrainian, Polish, Czech, Slovak, Hungarian, Romanian, Bulgarian, Greek, Swedish, Norwegian, Danish, Finnish, Icelandic, Estonian, Latvian, Lithuanian, Albanian, Croatian, Serbian, Slovenian, Arabic, Persian, Turkish, Hebrew, Azerbaijani, Georgian, Kazakh, Uzbek, Kyrgyz, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Urdu, Sinhala, Indonesian, Malay, Burmese, Swahili, Amharic. maybe global word. song PPAP)
+- ainapal = pineapple.(English, Korean, Japanese, Irish, Welsh, Afrikaans, Zulu, French, German, Italian, Dutch, Portuguese, Russian, Ukrainian, Polish, Czech, Slovak, Hungarian, Romanian, Bulgarian, Greek, Swedish, Norwegian, Danish, Finnish, Icelandic, Estonian, Latvian, Lithuanian, Albanian, Croatian, Serbian, Slovenian, Arabic, Persian, Turkish, Hebrew, Azerbaijani, Georgian, Kazakh, Uzbek, Kyrgyz, Hindi, Bengali, Tamil, Telugu, Marathi, Gujarati, Punjabi, Urdu, Sinhala, Indonesian, Malay, Burmese, Swahili, Amharic. maybe global word. song PPAP)
 - aidolu = idol.(global, china, japan, it seems not good word)
+- ana = to. =infinitive marker.(Arabic an, Greek na, Hindi -nā, Malayalam -an. Swedish att /at/. Danish at /at/. Icelandic að /aːð/. French de / à /də/ /a/. Romanian a /a/. Greek να /na/. Irish a /ə/. urdu na. Malayalam an.)
 
 }▲ a
 
@@ -262,13 +263,13 @@ time: no.
 -- daeb = polite.(a)
 - boja !r=food.(hindi,bengol,urdu)
 -- ajob = poison.(a)
-- bami o!r=invent.(china, korea, vietname, hindi, urdu, bengol, ponjab, maraty)
+- bamix o!r=invent.(china, korea, vietname, hindi, urdu, bengol, ponjab, maraty)
 - brtn = button.(global word. youtube gold button, sliver button)
 - bija =visa.(global word)
 - brgrl = burger.(global word)
 - bole o,n!r=want.(Latin (velle, volo), French (vouloir, veux), Spanish (querer / voluntad - will), Italian (volere, voglio), Portuguese (querer / vontade - will), Catalan (voler, vull), Romanian (vrea, vreau), German (wollen, will), Dutch (willen, wil), Swedish (vilja, vill), Norwegian (ville, vil), Danish (ville, vil), Icelandic (vilja, vil), English (want / will, volition), Russian (хотеть / воля - volya), Polish (chcieć / wola - will), Lithuanian (norėti / valia - will))
 - boti = bottle.(English (bottle), French (bouteille), Spanish (botella), Portuguese (botelha), Italian (bottiglia), Catalan (botella), Romanian (butelie), German (Buttel), Dutch (bottel), Swedish (butelj), Russian (бутылка - butylka), Polish (butelka), Ukrainian (бутель - butel'), Czech (butelka), Bulgarian (бутилка - butilka), Maltese (bottilja), Hindi (बोतल - botal), Urdu (بوتل - botal), Bengali (বোতল - botôl), Punjabi (ਬੋਤਲ - botal), Marathi (बाटली - bāṭlī), Gujarati (બાટલી - bāṭlī), Nepali (बोतल - botal), Tamil (பாட்டில் - pāṭṭil), Telugu (బాటిల్ - bāṭil), Persian (بطری - botri), Arabic (بطل - buṭl), Afrikaans (bottel), Swahili (botoli), Indonesian (botol), Malay (botol), Javanese (botol), Filipino / Tagalog (bote), Cebuano (botelya))
-- bila = beer.(English (beer), German (Bier), Dutch (bier), Afrikaans (bier), West Frisian (bier), Scots (beer), Italian (birra), French (bière), Romanian (bere), Maltese (birra), Turkish (bira), Azerbaijani (pivə / bira), Albanian (birrë), Greek (μπύρα - býra), Hebrew (בירה - bira), Arabic (بيرة - bīra), Persian (آبجو / بیره - bire), Amharic (ቢራ - bira), Somali (biir), Swahili (bia), Yoruba (bíà), Igbo (biya), Hausa (biya), Zulu (ubhiya), Indonesian (bir), Malay (bir), Javanese (bir), Sundanese (bir), Filipino / Tagalog (serbesa / bir), Hindi (बियर - biyar), Urdu (بیئر - bi'ar), Bengali (বিয়ার - biyar), Nepali (बियर - biyar), Tamil (பீர் - pīr), Telugu (బీరు - bīru), Thai (เบียร์ - bia), Lao (ເບຍ - bia), Khmer (បៀរ - bia), Burmese (ဘီယာ - biya), Vietnamese (bia), Japanese (ビール - bīru))
+- bilya = beer.(English (beer), German (Bier), Dutch (bier), Afrikaans (bier), West Frisian (bier), Scots (beer), Italian (birra), French (bière), Romanian (bere), Maltese (birra), Turkish (bira), Azerbaijani (pivə / bira), Albanian (birrë), Greek (μπύρα - býra), Hebrew (בירה - bira), Arabic (بيرة - bīra), Persian (آبجو / بیره - bire), Amharic (ቢራ - bira), Somali (biir), Swahili (bia), Yoruba (bíà), Igbo (biya), Hausa (biya), Zulu (ubhiya), Indonesian (bir), Malay (bir), Javanese (bir), Sundanese (bir), Filipino / Tagalog (serbesa / bir), Hindi (बियर - biyar), Urdu (بیئر - bi'ar), Bengali (বিয়ার - biyar), Nepali (बियर - biyar), Tamil (பீர் - pīr), Telugu (బీరు - bīru), Thai (เบียร์ - bia), Lao (ເບຍ - bia), Khmer (បៀរ - bia), Burmese (ဘီယာ - biya), Vietnamese (bia), Japanese (ビール - bīru))
 - bar =bar.(global word)
 - brs = bus.(global)
 - buel = hair.(DoycisaEspanisaHindiIndonesisaKorea)
@@ -380,9 +381,10 @@ Indonesisa Turkisa)
 - condom = condom.(global)
 - curn = should.(thai,lao,khmer... korean @ 조언????!?!?!?! cuz should is for 조언. or chinese ixga. but its like subject marker? 이가)
 - catap = shoulder.(arab, hebrew, hausa, japan, tagalog, sunda)
-- cwape = cafe.(global. language cafa say buno for coffe but it mean coffee and coffee resourse so. )
+- capwe = cafe.(global. language cafa say buno for coffe but it mean coffee and coffee resourse so. )
 - cotinen = continent.(global)
 - cupi !adj=cocked. =baked. =grilled.(europe, swahili, zulu)
+- coli = any.(Russian какой-нибудь /kɐˈkoj nʲɪ.bʊtʲ/Polish jakiś /ˈja.kiɕ/. Czech jakýkoliv /ˈja.kiː.ko.lɪv/. Ukrainian який-небудь /jɐˈkɪj ne.budʲ/. Serbian било који /ˈbi.lo ˈko.ji/. Croatian bilo koji /ˈbi.lo ˈko.ji/. Hindi कोई /ˈko.iː/. Urdu کوئی /ˈko.iː/. Bengali কোনো /ˈko.no/. Punjabi ਕੋਈ /ˈko.iː/. Gujarati કોઈ /ˈko.i/. Marathi कोणतेही /koɳ.teˈhi/. Nepali कोही /ˈko.ɦi/. Arabic أي /ʔajj/. Hebrew כל /kol/. Maltese kwalunkwe /kwa.lunˈkwɛ/. Amharic ማንኛውም /manˈɲawm/.)
 
 }▲c
 
@@ -441,7 +443,7 @@ Indonesisa Turkisa)
 - dule =(duration) for as in "they are united for 100y".
 -- duledo = duration.(+degree marker)
 - dutu = background music(onomatopoeia)
-- dom !r=home. =house.(slavic, english)
+- homu !r=home. =house.(English house, German Haus, Dutch huis, Swedish hus, Danish hus, Norwegian hus, Icelandic hús, Frisian hûs, Luxembourgish haus, Yiddish hoyz, Russian дом, Polish dom, Czech dům, Slovak dom, Belarusian дом, Latin domus)
 - dallr = dollar.
 data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinasaSwabilisaTurkisaVyetnamsa)
 - dlon = drone.(global)
@@ -468,8 +470,8 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 ---- yotu = chest.(have + tool suffix)
 ---- yode = pregnancy.(include + baby)
 --- yor !r=association(s)
-- o !p1= of.
-- epi !p1=efficient.
+- d !p1= of.(Espanisa de. Franse de. china 的. german des) 
+- epiti !p1=efficient.(English efficient, French efficace, Spanish eficiente, Portuguese eficiente, Italian efficiente, Romanian eficient, Russian эффективный, Polish efektywny, Czech efektivní, Esperanto efika, Ido efikanta, Interlingua efficace)
 - el !p1=.(volapük)
 //- cel !r=purpose.
 - elv !r=labor.
@@ -671,7 +673,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - laya o,n!p1=deserve.(chinese)
 -- lase o!p1=right to.(s)
 - ja !r=self. =themselves. =myself.(depending the subject. china, korea, japan. [[[[or. se of french and spain. se from portugal, italy, latin slavic, english, norway, finland, estonia, rumania. german, dannish.)
-- jo _s,n!r=hope.(veluil)
+- imax _s,n!r=hope.(china xiwang. korea huimang. arab amal. [[[[or umit. Turkish umut, Azerbaijani ümid, Kazakh үміт, Uzbek umid]]]] [[[[jo. veluil]]]])
 -- joyr = hungry.(hope + eat)
 -- jabi o,n!r=wonder.(hope + know, but pronounce is change for suffix. and lit mean.)
 - de s,o!r=assert.(DoycisaEnglisaEspanisaFransesaPilipinasa Rusisa Turkisa)
@@ -836,6 +838,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - mot !r=pattern.=leitmotif.=motif.(germany,english,spain,france,indonesia,japan,persia,russia,turkiye,vietname)
 - lis !r=mechanics.
 - mr !r=what.//"mr hi" mean "what is this?". (korean. 니제르콩고(만데)
+-- mrh = which.(for ask. what + relative pronoun)
 - myau !r=cat.(sound. china?)
 - mei o,o,o!r=sell.(korea, china)
 -- iem o,o!r=buy.(a)
@@ -852,7 +855,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 ---- umbi !r=border.(country + side)
 ---- jasn !r=homeland. =fatherland. motherland.
 - mab !r=building.
-- mitla o!verb=met.(English meet, Hindi milnā, French rencontrer, Spanish encontrar, Portuguese encontrar, Italian incontrare, Catalan)
+- mitla o!verb=meet.(English meet, Hindi milnā, Italian incontrare, Catalan)
 -- altim  = parting.(a)
 - megu = cloud.(hindi, telugu)
 - mzan = donate.(?)
@@ -886,7 +889,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - mas = more.(spain, tagalog. 3letter is good)
 - mlab = square.(arab, hindi, persia, swahili)
 - mrxbr = bury.(amharic, indonesia, malay, 티그리냐어)
-- meldu = honey.(europe,india,indonesia,malay)
+- meldu = honey.(French,Spanish,Italian,Portuguese,india,indonesia,malay)
+- maso = meat.(Russian(мясо), Polish(mięso), Czech(maso), Slovak(mäso), Ukrainian(м'ясо), Serbian(meso), Bulgarian(meso), Hindi(मांस), Bengali(মাংস), Gujarati(માંસ), Marathi(मांस), Nepali(मासु), Sinhala(මස්), Telugu(మాంసం), Kannada(ಮಾಂಸ), Sanskrit(मांस))
 
 }▲m
 
@@ -1035,7 +1039,7 @@ o.proper noun{
 - pula o,n!r=enjoy.(arab,swahili,shona)
 -- pulah = pleasure.(enjoy + abstract noun marker)
 -- pubo o,n!r=feel  as taste or delicious.(enjoy + food)
--- uan o,n!r=pain.
+- dalo o,n!r=pain.(Latin dolor /ˈdo.lor/. Spanish dolor /doˈloɾ/.  Portuguese dor /doʁ/.Italian dolore /doˈlo.re/. Romanian durere /duˈre.re/. French douleur /du.lœʁ/. Catalan dolor /doˈlo/. Galician dor /doɾ/. /Language 원어 IPA Persian درد /dærd/ Urdu درد /d̪ərd/ Hindi दर्द /d̪ərd̪/ Punjabi ਦਰਦ /d̪əɾd̪/Kurdish دەرد /dærd/Tajik дард /dard/. Gujarati દર્દ /d̪ərd/. arabic)
 - pom !r=form.=shape.(europe)
 -- pomlo = geometry.(shape + ology)
 - plla !r=plasma.
@@ -1095,7 +1099,7 @@ o.proper noun{
 - par = power.(global word)
 - pai !prep=on, upon, over, aboard.(hindi, sweden?, telugu)
 - paix = pie.(global)
-- paji = prevent.(china, korea)
+- paxji = prevent.(china, korea)
 - pobi = feel fear from.(europe, indonesia, persia, turkiye)
 - potata = potato.(europe, asia)
 - polvno = porn.(global)
@@ -1106,6 +1110,8 @@ o.proper noun{
 - polrm = forum.(global ig)
 - paisyu=pi.(number. pi + number)
 - paspo = passport.(English, Thai, Malay, Mongolian, Hindi, Bengali, Telugu, Marathi, Gujarati, Urdu, Punjabi, Kazakh, Uzbek, Kyrgyz, Tajik, Persian, Azerbaijani, Amharic, Dutch, Afrikaans, Russian, Ukrainian, Bulgarian, Polish, Welsh, Japanese, Indonesian, French, Spanish, Tagalog, Italian, Portuguese, Turkish, Romanian, Albanian, Georgian, Swahili, Zulu, German, Swedish, Norwegian, Danish, Estonian, Irish, Czech, Slovak, Finnish, Latvian, Lithuanian, Serbian)
+- patlo = thin.(Hindi(पतला), Punjabi(ਪਤਲਾ), Gujarati(પાતળું), Marathi(बारीक), Nepali(पातलो), Bengali(চিকন), Spanish, Portuguese, Italian, Sicilian, Galician, Corsican, Latin(macer), Romanian(macru)?)
+-- oltap = fat.(a)
 
 }▲p
 
@@ -1291,7 +1297,7 @@ o.proper noun{
 ▲- t.propee noun
 
 - hea !r=animal.
-- epe o,n!r=impact.
+- plrb o,n!r=affect.(Hindi प्रभाव /prəˈbʱɑːʋ/. Bengali প্রভাব /ˈpro.bʰab/. Marathi प्रभाव /prəˈbʱaːʋ/. Gujarati પ્રભાવ /ˈprə.bʰɑʋ/. Nepali प्रभाव /prəˈbʱaːʋ/)
 - we s,n!r=why.(korean. word used lot must be short. and asking about why is civilationtic behave)
 - smo n!r=small.(english)
 -- dai n!r=big.(china, korea, japan)
@@ -1315,8 +1321,8 @@ o.proper noun{
 -- masi !r=machine. =device. =apparatus.(머신 / 마신 / 마쉰: 영어(machine), 프랑스어(machine), 아랍어(ماكينة - mākīna / مكنة - makana), 페르시아어(ماشین - māshīn), 힌디어(मशीन - mashīn), 벵골어(মেশিন - meshin), 우르두어(مشین - mashīn), 태국어(แมชชีน - maetchin), 미얀마어(မက်ရှင်း - mat-shin), 스와힐리어(mashine), 하우사어(injin / mashin), 요루바어(ẹ̀rọ / mashíìnì), 일본어(マシン - mashin) 마시네 / 마히네 / 마시나: 독일어(Maschine), 네덜란드어(machine), 아프리칸스어(masjien), 덴마크어(maskine), 노르웨이어(maskin), 스웨덴어(maskin), 러시아어(машина - mashina), 우크라이나어(машина - mashina), 벨라루스어(машына - mashyna), 폴란드어(maszyna), 체코어(stroj / mašina), 슬로바키아어(stroj / mašina), 불가리아어(машина - mashina), 세르비아어(машина - mashina), 크로아티아어(mašina), 슬로베니아어(stroj / mašina), 루마니아어(mașină), 리투아니아어(mašina), 라트비아어(mašīna), 에스토니아어(masin), 핀란드어(kone / masiina), 조지아어(მანქანა - mankana), 카자흐어(мәшине - mäshine), 우즈베크어(mashina), 키르기스어(машина - mashina), 몽골어(машин - mashin) 마키나 / 마퀴나 / 메카니: 스페인어(máquina), 포르투갈어(máquina), 이탈리아어(macchina), 카탈루냐어(màquina), 갈리시아어(máquina), 바스크어(makina), 알바니아어(makinë), 그리스어(μηχανή - michaní), 튀르키예어(makine), 아제르바이잔어(maşın / mexanizm), 타갈로그어(makina), 세부아노어(makina), 말라가시어(milina / masinina), 케추아어(makina), 과라니어(mákina), 나바호어(béésh naalnishí / mákina) 메신 / 메스인: 인도네시아어(mesin), 말레이어(mesin), 자와어(mesin), 순다어(mesin))
 --- gurp !r=telephone.
 -- muci !r=weapon.(china, korea, japan)
-- tli o,o!r=win.
--- ilt o,o!r=lose.
+- wixse o,o!r=win.(Latin vincere /ˈwin.ke.re/. Italian vincere /ˈvin.tʃe.re/. Spanish vencer /benˈθeɾ/. Portuguese vencer /vẽˈseʁ/. French vaincre /vɛ̃kʁ/. Romanian învinge /ɨnˈvin.dʒe/. Catalan vèncer /ˈben.se/. English win / victory /wɪn/ /ˈvɪk.tə.ri/. Chinese 赢 /jiŋ˧˥/)
+-- gxiu o,o!r=lose.
 - hvr o,o!r=with.(chinese)
 - tyo !r=challenge.
 - tes !r=text.
@@ -1446,6 +1452,7 @@ yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish
 - yase = key.(as in car key. not piano key. korea, philiphine, china)
 - yulu = worry.(china, japan)
 - yehudi = jew.(israel)
+- yea = yes.(german ya. english yes. korean ye. france Ouais. japan ええ. Sardinian eya. Welsh le. Igbo Ee. Syrian Arabic eh.)
 
 }▲y
 
@@ -1512,5 +1519,6 @@ yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish
 - zimi = turned off. =off.(스와힐리어 (동아프리카): imezimwa (이메짐와) / zima (지마)줄루어 (남아공): icishiwe (이치시웨) / cima (치마)코사어 (남아공): icinyiwe (이치니웨) / cima (치마)熄灭的 (시미에더))
 - zenje = caution.(to avoid racist. 쇼나어 (짐바브웨): Chenjerero (첸제레로) 치체와어 (말라위): Chenjezo (첸제조))
 - zuiba = steal.(스와힐리어 kuiba, 줄루어 ukweba, 쇼나어 kuba. 타갈로그어 magnakaw. 힌디어: चुराना (추라나) 우르두어: چرانا (추라나) 인도네시아어 / 말레이어: Curi / Mencuri (추리 / 먼추리))
+- zi !verb=cause.(china 起 chi. korea 치 chi. japan 致 chi. vietname Tỷ) 
 
 }▲z
