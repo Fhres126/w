@@ -50,9 +50,10 @@
       white-space: pre-wrap;
       max-width: 100vw;
       overflow-wrap: anywhere;
+      display: inline;
      }
     h1{
-     color: #D55E00;
+     color: #Ff336F;
      font-size: calc(2.5* var(--fontsize));
     }
     img{
@@ -169,6 +170,7 @@
   -webkit-text-stroke: 0;
   background: none;
   border: none;
+  display: block;
 }
 
 /* 선 */
@@ -264,13 +266,13 @@ details:not([open]) > summary::after {
 details:not([open]) > summary {
   background-image: repeating-linear-gradient(
     to right,
-    #56B4E9, #56B4E9 0.1em,
-    transparent 0.1em, transparent 0.2em
+    #56B4E9, #56B4E9 0.01em,
+    transparent 0.2em, transparent 0.4em
   );
   background-size: 100% 0.15em;
   background-repeat: no-repeat;
   background-position: 0 100%;
-  opacity: 0.75;
+  opacity: 0.5;
 }
   
     input{
@@ -362,6 +364,27 @@ details:not([open]) > summary {
   font-family: sans-serif;
   line-height: normal;
   }
+   .tiktok-btn {
+      position: static !important;
+   height: auto !important;
+   width: auto !important;
+   top: auto !important;
+  z-index: auto !important;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5em 0.5em;
+  background: #121212 !important;
+  color: #FE2C55 !important;
+  border: none;
+  border-radius: 6px;
+  font-size: var(--fontsize);;
+  font-weight: 1000;
+  cursor: pointer;
+  font-family: sans-serif;
+  line-height: normal;
+   }
   /* ===== 테스트용 더미 광고 ===== */
 .ad-placeholder {
   position: relative;        /* ★ fixed 아님 → 스크롤과 함께 이동 */
@@ -389,10 +412,16 @@ details:not([open]) > summary {
   z-index: 1;                 /* 고정 버튼(9999) 아래 */
   box-sizing: border-box;
 }
-.ad-placeholder span {
-  animation: none !important;
-  color: inherit !important;
-}
+  .underlineclass{
+   text-decoration: underline;
+   text-decoration-color: #E69F00;
+   text-underline-offset: 0.35em;
+   
+  }
+  .ad-placeholder span {
+   animation: none !important;
+   color: inherit !important;
+  }
   p{
    height: var(--fontsize);
   }
@@ -673,14 +702,15 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
     targets.forEach(target => {
       if (target) {
         if (count % 2 === 0) {
-          target.style.transform = "scaleY(1.6)";
+          target.style.transform = "scaleY(6)";
           target.style.accentColor = "#444444"; 
-          target.style.filter = "drop-shadow(0 0 10px #ffffff)";
+          target.style.filter = "drop-shadow(0 0 10px #ff2200)";
           target.style.transition = "all 0.15s ease-in-out";
         } else {
           target.style.transform = "scaleY(1)";
           target.style.accentColor = ""; 
           target.style.filter = "";
+          target.style.opacity = "1";
         }
       }
     });
@@ -794,9 +824,10 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 - If there is a money profit, we promise to distribute it as follows. the creator = 0%. advertiser or content maker = 80%. developers = 20%. some advanced humans = 0%.(but can be changed freely). someone might think its stupid but i just wanna some diffrent from other IAL cuz its faild. 
 - this language gonna have many contents in this channel. </pre>
  <p></p>
- <button class="yt-btn" onclick="window.open('https://youtu.be/cFE2coNeoRY', '_blank')">- cainu entertaiment</button>
+ <button class="yt-btn" onclick="window.open('https://youtu.be/cFE2coNeoRY', '_blank')">- youtube channel that upload video in samin</button>
+ <p></p><button class="tiktok-btn" onclick="window.open('https://tiktok.com/@cainu_ent', '_blank')">- tiktok channel that upload video in samin</button>
  <p></p>
- <pre class="stopsection">▲ persuading to learn samin</pre>
+ <pre class="stopsection">▲ persuading to learn samin</pre><p></p>
 </details>
  <details open>
   <summary class = "bigsection">why i made it</summary>
@@ -815,6 +846,8 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
   <button class="paypal-btn" onclick="window.open('https://paypal.me/sangminjeong544', '_blank')">- button for donate using paypal
   </button>
   <p></p>
+   <pre>- email: fhres126@gmail.com </pre>
+   <p></p>
   <pre>- we receiving money in exchange for advertisements to grow this language. The price is $1 per two months.(the Price can increase due to demand.)
 - subscribe and click like for the channel. </pre>
   <p></p>
@@ -822,10 +855,13 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
   </details>
 <details open>
 <summary class="bigsection">lesson</summary>
- <p></p>
  <details open>
+  
   <summary class="bigsection">- before we begin. </summary><p></p>
-  <pre>-- I will not cite academic grounds to persuade you because it would make the lecture too long. Do not worry, as most of my arguments are based on academic evidence. This constructed language works like a natural language. You can also help develop it a lot, and you can use it however you like. I will cover things you can figure out by thinking in the example sentence section or the tips section. ill dont use samin or samin words lot cuz it can be changed. you can search words using this. https://fhres126.github.io/w/al_worddictionary.html</pre>
+  <pre>-- I will not cite academic grounds to persuade you because it would make the lecture too long </pre><pre class="underlineclass">and learning conlang shouldn't take a lot of time to learn. Do not worry, as most of my arguments are based on academic evidence. </pre><pre>This constructed language works like a natural language. You can also help develop it a lot, and you can use it however you like. I will cover things you can figure out by thinking in the example sentence section or the tips section. ill dont use samin or samin words lot cuz it can be changed. </pre>
+  <pre class="underlineclass">
+
+-- you can search words using this. https://fhres126.github.io/w/al_worddictionary.html</pre>
   <p></p>
   <pre class="stopsection">▲- before we begin</pre>
  </details>
@@ -850,10 +886,12 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 -- samin's "ala" = a.la.
 -- w and y that is in before vowel is vowel. 
 -- example sentence:  "People who use Samin will probably understand pronunciation of something better without the international phonetic alphabet than those who use other international auxiliary language so as a result, this language is easier. " -> "pipl hu yuj samin wil plobabvlli rndrlstend plrnrnysieisyrn obv ysrmydix belrl widaud di intrnesyrnrl ypwrnetig alypwrbed den drj hu yuj adrl intrnesyrnrl ogjillirlli lexgwij yso rys r lijrlt diys lexgwij ij ijirl. ". but me and AI didnt know english pronunciation well.
- </pre><pre class="stopsection">▲- pronunciation</pre>
+ </pre><pre class="stopsection">▲- pronunciation</pre><p></p>
  </details>
  <details open>
   <summary class="bigsection">- word formation rule</summary>
+  <p></p>
+  <pre>-- cuz the conlang isnt finished so we learn word formation firstly.</pre>
   <p></p>
   <details open>
    <summary class="bigsection">-- basic rule</summary><p></p>
@@ -867,10 +905,10 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
    <summary class="bigsection">-- The priority order of words to assign during word formation. </summary><p></p>
    <pre>--- for consistent, we must make word like this following. 
 
----  -> preposition -> conjunction -> concrete noun -> adjective -> verb -> caustive verb -> passive voice -> abstract noun -> adverb. 
+--- preposition -> conjunction -> concrete noun -> adjective -> verb -> caustive verb -> passive voice -> abstract noun -> adverb. 
 --- so word "open" is made by "opened" + "suffix for caustive verb". 
 
---- word for explaining spacetime must be preposition firstly like in, at, under, on, until. </pre><p></p><pre class="stopsection">▲-- The priority order of words to assign during word formation</pre>
+--- word for explaining spacetime must be preposition firstly like in, at, under, on, until. </pre><p></p><pre class="stopsection">▲-- The priority order of words to assign during word formation</pre><p></p>
   </details>
    
    <details open>
@@ -886,7 +924,7 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
   <details open>
    <summary class="bigsection">-- antonym</summary>
    <p></p><pre>--- the antonym can be made by inverse if the pronunciation of inversed word is easy to disringuish from the inverseless word and the other words. if "love" mean "to love" "evol" would mean "to hate". </pre><p></p>
-   <pre class="stopsection">▲-- antonym</pre>
+   <pre class="stopsection">▲-- antonym</pre><p></p>
   </details><p></p>
  <pre class="stopsection">▲- word formation rule</pre>
  </details>
@@ -896,7 +934,7 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 -- we defaulty use only lowercase or capital letter. </pre><p></p><pre class="stopsection">▲- capital letter rule</pre>
  </details>
  <details open>
-  <summary class="bigsection">- grammar</summary><p></p><pre>--subject -> verb -> object -> preposition -> phrase. 
+  <summary class="bigsection">- grammar</summary><p></p><pre>-- subject -> verb -> object -> preposition -> phrase. 
 -- all word have only one part of speech defaulty.  </pre><p></p>
   <pre class="stopsection">▲- grammar</pre><p></p></details>
  <details open>
@@ -914,22 +952,31 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
   <pre class="stopsection">▲- question </pre>
  </details>
   <details open>
-   <summary class="bigsection">-- noun phrase</summary>
-   <pre>--- only a verb can break noun phrase so "person i see" isnt a noun phrase. and "i the good car" isnt awkard. 
---- we tend to say more big firstly. </pre><p></p><pre class="stopsection">▲-- noun phrase</pre>
+   <summary class="bigsection">- noun phrase</summary>
+   <p></p>
+   <pre>-- only a verb can break noun phrase so "person i see" isnt a noun phrase. and "i the good car" isnt awkard. 
+--- we tend to say more big firstly. </pre><p></p><pre class="stopsection">▲- noun phrase</pre>
  </details>
  <details open><summary class="bigsection">- something that most language dont have</summary><p></p>
  <details open>
   <summary class="bigsection">-- splliting a mean</summary><p></p>
-  <pre>--- "1 and 2 or 3" is ambigious. if you want say "1 and (2 or 3)", you can use word "a". so you can say "1 ji a 2 or 3". </pre><p></p><pre class="stopsection">▲-- spliting a mean</pre><p></p>
+  <pre>--- "1 and 2 or 3" is ambigious. if you want say "1 and (2 or 3)", you can use word "v". so you can say "1 ji v 2 or 3". </pre><p></p><pre class="stopsection">▲-- spliting a mean</pre><p></p>
  </details>
   <details open>
    <p></p>
-   <summary class = "bigsection">-- tying a meaning</summary><p></p><p></p><pre class = "stopsection">▲-- tying a meaning</pre>
+   <summary class = "bigsection">-- tying a meaning</summary><p></p>
+   <pre>--- word "a" tie a meaning. "love [a] dog is hard" mean "to love dog is hard". the tied thing is defaulty noun but if it is filled by verb then it is verb so "i love [a] kill human" mean "i love to kill human". and in this conlang, all word have one part of speech so "word love is verb" is awkward sentence so the user should change the part of speech using the word. </pre>
+   <p></p><pre class = "stopsection">▲-- tying a meaning</pre>
+   <p></p>
   </details>
  <details open>
   <summary class="bigsection">-- marking string</summary><p></p>
   <pre>--- "he say his name" and "he say 'his name'" is diffrent meaning. word "m" claim it is string. "m elon blahblahblahh elon" is string "blahblahblah". you can put any string you want in the string elon. </pre><p></p><pre class="stopsection">▲-- marking string</pre><p></p>
+  <details open>
+   <summary class="bigsection">-- procedure explainer</summary><p></p>
+   <pre>--- word "r" can be translated as "by doing". "i killed him r use gun" mean "i killed him using gun". and "i killed him r her" mean "i killed him after i killed her". </pre><p></p>
+   <pre class="stopsection">▲-- procedure explainer</pre><p></p>
+  </details>
  </details><pre class="stopsection">▲- something that most language dont have</pre><p></p></details>
  <details open>
   <summary class="bigsection">- article </summary>
@@ -959,7 +1006,7 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 -- "no A" mean "something that is not A" sometime so "i love no cat" mean "i love something that isnt cat". 
 -- "i believe that you are human" is awkward cuz "i believe you" mean "i belive you will do well" so "i believe that you are human" mean "i believe (situation that you are human) will do well". you must say "i believe you as (be) human". 
 -- all the verb is verb at almost time. "love of fatherland" mean "do love something of fatherland". 
--- "lion make it" mean "something that is lion make something that is it". so "exist + caustive verb marker" mean "make a~~" not to creat. </pre><pre class="stopsection">▲- caution</pre><p></p>
+-- "lion make it" mean "something that is lion make something that is it". so "exist + caustive verb marker" mean "make a~~" not to creat. </pre><p></p><pre class="stopsection">▲- caution</pre><p></p>
 </details>
 <pre class="stopsection">▲ lesson</pre>
 </details>
@@ -968,14 +1015,16 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
    <pre>- the dictionary: https://fhres126.github.io/w/al_worddictionary.html</pre><p></p>
    <pre class="stopsection">▲ other site</pre>
   </details>
- <detaila open>
+ <details open>
   <summary class="bigsection">why other IAL must not be IAL</summary>
+  <p></p>
   <pre>- espperanto = racist. 
 - interlingua = racist. 
 - globasa = rolled r, v, z, toki pona similar. homonyms. 
 - pandunia = not developed yet. but r, v, z. </pre>
+  <p></p>
   <pre class="stopsection">▲ why other IAL must not be IAL</pre>
- </detaila>
+ </details>
  <details open>
   <summary class="bigsection"> ☆ ~《《 complaint resolution 》》~ ☆.</summary>
   <details open>
