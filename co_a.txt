@@ -129,7 +129,7 @@ a mean adj.
 
 time: no.
 
-- aj !v=exist.(persian,urdu,hindi,uzbek,turk,swahili,)
+- alu !v=exist.(,)
 -- aji = make.(aj + Causative suffix)
 - juei !p=around.(korea,china)
 - as !p=as.(Dutch, German, Afrikaans, Scots, West Frisian, Danish, Norwegian, Swedish)
@@ -146,11 +146,11 @@ time: no.
 - astla !r,a=abstract. =추상.(as in abstractly. as in abstract artwork)
 - a !s=.(split marker, going to next parameter.)
 - habi !v,=reside, dwell, live. =inhabit. =live in.(Latin (habitare, habitatio), Spanish (habitar, habitación, hábitat), French (habiter, habitation, habitat), Portuguese (habitar, habitação, habitat), Catalan (habitar, habitació, hàbitat), Italian (abitare, abitazione, habitat), Romanian (habitație, habitat), English (inhabit, habitation, habitat), Filipino / Tagalog (habitasyon, tirahan), Cebuano (habitasyon), Indonesian (habitat), Malay (habitat), Maltese (abita, abitazzjoni))
-- and !v=walk.
-- joxyo !v=important. =matter to(inversed).(inversed(A important B = B is important for A. korea 중요. china (zhòngyào). vietname (trọng yếu). japan 주요 (じゅうよう))
--- ihum.(a)
-- andi = stable.
--- idna = mess.(a)
+- zoul !verb=walk.(Hindi / चलना calnā / tʃəl.naː. Urdu / چلنا calnā / tʃəl.naː. Marathi / चालणे tsālṇe / tsaːl.ɳe. Wu Chinese (Shanghai) / 走 / tsɤ. Gujarati / ચાલવું cālvũ / tʃaːl.ʋũ. Bhojpuri / चलल calal / tʃə.ləl. Odia / ଚାଲିବା cālibā / tʃa.li.ba. Maithili / चलब calab / tʃə.ləb. Mandarin Chinese / 走 zǒu / tsoʊ˨˩˦.)
+- joxyo !v=matter to(inversed).(inversed(A important B = B is important for A. korea 중요. china (zhòngyào). vietname (trọng yếu). japan 주요 (じゅうよう))
+-- joxyoc !adj=important.(matter to(inversed) + passive voice)
+- andi !adj= stable.
+-- idna !adj= mess.(a)
 - apis = affix.
 - ait !v= lack.(yoruba)
 -- tia !v= over.
@@ -231,7 +231,7 @@ time: no.
 //-- pede !r=daugther.(female + child)
 //-- bema !r=son.(male + child)
 -- dlbe !r=fruit.(tree + child) 
-- bwau !r=dog.(sound)
+- cunta !r=dog.(German Hund /hʊnt/. Dutch hond /ɦɔnt/. Swedish hund /hɵnd/. Danish hund /hunˀ/. Norwegian hund /hʉn/. Icelandic hundur /ˈhʏn.tʏr/. Hindi कुत्ता /ˈkʊt̪.t̪ɑː/. Urdu کتا /ˈkʊt̪.t̪ɑː/. Bengali কুকুর /ˈku.kuɾ/. Punjabi ਕੁੱਤਾ /ˈkʊt̪.t̪ɑː/. Gujarati કૂતરો /ˈku.t̪ə.ɾo/. Marathi कुत्रा /ˈku.t̪ɾɑ/. Afrikaans hond /ɦɔnt/.[[[[or cruta. india, china]]]])
 - benr !r=banner.(global)
 - bide !r=video.(earth)
 - bye !r=edge.(china, vietname, korea)
@@ -306,7 +306,6 @@ time: no.
 -- olco !r=gene.(organism + code)
 - ce !p=can.(English (can), German (können, kann), Dutch (kunnen, kan), Afrikaans (kan), West Frisian (kinne, kin), Scots (can), Swedish (kunna, kan), Norwegian (kunne, kan), Danish (kunne, kan), Icelandic (kunna, kann), Faroese (kunna, kann), Mandarin Chinese (可以 - kěyǐ), Cantonese (可以 - hóyíh))
 -- abo = can with probability.(s)
--- abr o!p1,v=ready to.(s)
 - cija !r,adj=green.(Swahili (kijani), Thai (เขียว - khiao), Lao (ຂຽວ - khiao), Indonesian (hijau), Malay (hijau), and Javanese (ijo).))
 - lyoli !verb=cook.([[[[or cuceca. Swahili kupika /kuˈpi.ka/ Zulu ukupheka /u.kuˈpʰe.ka/ Xhosa ukupheka /u.kuˈpʰe.ka/ Shona kubika /kuˈbi.ka/ Chichewa kuphika /kuˈpʰi.ka/Language 원어 IPA English cook /kʊk/ German kochen /ˈkɔ.xən/ Dutch koken /ˈkoː.kə(n)/ Swedish koka /ˈkuː.ka/ Danish koge /ˈkʰoː.ə/ Norwegian koke /ˈkuː.kə/ French cuisiner / cuire /kɥi.zi.ne/ /kɥiʁ/ Spanish cocer / cocinar /koˈθeɾ/ /ko.θiˈnaɾ/ Portuguese cozinhar /ko.ziˈɲaʁ/ Italian cuocere / cucinare /ˈkwɔ.tʃe.re/ /ku.tʃiˈna.re/ Romanian a găti (다름) /a ɡəˈti/ Catalan coure / cuinar /ˈkow.ɾə/ /kujˈna/ Latin coquere /ˈko.kʷe.re/. Serbian кувати /ˈku.ʋa.ti/ Croatian kuhati /ˈku.ha.ti/]]]]. [[[[ or "coc". Doycisa Englisa Espanisa Indonesisa Pilipinasa]]]]. [[[[or "lyoli". Chinese 料理 (liàolǐ). Japanese 料理する /ɾʲoː.ɾi.sɯ.ɾɯ/. Korean 요리하다 /jo.ɾi.ha.da/. ]]]])
 - clasi !r=classic.(Arabisa Doycisa Indonesisa ParsisaPilipinasa RusisaTurkisa)
@@ -328,7 +327,7 @@ time: no.
 //--- bonst !p1=great .(good + est)
 //--- !v=energetic.(very + excite)
 //--- mrsa !adj=obvious.(very + true)
-- cala o!r,v=stir, agitate, whisk , beat, whirl, twirl.
+//- cala o!r,v=stir, agitate, whisk , beat, whirl, twirl.
 - capi !r=head.(spain,indonesia, rumania, turkiye, english)
 - band !adj=closed.(Hindi बंद /bənd/. Urdu بند /bənd/. Bengali বন্ধ /bɔndʱo/. Punjabi ਬੰਦ /bənd/. Gujarati બંધ /bəndʱ/. Marathi बंद /bənd/. Nepali बन्द /bənd/.)
 -- bandz = close.(closed + caustive marker)
@@ -341,7 +340,7 @@ time: no.
 - colr = color.(DovcisaEnglisa Espanisa FransesaPilipinasa Rusisa)
 //-- crlazi=rainbow.(color + )
 - cwa = because. =cuz.(swahili. 3letter is good)
-- so = so.(english)
+- so = so.(Chinese / 所以 suǒyǐ / swɔ˨˩ ji˨˩˦. Cantonese / 所以 so2 ji5 / sɔː˧˥ jiː˩˧. Shanghainese / 所以 / su i. Min Nan / 所以 só͘-í / so i. Hakka / 所以 só-yî / so ji. English / so / soʊ. Nigerian Pidgin / so / so. Pashto / نو no / no. Hindi / तो to / t̪oː.)
 - cita = book.(Arabic, Persian, Turkish, Azerbaijani, Hindi, Punjabi, Urdu, Nepali, Kazakh, Uzbek, Tajik, Kyrgyz, Swahili)
 - cuta = cut.(Arabisa Englisa Espanisa Hindi Vyetnamsa)
 //-- cotil = knife.(cut + tool marker)
@@ -469,7 +468,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 ▲- e.proper noun
 
 - oz !p1=belong.
--- yo !r=have.(chinese)
+-- you !r=have.(chinese. cuz short is best for used lot word)
 --- yoe !v=include.(s)
 ---- yotu = chest.(have + tool suffix)
 ---- yode = pregnancy.(include + baby)
@@ -561,7 +560,6 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - hoi !adj=cold.(mongol, igbo,russian)
 -- gola !adj=hot.(hindi, polish, urdu, bulgarian, persian,)
 - soti !r=sound.
--- sona !r=music.(sound + enjoy)
 --- sonari = intrument.(music + tool)
 -- soul o,o!r=speak.(sound + mention)
 -- siso !r=anthem.(symbol + song)
@@ -575,10 +573,10 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - jiwa !adj=alive.(HindiIndonesisaPilipinasaRusisaTelugusa)
 -- jiwr !r=work. =작동(s)
 --- jiwrz !verb=run. =실행(work + caustive verb marker)
--- molv !adj=dead.(EnglisaEspanisaFransesaHindiParsisaRusisa)
+-- mlite !adj=dead.(French mort /mɔʁ/. Spanish. muerto /ˈmweɾ.to/. Portuguese morto /ˈmoɾ.tu/. Italian morto /ˈmɔɾ.to/. Romanian mort /moɾt/. Catalan mort /mɔɾt/. Latin mortuus /ˈmoɾ.tu.us/. Russian мёртвый /ˈmʲɵɾ.tvɨj/. Polish martwy /ˈmaɾ.tfɨ/. Czech mrtvý /ˈmɾ̩.tviː/. Slovak mŕtvy /ˈmɾ̩ː.tvi/. Ukrainian мертвий /ˈmɛɾ.tvɪj/. Serbian мртав /ˈmɾ̩.taʋ/. Croatian mrtav /ˈmɾ̩.taʋ. Bulgarian мъртъв /ˈmɤɾ.tɐf/. Maltese miet /mɪːt/. Arabic ميت /ˈmaj.jit/. Hebrew מת /met/. Persian مرده /moɾˈde/. Hindi मृत / मरा /mɾ̩t/. /mə.ɾɑː/. Urdu مردہ /ˈmʊɾ.da/. Bengali মৃত /mɾ̩.tɔ/. Punjabi ਮਰਿਆ /mə.ɾɪ.ɑː/. Gujarati મૃત /mɾ̩t/. Marathi मृत /mɾ̩t/. Nepali मृत /mɾ̩t/. Sanskrit मृत /mɾ̩.tɐ/. Amharic ሞተ /ˈmo.tɛ/. Maori mate /ˈma.te/. Hawaiian make /ˈma.ke/. Fijian mate /ˈma.te/. Tongan mate /ˈma.te/)
 --- iehe, yehe = hunt.(kill + animal)
 ---- nui !r=on.
-- hata o!p1=even.(Arabisa Espanisa Swahilisa)
+- hata o!p1=even.(Standard Arabic / حتى ḥattā / ˈħat.taː. Urdu / حتیٰ کہ hattā ke / ɦətːaː ke. Egyptian Arabic / حتى ḥatta / ˈħat.ta. Turkish / hatta / ˈhatːa. Swahili / hata / ˈha.ta. Persian / حتی hattâ / hæˈtːɒː. Levantine Arabic / حتى ḥatta / ˈħat.ta. Sudanese Arabic / حتى ḥatta / ˈħat.ta. Pashto / حتی hattā / hatˈtaː. Uzbek / hatto / hatˈtɒ. Kurdish (Kurmanji) / heta, jî / hɛˈta. Azerbaijani / hətta / hætˈtɑ. Somali / xitaa / ħi.taː. Spanish / hasta / ˈas.ta. Lingala / ata / a.ta. Hindi / तक tak / t̪ək. Hausa / har / har.)
 - hula o!verb=cheer.
 -- aluh o!verb=curse.(a)
 - huc o!verb=judge.
@@ -632,7 +630,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 -- nap !r=inside.(in + noun marker)
 -- yuna o!r=stay.(exist + in)
 - i _= i.(europe, arab, yoruba, swahili, )
-- nyae _r!=female. =girl. =women.(china, korea, vietname, [[[[ 중국어(중국티베트) 女 /ny˨˩˦/ 여성
+- nyae _r,adj!=female. =girl. =women.(china, korea, vietname, [[[[ 중국어(중국티베트) 女 /ny˨˩˦/ 여성
 한국어(한국어족) 녀/여 /njʌ/ 여성
 베트남어(오스트로아시아) nữ /nɨˀ/ 여성
 핀란드어(우랄) nainen /ˈnɑi.nen/ 여성
@@ -722,6 +720,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - juwi = Be careful at.(korea 주의 (注意). vietname chú ý (쭈 이).   china 注意 (zhùyì). japan 注意 (chūi))
 - juncei !verb=respect.(korea 존경. china zūnjìng. vietname tôn kính. japanそんけい)
 - jilapeli !noun=giraffe.(English giraffe /dʒɪˈɹæf/. German Giraffe /ɡiˈʁafə/. Dutch giraffe /ʒiˈʁɑfə/. Swedish giraff /jɪˈʁaf/. Danish giraf /ɡiˈʁɑf/. Norwegian sjiraff /ʃɪˈʁɑf/. Icelandic gíraffi /ˈciː.ʁaf.fɪ/. French girafe /ʒiˈʁaf/. Spanish jirafa /xiˈɾafa/. Portuguese girafa /ʒiˈɾafɐ/. Italian giraffa /dʒiˈɾaffa/. Romanian girafă /dʒiˈɾafə/. Catalan girafa /ʒiˈɾafə/. Russian жираф /ʐɨˈɾaf/. Polish żyrafa /ʐɨˈɾafa/. Czech žirafa /ˈʒɪ.ɾa.fa/. Ukrainian жирафа /ʒɨˈɾafa/. Serbian жирафа /ʒiˈɾafa/. Croatian žirafa /ʒiˈɾafa/. Bulgarian жираф /ʒiˈɾaf/. Greek καμηλοπάρδαλη /ka.mi.loˈpaɾ.ða.li/. Finnish kirahvi /ˈki.ɾɑh.ʋi/. Estonian kaelkirjak /ˈkɑel.kiɾ.jɑk/. Hungarian zsiráf /ˈʒi.ɾaːf/. Irish sioráf /ˈʃɪ.ɾaːf/. Welsh jiráff /ˈdʒɪ.ɾaf/. Basque jirafa /xiˈɾafa/. Albanian gjirafë /ɟiˈɾafə/. Maltese ġiraffa /dʒɪˈɾaf.fa/. Arabic زَرَافَة /zaˈɾaː.fa/. Hebrew ג'ירפה /dʒiˈʁa.fa/. Persian زرافه /zæˈɾɒː.fe/. Turkish zürafa /zyˈɾa.fa/. Azerbaijani zürafə /zyˈɾæ.fæ/. Kazakh жираф /ʒɨˈɾaf/. Uzbek zirafa /ziˈɾa.fa/. Mongolian анааш /aˈnaːʃ/. Armenian ընձուղտ /ənˈd͡zuʁt/. Georgian ჟირაფი /ʒiˈɾa.pʰi/. Hindi जिराफ़ /dʒɪˈɾaːf/. Urdu زرافہ /zɪˈɾaː.fa/. Bengali জিরাফ /ˈdʒi.ɾaf/. Punjabi ਜਿਰਾਫ਼ /dʒɪˈɾaːf/. Gujarati જિરાફ /ˈdʒɪ.ɾaf/. Marathi जिराफ /dʒɪˈɾaf/. Nepali जिराफ /dʒiˈɾaf/. Sinhala ජිරාෆ් /dʒiˈɾaːf/. Telugu జిరాఫీ /dʒiˈɾaː.fiː/. Kannada ಜಿರಾಫೆ /dʒiˈɾaː.fe/. Malayalam ജിറാഫ് /dʒiˈɾaːf/. Thai ยีราฟ /jiː˧.ɾaːf˦˥. Khmer ហ្សីរ៉ាហ្វ /ziː.ɾaːf/. Indonesian jerapah /dʒəˈɾa.pah/. Malay zirafah /ziˈɾa.fah/. Filipino giraffe /dʒɪˈɾaf/. Cebuano hirapa /hiˈɾa.pa/. Javanese jerapah /dʒəˈɾa.pah/Somali geri /ˈɡe.ɾi. Hawaiian kilape /kiˈla.pe/. Samoan giraffe /dʒɪˈɾaf/. Tongan sila /ˈsi.la/. Fijian jirafa /dʒiˈɾa.fa/)
+- junbi !verb=ready to.(korea, japan, vietname, china)
 
 }▲j
 
@@ -757,7 +756,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - l o!p1=the.(haiti creole??, french, italy, spain, portugal, catalunya, arab @ al?!?!?!?!?!?!?!?!!!!!!!?!!!?!)
 -- ola !r=they.(turkiye, chezh, portugues, spainish, serbian, croatian,galysian, bengol, khajah, uzbek,)
 -- lma !r=he.(the + man)
--- lem !r=she.(the + women)
+-- lni !r=she.(the + women)
 - pelv !r,v=fermented.
 -- pega !r=bread.(fermented + wheat)
 - lu o,n!p1=repeat.
@@ -830,11 +829,11 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 -- minu = minute.
 -- mes !u= month.
 
-- m !si=symbol that omit one parameter.
-- ndu !si=symbol that omit two parameter.
-- oat !si=symbol that omit three parameter.
-- pca !si=symbol that omit four parameter.
-- nu !r=human.(afar language cuz human birth place)
+//- m !si=symbol that omit one parameter.
+//- ndu !si=symbol that omit two parameter.
+//- oat !si=symbol that omit three parameter.
+//- pca !si=symbol that omit four parameter.
+- num !r=human.(afar language cuz human birth place)
 -- mucl = race.
 --- muclzi = racist.(race + ist)
 - metr n!r= meter.(french @ mètre @)
@@ -850,7 +849,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - lis !r=mechanics.
 - mr !r=what.//"mr hi" mean "what is this?". (korean. 니제르콩고(만데)
 -- mrh = which.(for ask. what + relative pronoun)
-- myau !r=cat.(sound. china?)
+- icato !r=cat.(English cat /kæt/. German Katze /ˈka.tsə/. Dutch kat /kɑt/. Swedish katt /kat/. Danish kat /kat/. Norwegian katt /kat/. Spanish gato /ˈɡa.to/. Portuguese gato /ˈɡa.tu/. Italian gatto /ˈɡat.to/. Basque katu /ˈka.tu/. Maltese qattus /ˈʔat.tus/. Hebrew חתול /χaˈtul/. Armenian կատու /kɑˈtu/. Georgian კატა /ˈkʼɑ.tʼɑ/. Shona katsi /ˈkat.si/. Sesotho katse /ˈkat.se/. Tswana katse /ˈkat.se/. Afrikaans kat /kat/. Somali bisad /ˈbi.sad/. Zulu ikati /iˈka.ti/
+Xhosa ikati /iˈka.ti/.)
 - mei o,o,o!r=sell.(korea, china)
 -- iem o,o!r=buy.(a)
 - polib o!r=poor.(English, French, Spanish, Portuguese, Italian, Latin, Hindi, Bengali, Punjabi, Gujarati, Marathi, Nepali, Urdu,Arabic, Persian, Urdu, Pashto, Somali)
@@ -885,7 +885,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - misa = example.(arab, hindi, indonesia, persia, swahili, turkiye)
 - jace = negotiate.(arab, persia, turkiye)
 - mesa = table.(spain, hindi, indonesia, persia, philiphine, swahili, telugu, turkiye)
-- men o!r=mean.(arab, english, hindi, persia, swahili, turkiye)
+- mena o!r=mean.(arab, english, hindi, persia, swahili, turkiye)
 - zans !noun=chance.(global word)
 - ajbu = coerce.(arbaic, persian, many lang that releted india)
 - moto = vehicle.(hausa, yoruba, zulu, xhosa, bemba, german's auto?)
@@ -902,23 +902,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - mrxbr = bury.(amharic, indonesia, malay, 티그리냐어)
 - meldu = honey.(French,Spanish,Italian,Portuguese,india,indonesia,malay)
 - maso = meat.(Russian(мясо), Polish(mięso), Czech(maso), Slovak(mäso), Ukrainian(м'ясо), Serbian(meso), Bulgarian(meso), Hindi(मांस), Bengali(মাংস), Gujarati(માંસ), Marathi(मांस), Nepali(मासु), Sinhala(මස්), Telugu(మాంసం), Kannada(ಮಾಂಸ), Sanskrit(मांस))
-- muselcibi = moose.(English moose/ elk /muːs/ /ɛlk/. German Elch /ɛlç/. Swedish älg /ɛlɡ/. Danish elg /ɛlˀ/. Norwegian elg /ɛlɡ/. Icelandic elgur /ˈɛl.ɣʏr/. French élan / orignal /e.lɑ̃/ /ɔ.ʁi.ɲal/. Spanish alce /ˈal.θe/. Portuguese alce /ˈal.sɨ/. Italian alce /ˈal.tʃe/. Romanian elan /eˈlan/. Greek άλκη /ˈal.ci/. Finnish hirvi /ˈhir.ʋi/. Irish mús /muːs/. Welsh elc /ɛlk/. Arabic مُوظ /muːð/. Persian موس /muːs/. Hindi मूस /muːs/. Urdu موس /muːs/. Bengali মূস /muːs/. Punjabi ਮੂਸ /muːs/. Gujarati મૂસ /muːs/. Marathi मूस /muːs/. Nepali मूस /muːs/. Sinhala මූස් /muːs/. Tamil மூஸ் /muːs/. Telugu మూస్ /muːs/. Kannada ಮೂಸ್ /muːs/. Malayalam മൂസ് /muːs/. Sanskrit. मूसः /ˈmuː.sɐh/. Japanese ヘラジカ / ムース /he.ɾa.dʑi.ka/ /muː.sɯ/. Korean 무스 / 엘크 /mu.sɯ/ /el.kʰɯ/. Khmer មូហ្ស /muːh/. Malay moose / elk /muːs/ /ɛlk/. Filipino moose /muːs/. Cebuano moose /muːs/. Javanese moose /muːs. Indonesian rusa besar / moose / ˈru.sa bəˈsar/ /muːs/. Swahili elki / kongoni wa Kaskazini /ˈɛl.ki/ /koˈŋɡo.ni wa kasˈka.zi.ni/Zulu i-eliki /iˈɛ.li.ki/
-Xhosa i-eliki /iˈɛ.li.ki/Amharic ሙስ /mus/
-Oromo moose /muː.se/
-Shona moose /muː.se/
-Chichewa moose /muː.se/
-Lingala moose /muː.se/
-Kikongo moose /muː.se/
-Wolof moose /muː.se/
-Bambara moose /muː.se/
-Fula moose /muː.se/
-Sesotho moose /muː.se/
-Tswana moose /muː.se/
-Maori moose /muː.se/
-Hawaiian moose /muː.se/
-Samoan moose /muː.se/
-Tongan moose /muː.se/
-Fijian moose /muː.se/)
+- muselcibi = moose.(English moose/ elk /muːs/ /ɛlk/. German Elch /ɛlç/. Swedish älg /ɛlɡ/. Danish elg /ɛlˀ/. Norwegian elg /ɛlɡ/. Icelandic elgur /ˈɛl.ɣʏr/. French élan / orignal /e.lɑ̃/ /ɔ.ʁi.ɲal/. Spanish alce /ˈal.θe/. Portuguese alce /ˈal.sɨ/. Italian alce /ˈal.tʃe/. Romanian elan /eˈlan/. Greek άλκη /ˈal.ci/. Finnish hirvi /ˈhir.ʋi/. Irish mús /muːs/. Welsh elc /ɛlk/. Arabic مُوظ /muːð/. Persian موس /muːs/. Hindi मूस /muːs/. Urdu موس /muːs/. Bengali মূস /muːs/. Punjabi ਮੂਸ /muːs/. Gujarati મૂસ /muːs/. Marathi मूस /muːs/. Nepali मूस /muːs/. Sinhala මූස් /muːs/. Tamil மூஸ் /muːs/. Telugu మూస్ /muːs/. Kannada ಮೂಸ್ /muːs/. Malayalam മൂസ് /muːs/. Sanskrit. मूसः /ˈmuː.sɐh/. Japanese ヘラジカ / ムース /he.ɾa.dʑi.ka/ /muː.sɯ/. Korean 무스 / 엘크 /mu.sɯ/ /el.kʰɯ/. Khmer មូហ្ស /muːh/. Malay moose / elk /muːs/ /ɛlk/. Filipino moose /muːs/. Cebuano moose /muːs/. Javanese moose /muːs. Indonesian rusa besar / moose / ˈru.sa bəˈsar/ /muːs/. Swahili elki / kongoni wa Kaskazini /ˈɛl.ki/ /koˈŋɡo.ni wa kasˈka.zi.ni/Zulu i-eliki /iˈɛ.li.ki/. Xhosa i-eliki /iˈɛ.li.ki/Amharic ሙስ /mus/. Oromo moose /muː.se/. Shona moose /muː.se/. Chichewa moose /muː.se/. Lingala moose /muː.se/. Kikongo moose /muː.se/. Wolof moose /muː.se/. Bambara moose /muː.se/. Fula moose /muː.se/. Sesotho moose /muː.se/. Tswana moose /muː.se/. Maori moose /muː.se/. Hawaiian moose /muː.se/. Samoan moose /muː.se/. Tongan moose /muː.se/. Fijian moose /muː.se/)
+- mugita !noun=music.(English music /ˈmjuː.zɪk/. German Musik /muˈziːk/. Dutch muziek /myˈzik/. Swedish musik /mʉˈsiːk/. Danish musik /muˈsik/. Norwegian musikk /mʉˈsik/. French musique /my.zik/. Spanish música /ˈmu.si.ka/. Portuguese música /ˈmu.zi.kɐ/. Italian musica /ˈmu.zi.ka/. Romanian muzică /ˈmu.zi.kə/. Catalan música /ˈmu.zi.kə/. Latin musica /ˈmu.si.ka/. Russian музыка /ˈmu.zɨ.kə/. Polish muzyka /ˈmu.zɨ.ka/. Ukrainian музика /ˈmu.zɨ.kɐ/. Serbian музика /ˈmu.zi.ka/. Bulgarian музика /ˈmu.zi.kɐ/. Greek μουσική /mu.siˈci/. Finnish musiikki /ˈmu.siːk.ki/. Estonian muusika /ˈmuː.si.kɑ/. Basque musika /ˈmu.si.ka/. Albanian muzikë /muˈzi.kə/. Maltese mużika /ˈmuː.zɪ.ka/. Arabic موسيقى /muːˈsiː.qaː/. Hebrew מוזיקה /ˈmu.zi.ka/. Persian موسیقی /muːsiːˈɣiː/. Turkish müzik /myˈzic/. Kurdish muzîk /muˈziːk/. Azerbaijani musiqi /mu.siˈɡi/. Kazakh музыка /muˈzɨ.ka/. Uzbek musiqa /mu.siˈqæ/. Georgian მუსიკა /ˈmu.si.kʼa/. Hindi संगीत /səŋˈɡiːt/. Urdu موسیقی / سنگیت /muːsiːˈqiː/ /səŋˈɡiːt/. Bengali সংগীত /ˈʃɔŋ.ɡit/. Punjabi ਸੰਗੀਤ /səŋˈɡiːt/. Gujarati સંગીત /ˈsəŋ.ɡit/. Marathi संगीत /səŋˈɡiːt/. Nepali संगीत /ˈsəŋ.ɡit/. Sinhala සංගීතය /ˈsaŋ.ɡiː.tə.jə/. Telugu సంగీతం /səŋˈɡiː.tam/. Kannada ಸಂಗೀತ /səŋˈɡiː.tə/. Malayalam സംഗീതം /səŋˈɡiː.tam/. Sanskrit संगीत /səŋˈɡiː.tɐ/. Indonesian musik /ˈmu.sik/. Malay muzik /ˈmu.zik/. Javanese musik /ˈmu.sik/. Filipino musika /ˈmu.si.ka/. Cebuano musika /ˈmu.si.ka/. Burmese ဂီတ /ɡì.ta̰/. Swahili muziki /muˈzi.ki/. Somali muusiko /ˈmuː.si.ko/. Amharic ሙዚቃ /muziˈqa/. Oromo muuziqaa /muːziˈqaː/. Lingala miziki /miˈzi.ki/. Kikongo miziki /miˈzi.ki/. Wolof musig /ˈmu.siɡ/. Malagasy mozika /muˈzi.ka/. Afrikaans musiek /myˈsik/. Samoan musika /muˈsi.ka/. Tongan musika /muˈsi.ka/. Fijian musika /muˈsi.ka/.)
 
 }▲m
 
@@ -948,7 +933,7 @@ Fijian moose /muː.se/)
 -- nico o!r=research.(intend + know)
 - ji o,o!p1= and .(swahili @ na)
 -- ijiu !r=we. =me and you.(me + and + you)
-- hi o!p1=this.
+- ini o!p1=this.(Tamil இது /ˈi.d̪u/. Telugu ఇది /ˈi.d̪i/. Kannada ಇದು /ˈi.d̪u/. Malayalam ഇത് /ˈi.t̪ɨ/. Sanskrit एषः /ˈeː.ʂɐh/Korean 이것 /i.ɡʌt̚/. Vietnamese này /naj˨˩/. Thai นี้ /niː˦˥/. Lao ນີ້ /niː˥˩/. Khmer នេះ /nih/. Indonesian ini /ˈi.ni/. Malay ini /ˈi.ni/. Javanese iki /ˈi.ki/. Cebuano kini /kiˈni/. Swahili hii /ˈhi.i/. Shona ichi /ˈi.tʃi/. Chichewa ichi /ˈi.tʃi/. Tongan ʻeni /ˈʔe.ni/)
 -- hiyo !r=here.(this + place marker)
 -- ihte !t=now.(this + time. seems not used lot, cuz the time is defautly now and must ditinguish for "l te"(the time or then))
 -- !adj=recent.(this + time + near)
@@ -1147,7 +1132,7 @@ Chichewa siyani /si.ja.ni/. Tsonga tshika /tʃʰi.ka. /Chinese 省略 /ʂɤŋ˨�
 - poli = Immediate.
 - pilo = tired. =fatigue.(korea, china)
 - panla = rebel.(japan,china)
-- p o,o!p2= according to .(random)
+- g !=according to. for.(as in "it is difficult for me". random)
 - pucu = adverb.(chinese, japanese, vietnamese)
 - pwan !prep= aginst.(chinese, vietnamese, japanese, korean)
 - pelep !adj=perfect.(spain,portugal,italy,german,dutch,dannish,indonesia,malay,zulu,xhosa,sotho)
@@ -1176,6 +1161,7 @@ Chichewa siyani /si.ja.ni/. Tsonga tshika /tʃʰi.ka. /Chinese 省略 /ʂɤŋ˨�
 Urdu کبوتر /kə.buː.t̪əɾ/. Punjabi ਕਬੂਤਰ /kə.buː.t̪əɾ/
 Gujarati કબૂતર /kə.buː.t̪əɾ/. Marathi कबूतर /kə.buː.t̪əɾ/. French pigeon /pi.ʒɔ̃/. English pigeon /ˈpɪ.dʒən/. Wolof pitax /ˈpi.tax/. Shona njiva /ˈndʒi.ʋa/. Zulu ijuba /iˈdʒu.ɓa/. 
 Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈtʃo.ne/. Icelandic dúfa /ˈtuː.va/. Swedish duva /ˈdʉː.va/)
+- plita !verb=recive.(Hindi / प्राप्त करना /praːpt kərnaː/. Persian / دریافت کردن /dæɾˈjɒːft/. Nepali / प्राप्त गर्नु /prapt ɡʌrnu/. Russian / принимать /prʲɪnʲɪˈmatʲ/. Romanian / primi /priˈmi/. Czech / přijmout /ˈpr̝̊ɪjmou̯t/. Indonesian / menerima (terima) /təˈrima/. Turkish / teslim almak /tesˈlim aɫˈmak/. Sundanese / narima (tarima) /tarima/.)
 
 }▲p
 
@@ -1216,10 +1202,10 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 -- sabejci = soviet union.
 -- swrul = seoul.
 -- syrxhai = shanghai.
--- saxtpetelv = saint peterburg.
--- suomi = suomi.
--- sbeliye = sweden.
--- stogholv = stokholm.
+-- saxtpitilvbulvc = saint peterburg.(russian)
+-- suomi = finland.(finland)
+-- sbeliye = sweden.(sweden)
+-- stogholvm = stokholm.(sweden)
 -- slobensco = slobacia.
 -- sulia = syria.
 -- saudima = saudi arabia.
@@ -1281,7 +1267,7 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 -- siu o,n!t=effort to.
 -- sico o!r=learn.
 - sama o!p1=same.(Englisa Indonesisa SwahilisaSwerisa)
-- ada o!p1=diffrent. =other.(india, omoro)
+- bena !adj1=diffrent. =other.(Hindi विभिन्न /ʋɪˈbʱɪn.nə/. Bengali বিভিন্ন /bi.bʱin.nɔ/. Gujarati ભિન્ન /bʱin.nə/. Marathi भिन्न /bʱin.nə/. Kannada ವಿಭಿನ್ನ /ʋi.bʱin.na/. Telugu భిన్నమైనది /bʱin.nə.mai.na.d̪i/. Sanskrit भिन्नः /bʱin.nɐh/. Indonesian berbeda /bərˈbe.da/. Malay berbeza /bərˈbe.za/. Javanese beda /ˈbe.dɔ/. Sundanese béda /ˈbe.da/)
 - segs !r=sex.(global word)
 -- srja = gender.(s)
 - //sah !r=stock. =share. =주식.
@@ -1347,6 +1333,7 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 - sixham !noun= 힌디어: सिंह (싱 / 싱하) 산스크리트어: सिंह (싱하) 벵골어: সিংহ (싱호) 펀자브어: ਸ਼ੇਰ (셰르 - 페르시아어 유래 혼용) / ਸਿੰਘ (싱) 네팔어: सिंह (싱하) 싱할라어: සිංහයා (싱하야) 타밀어: சிங்கம் (싱감) 텔루구어: సింహం (싱함) 태국어: สิงโต (싱또) 라오어: ສິງ (싱) 인도네시아어 / 말레이어: Singa (싱아))
 - srcox !verb= success.(korea 성공. china chénggōng. vietname thành công. japan せいこう)
 -- xocrs !verb= fail.(a)
+- pllab !noun=slab.(English slab /slæb/. Bambara slab /slab/. Burmese slab /slab/. Cebuano slab /slab/. Chichewa slab /slab/. Dogri स्लैब /slæb/. Ewe slab /slab/. Frisian slab /slab/. Haitian Creole slab /slab/. Hausa slab /slab/. Hmong slab /slab/. Igbo slab /slab/. Ilocano slab /slab/. Javanese slab /slab/. Krio slab /slab/. Lingala slab ya monene /slab ja moˈne.ne/. Luganda slab /slab/. Malagasy slab /slab/. Maithili स्लैब /slæb/.Marathi स्लॅब /slæb/. Mizo slab /slab/. Odia ସ୍ଲାବ୍ /slab/. Oromo slab /slab/. Pashto سلیب /sleb/. Punjabi ਸਲੈਬ /səˈlaib/. Sanskrit स्लैब /slæb/. Shona slab /slab/. Sindhi سليب /sleb/.Tigrinya ስላብ /sɨˈlab/. Twi slab /slab/. Urdu سلیب /sleb/. Zulu i-slab /iˈslab/. Konkani स्लॅब /slæb/. Japanese スラブ /ˈsuɾabu/. Belarusian пліта /ˈplita/. Bulgarian плоча /ˈplɔtʃa/. Croatian ploča /ˈplɔtʃa/. Dutch plaat /plaːt/. Estonian plaat /plaːt/. German Platte /ˈplatə/. Latvian plāksne /ˈplaːksne/. Lithuanian plokštė /ˈplɔkʃteː/. Macedonian плоча /ˈplɔtʃa/. Norwegian plate /ˈplɑːtə/. Polish płyta /ˈpwɨta/. Russian плита /plʲɪˈta/. Serbian плоча /ˈplɔtʃa/. Slovenian plošča /ˈplɔʃtʃa/. Swedish platta /ˈplatːa/. Tajik плита /plita/. Tatar плитә /pliˈtæ/. Turkmen plita /plita/. Ukrainian плита /plɪˈta/. Uzbek plita /plita/. Yiddish פּלאַטע /ˈplatə/. Albanian pllakë /ˈplakə/. Greek πλάκα /ˈplaka/. Sesotho letlapa /leˈtlapa/. Sepedi letlapa /leˈtlapa/. )
 
 }▲s
 
@@ -1503,22 +1490,20 @@ xx !r=cry.
 - color.
 -- yal !r=yellow.
 
-- organism's
--- yao !r,v=bite.(chinese)
--- yrm !r,v=eat.
-
+- catuma !r,v=bite.(Hindi काटना /ˈkɑːʈ.nɑː/. Gujarati કાટવું /ˈkɑːʈ.ʋũ/. Nepali काट्नु /ˈkɑːʈ.nu/. Telugu కాటు /ˈkɑː.ʈu/. Tamil கடி /ˈkə.ɖi/. Malayalam കടിക്കുക /kɐˈɖik.ku.ka/. Kannada ಕಚ್ಚುವುದು /ˈkɐtʃ.tʃu.ʋu.d̪u/. Thai กัด /ˈkat̚/. Lao ກັດ /ˈkat̚/. Burmese ကိုက် /ˈkaiʔ/. Khmer ខាំ /ˈkʰam/. Vietnamese cắn /ˈkan/. Bengali কামড় /ˈka.mɔɽ/. Japanese 噛む /ˈka.mɯ/. Quechua kaniy /ˈka.nij/. Swahili kuuma /kuˈu.ma/. Kinyarwanda kuruma /kuˈɾu.ma/. Luganda okuluma /o.kuˈlu.ma/. Zulu luma /ˈlu.ma/ / ukuluma /u.kuˈlu.ma/. Xhosa luma /ˈlu.ma/. Sesotho loma /ˈlo.ma/. Sepedi loma /ˈlo.ma/. Tsonga luma /ˈlu.ma/. Chichewa kuluma /kuˈlu.ma/. Shona kuruma /kuˈɾu.ma/.)
+-- cala !r,v=eat.(Arabic أكل /ˈʔa.ka.la/. Georgian ჭამა /ˈtʃʼɑ.mɑ/. Hindi खाना /ˈkʰɑː.nɑː/. Urdu کھانا /ˈkʰɑː.nɑː/. Bengali খাওয়া /ˈkʰa.wa/. Punjabi ਖਾਣਾ /ˈkʰɑː.ɳɑː/. Gujarati ખાવું /ˈkʰɑː.ʋũ/. Marathi खाणे /ˈkʰɑː.ɳe/. Nepali खानु /ˈkʰɑː.nu/. Sinhala කනවා /ˈkɑ.nə.ʋɑː/. Swahili kula /ˈku.la/. Lingala kolia /koˈli.a/. Fijian kana /ˈka.na/. Maori kai /kai/. Tongan kai /kai/. [[[[or zinnu Chinese 吃, Hausa ci, telugu, tamil, cannada]]]]. [[[[or mrba. iirc indonesia, korea, turk, a part of africa]]]])
 - v o,o!2p=.(  [this word]   =  . yellow apple.)
 - e = be. =is. =am. =are.(italy,portugues. cuz short is good)
 - juji !r=mouse.
 - yu
 yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish only and sole)
-- yema = savage.(chinese)
-- yac = Approximately.(japanese, korean, turkiye,)
-- you !r=oil.
+- balvsi !adj= savage.(English barbarian /bɑːˈbɛəriən/(Stop acting like a barbarian). Urdu وحشی vahśī /ʋəɦʃiː/. Turkish vahşi /vahˈʃi/. Persian وحشی vahši /væhˈʃiː/. Pashto وحشي waḥši /wahˈʃi/. Uzbek vahshiy /vahˈʃij/. Sindhi وحشي waḥśī /ʋəɦʃiː/. Somali waxshi /waħʃi/. Azerbaijani vəhşi /væhˈʃi/. French barbare /baʁ.baʁ/. Spanish bárbaro /ˈbaɾ.βa.ɾo/. greek βάρβαρος)
+- yac = Approximately.(japanese, korean, turkiye,. short is good cuz who use this word might have conscience)
+- oil !r=oil.(global. [[[[or mapla. Swahili mafuta /maˈfu.ta/. Lingala mafúta /maˈfu.ta/. Kikongo mafuta /maˈfu.ta/. Chichewa mafuta /maˈfu.ta/. Rwanda-Rundi amavuta /a.maˈvu.ta/. Luganda amafuta /a.maˈfu.ta/. Zulu amafutha /a.maˈfu.tʰa/. Xhosa amafutha /a.maˈfu.tʰa/. Russian масло /ˈmas.lə/.Ukrainian масло /ˈmas.lo/.Bulgarian масло /masˈlɔ/. Serbian масло /ˈmas.lo/. Croatian maslo /ˈmas.lo/. Czech máslo /ˈmaːs.lo/]]]]
 - yase = key.(as in car key. not piano key. korea, philiphine, china)
 - yulu = worry.(china, japan)
 - yehudi = jew.(israel)
-- yea = yes.(german ya. english yes. korean ye. france Ouais. japan ええ. Sardinian eya. Welsh le. Igbo Ee. Syrian Arabic eh.)
+- hai = yes.(Hindi (informal) हाँ hā̃, Bengali হ্যাঁ hễ, Punjabi ਹਾਂ hā̃,  etc. Cantonese 係 hai. Arabic نَعَم naʕam. Japanese はい hai. Comanche haa,. china hao. [[[[or yea. german ya. english yes. korean ye. france Ouais. japan ええ. Sardinian eya. Welsh le. Igbo Ee. Syrian Arabic eh.]]]])
 
 }▲y
 
