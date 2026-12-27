@@ -139,7 +139,7 @@ time: no.
 - asc !r=troops, army.
 - asi !v=sorry.
 - ase !a=origin. =source.
-- bobo !a=.dumb, stupid, foolish.(EspanisaIndonesisaKoreasaPilipinasaSwahilisa)
+- boboda !adj=dumb =stupid. =foolish. =idiot.(Serbian / будала /buˈda.la/. Croatian / budala /buˈda.la/. Bosnian / budala /buˈda.la/. Albanian / budalla /buˈda.ɫa/. Swedish / dumbom /ˈdɵm.bɔm/. Swedish / dåre /ˈdoː.ɾɛ/. indonesia bodoh. swahili budu. Lingala bozoba /boˈzo.ba/. Wolof bob /bob/. Bambara bɔlɔ /bɔ.lɔ/)
 - smat !a=smart.(global wrod. smartphone, smart TV)
 - ax =.(subject marker. tagalog)
 - anima !u=animation.
@@ -152,8 +152,8 @@ time: no.
 - andi !adj= stable.
 -- idna !adj= mess.(a)
 - apis = affix.
-- ait !v= lack.(yoruba)
--- tia !v= over.
+- colax !v= lack.(Indonesian / kekurangan / \[kuraŋ\]. Telugu / కొరవడు / \[korawaɖu\]. Swahili / kosa / \[ˈkosa\]. Tagalog / kulang / \[ˈkulaŋ\]. Tamil / குறைவுபடு / \[kurai\]. Cantonese / 缺乏 / \[kʰyːt˧ fɐt˨\]. Javanese / kurang / \[kuraŋ\]. Amharic / ጎደለ / \[ɡoddələ\]. Kannada / ಕೊರತೆಯಾಗು / \[korate\]. Malayalam / കുറവുണ്ടാകുക / \[kurawɯ\]. Sundanese / kurang / \[kuraŋ\]. Cebuano / kulang / \[ˈkula. Hausa / rasa / \[ràsaː\].)
+-- xaloc !verb=overflow with.(a)
 --- tili = too. =overly.(over + adverb suffix. last letter is removed for efficiency)
 - ata = come.
 - oli = original.(europe,turk,south asia,somali, amharic(idk). Latin (originalis, origo), English (original, origin), Spanish (original, origen), French (original, origine), Portuguese (original, origem), Italian (originale, origine), Catalan (original, origen), Romanian (original, origine), German (original, originell), Dutch (origineel), Swedish (original), Norwegian (original), Danish (original), Polish (oryginalny), Czech (originální), Russian (оригинальный - original'nyy), Ukrainian (оригінальний - oryhinal'nyy), Indonesian (orisinal, original), Malay (orisinal, original), Filipino / Tagalog (orihinal), Cebuano (orihinal), Vietnamese (ô-ri-gin - loanword), Maltese (oriġinali))
@@ -213,7 +213,7 @@ time: no.
 -- uwij = oppres.(a)
 //--- uwijyo = jail.(oppres + location suffix)
 -- jeyao !r=independent.(s)
-- b !v=become. =to start.
+- b !v=become. =start. =begin.(Standard Arabic / بدأ / \[ˈbadaʔa\]. Egyptian Arabic / بدأ / \[ˈbadaʔ\]. Vietnamese / bắt đầu / \[ɓat˧˥ ɗəw˨˩\]. Sudanese Arabic / بدا / \[ˈbada\]. Lingala / kobanda / \[banda\]. Khmer / ចាប់ផ្តើម / \[cap pʰdaəm\]. Sinhala / පටන් ගන්නවා / \[paʈan\]. Kazakh / бастау / \[bɑsˈtɑw\]. Turkish / başlamak / \[baʃɫaˈmak\]. Levantine Arabic / بلّش / \[ˈballaʃ\]. Uzbek / boshlamoq / \[bɒʃlaˈmɒq\]. Azerbaijani / başlamaq / \[bɑʃlɑˈmɑx\]. English / begin / \[bɪˈɡɪn\]. German / beginnen / \[bəˈɡɪnən\]. Nigerian Pidgin / bigin / \[biˈɡin\]. Dutch / beginnen / \[bəˈɣɪnə(n)\]. Yoruba / bẹ̀rẹ̀ / \[bɛ̀rɛ̀\]. Somali / bilaabid / \[bilaːbid\]. Igbo / bido / \[bido\].)
 -- bnohuir = 꺼지다.(become + no + fire)
 - bmemb !v=join.(become + memebr)
 -- bsa = happen.(become + true)
@@ -278,6 +278,7 @@ time: no.
 - bawe = defend.(china 保卫 “baw wey”. Vietname bảo vệ “bau ve”)
 - bananna = banana.(English, Korean, Japanese, Mongolian, Kazakh, Uzbek, Kyrgyz, Tajik, Hebrew, Azerbaijani, Georgian, Armenian, Spanish, Portuguese, French, German, Italian, Dutch, Russian, Ukrainian, Polish, Czech, Slovak, Hungarian, Romanian, Bulgarian, Greek, Swedish, Norwegian, Danish, Finnish, Icelandic, Estonian, Latvian, Lithuanian, Irish, Welsh, Albanian, Croatian, Serbian, Slovenian, Zulu)
 - byoen = hospital.(korea 병원 (病院). china (bìngyuàn). vietname  (bệnh viện). japan  (びょういん))
+- bunaun !adj=brown.(Standard Arabic / بنّي / [ˈbunni]. Egyptian Arabic / بني / [ˈbunni]. Somali / bunni / [bunni]. English / brown / [braʊn]. French / brun / [bʁœ̃]. German / braun / [braʊn]. Nigerian Pidgin / braun / [braun]. Polish / brązowy / [brɔw̃ˈzɔvɨ]. Dutch / bruin / [brœyn]. Cebuano / brawon / [ˈbrawun]. Hindi / भूरा / [bʱuːraː]. Urdu / بھورا / [bʱuːraː]. Western Punjabi / بھورا / [pùːraː]. Gujarati / ભૂરું / [bʱuːrũ]. Bhojpuri / भूअर / [bʱuːər]. Maithili / भूरा / [bʱuːraː]. Hungarian / barna / [ˈbɒrnɒ]. Amharic / ቡናማ / [bunːama]. Oromo / bunaama / [bunaːma].)
 
 }▲b
 
@@ -317,11 +318,11 @@ time: no.
 -- hen !r=politics.
 - cali !r=empty.(ArabisaHindiKarnatakasaNiponsaParsisaTelugusa)
 //-- lac=full.
-- crm o!p1=little . =bit. =less.(india)
+- tyen !adv=little . =bit. =less.(Mandarin Chinese diǎn /tjɛn˨˩˦/. Amharic tɨnnɨsh /tɨnnɨʃ/. Yoruba díẹ̀ /díɛ̀/. Odia ṭike /ʈike/.)
 -- crmst !adj=minimum.(bit + est)
--- mrc o!p1=very.(a)
+-- bacu o!p1,adv=very.(Hindi bahut /bəˈhut/. Urdu bahut /bəˈhut/. Punjabi bahut /bəˈhut/. Bengali bohut /bɔˈhut/. Zulu kakhulu /kaˈkʰu.lu/. Xhosa kakhulu /kaˈkʰu.lu/. Bengali khub /kʰub/. Gujarati khub /kʰub/. Marathi khup /kʰup/. Nepali khub /kʰub/.)
 --- mrcst !adj=most.(as in im most good person)
--- mdanu !r=titan.(very + big + human)
+-- baglnu !r=titan.(very + big + human)
 --- mban = run.(very + fast + walk)
 //--- mrsmat = genious.(very + smart)
 //--- bonst !p1=great .(good + est)
@@ -404,14 +405,12 @@ Indonesisa Turkisa)
 
 - ci s!r=that.(as in it mean that A is B)
 - sun !r=dignity.
-- jna !v=know.(검토
-
-jna = know.(hindi जानना /ˈdʒɑːn.naː/. Urdu جاننا /ˈdʒɑːn.naː/. Punjabi ਜਾਣਨਾ /ˈdʒɑːɳ.naː/. Gujarati જાણવું /ˈdʒɑːɳ.ʋũ/. Marathi जाणणे /ˈdʒaːɳ.ɳe/. Nepali जान्नु /ˈdʒɑn.nu/. Bengali জানা /ˈdʒa.na/. Sanskrit ज्ञा (jñā) /dʒɲaː/. Russian знать /znatʲ/. Polish znać /znat͡ɕ/. Czech znát /znaːt/. Ukrainian знати /ˈzna.tɪ/. Serbian знати /ˈzna.ti/. Croatian znati /ˈzna.ti/. Bulgarian зная /ˈzna.jə/.))
+- jna = know.(hindi जानना /ˈdʒɑːn.naː/. Urdu جاننا /ˈdʒɑːn.naː/. Punjabi ਜਾਣਨਾ /ˈdʒɑːɳ.naː/. Gujarati જાણવું /ˈdʒɑːɳ.ʋũ/. Marathi जाणणे /ˈdʒaːɳ.ɳe/. Nepali जान्नु /ˈdʒɑn.nu/. Bengali জানা /ˈdʒa.na/. Sanskrit ज्ञा (jñā) /dʒɲaː/. Russian знать /znatʲ/. Polish znać /znat͡ɕ/. Czech znát /znaːt/. Ukrainian знати /ˈzna.tɪ/. Serbian знати /ˈzna.ti/. Croatian znati /ˈzna.ti/. Bulgarian зная /ˈzna.jə/.))
 -- jnwe o!r=understand.(know + why)
 -- jnme o!r=interpret.(know + mean)
 - =under.
--- dau !r=down.
---- uad !r=up.
+-- dau !r,noun=down.
+--- uad !r,noun=up.
 - rni !r=place(+suffix for place)
 - telv !r=earth.(romance, uzbek, ajerbaijan,)
 -- telvlo = geology.(earth + ology)
@@ -420,7 +419,7 @@ jna = know.(hindi जानना /ˈdʒɑːn.naː/. Urdu جاننا /ˈdʒɑːn
 - doc !r=document.
 - dle !r=tree.
 -- dlsn= forest.(tree + gruop.)
-- dui n!r=few. =less.
+- olpo n!r=few. =less.(Bengali / অল্প / [ɔlpo]. Odia / ଅଳ୍ପ / [ɔɭpɔ]. Igbo / ole na ole / [ole]. Assamese / অলপ / [ɔlɔp]. French / peu / [pø]. Spanish / pocos / [ˈpokos]. Portuguese / poucos / [ˈpokus]. Italian / pochi / [ˈpɔːki].)
 -- mti n!r=many.(DoycisaEnglisaEspanisaFransesaRusisa)
 - d !r=timr marker.(random)
 - dag !r=mountain.(turkiye)
@@ -461,7 +460,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 ▼- e.proper noun{
 
 -- espanya = spain.(spain)
--- ella = greece.(greek)
+-- ellada = greece.(greek)
 -- espelanto = esperanto.
 -- eulo = europe.
 -- eabin syuwedixa = erwin schrödinger.
@@ -572,11 +571,10 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 -- olho !r=skin.(organism + shell)
 -- hoij !r=leather.
 - jiwa !adj=alive.(HindiIndonesisaPilipinasaRusisaTelugusa)
--- jiwr !r=work. =작동(s)
+-- jiwr !r=work. =작동(s). =on.
 --- jiwrz !verb=run. =실행(work + caustive verb marker)
 -- mlite !adj=dead.(French mort /mɔʁ/. Spanish. muerto /ˈmweɾ.to/. Portuguese morto /ˈmoɾ.tu/. Italian morto /ˈmɔɾ.to/. Romanian mort /moɾt/. Catalan mort /mɔɾt/. Latin mortuus /ˈmoɾ.tu.us/. Russian мёртвый /ˈmʲɵɾ.tvɨj/. Polish martwy /ˈmaɾ.tfɨ/. Czech mrtvý /ˈmɾ̩.tviː/. Slovak mŕtvy /ˈmɾ̩ː.tvi/. Ukrainian мертвий /ˈmɛɾ.tvɪj/. Serbian мртав /ˈmɾ̩.taʋ/. Croatian mrtav /ˈmɾ̩.taʋ. Bulgarian мъртъв /ˈmɤɾ.tɐf/. Maltese miet /mɪːt/. Arabic ميت /ˈmaj.jit/. Hebrew מת /met/. Persian مرده /moɾˈde/. Hindi मृत / मरा /mɾ̩t/. /mə.ɾɑː/. Urdu مردہ /ˈmʊɾ.da/. Bengali মৃত /mɾ̩.tɔ/. Punjabi ਮਰਿਆ /mə.ɾɪ.ɑː/. Gujarati મૃત /mɾ̩t/. Marathi मृत /mɾ̩t/. Nepali मृत /mɾ̩t/. Sanskrit मृत /mɾ̩.tɐ/. Amharic ሞተ /ˈmo.tɛ/. Maori mate /ˈma.te/. Hawaiian make /ˈma.ke/. Fijian mate /ˈma.te/. Tongan mate /ˈma.te/)
 --- iehe, yehe = hunt.(kill + animal)
----- nui !r=on.
 - hata o!p1=even.(Standard Arabic / حتى ḥattā / ˈħat.taː. Urdu / حتیٰ کہ hattā ke / ɦətːaː ke. Egyptian Arabic / حتى ḥatta / ˈħat.ta. Turkish / hatta / ˈhatːa. Swahili / hata / ˈha.ta. Persian / حتی hattâ / hæˈtːɒː. Levantine Arabic / حتى ḥatta / ˈħat.ta. Sudanese Arabic / حتى ḥatta / ˈħat.ta. Pashto / حتی hattā / hatˈtaː. Uzbek / hatto / hatˈtɒ. Kurdish (Kurmanji) / heta, jî / hɛˈta. Azerbaijani / hətta / hætˈtɑ. Somali / xitaa / ħi.taː. Spanish / hasta / ˈas.ta. Lingala / ata / a.ta. Hindi / तक tak / t̪ək. Hausa / har / har.)
 - hula o!verb=cheer.
 -- aluh o!verb=curse.(a)
@@ -607,6 +605,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - hoculle = stilts.(러시아어 (Russian): ходули [호둘리] 우크라이나어 (Ukrainian): ходулі [호둘리] 벨라루스어 (Belarusian): хадулі [하둘리] 폴란드어 (Polish): szczudła [슈추드와] 체코어 (Czech): chůdy [후디] 슬로바키아어 (Slovak): choduľe [호둘레] 불가리아어 (Bulgarian): кокили [코킬리] 마케도니아어 (Macedonian): кокили [코킬리] 세르비아어 (Serbian): штуле [슈툴레] 크로아티아어 (Croatian): štule [슈툴레] 보스니아어 (Bosnian): štule [슈툴레] 슬로베니아어 (Slovenian): hodulje [호둘레])
 - heipu = be happy at.(Chinese 幸福(xìngfú), Japanese 幸福(kōfuku), Vietnamese hạnh phúc(phúc), English happy, Welsh hapus, Korean 행복(haeng-), Maori harikoa, Hawaiian hauʻoli)
 - pyesiena = hyena.(Swahili fisi /ˈfi.si/. Zulu impisi /imˈpi.si/. Xhosa impisi /imˈpi.si/. Chichewa fisi /ˈfi.si/. Lingala fisi /ˈfi.si/. Kikongo fisi /ˈfi.si/. Sesotho phiri /ˈpʰi.ɾi/. Tswana phiri /ˈpʰi.ɾi/. Japanese ハイエナ (haiena). /ha.i.e.na/. Korean 하이에나 (haiena) /ha.i.e.na/. English hyena /haɪˈiː.nə/. German Hyäne /hyˈɛː.nə/. Dutch hyena /hiˈeː.naː/. Swedish hyena /hyˈeː.na/. Danish hyæne /hyˈɛː.nə/. Norwegian hyene /hyˈeː.nə/.Icelandic híena /ˈhiː.ɛ.na/. French hyène /jɛn/. Spanish hiena /ˈje.na/. Portuguese hiena /iˈɛ.nɐ/. Italian iena /ˈjɛ.na/. Romanian hienă /hiˈe.nə/. Catalan hiena /iˈɛ.nə/. Latin hyaena /hyˈae̯.na/. Russian гиена /ɡʲɪˈe.nə/. Polish hiena /ˈxjɛ.na/. Czech hyena /ˈɦɪ.ɛ.na/. Ukrainian гієна /ɦiˈje.nɐ/. Serbian хијена /xiˈje.na/. Croatian hijena /xiˈje.na/. Bulgarian хиена /xiˈɛ.nə/. Greek ύαινα /ˈi.e.na/. Finnish hyeena /ˈhy.eː.nɑ/. Hungarian hiéna /ˈhi.eː.nɒ/. Irish hiéana /ˈhi.eː.nə/. Welsh udfil / hiena /ˈɨd.vil/ /hiˈɛ.na/. Basque hiena /iˈe.na/. Albanian hienë /hiˈɛ.nə/. Maltese jena /ˈjɛ.na/) 
+- holisa !noun=fox.(Mandarin Chinese / 狐狸 / [xu˧˥ li]. Hindi / लोमड़ी / [loːmɽiː]. Urdu / لومڑی / [loːmɽiː]. Maithili / लोमड़ी / [loːmɽiː]. Sindhi / لومڙي / [loːmɽiː]. Russian / лиса / [lʲɪˈsa]. Polish / lis / [lʲis]. Ukrainian / лисиця / [lɪˈsɪtsʲɐ]. Czech / liška / [ˈlɪʃka]. Tamil / நரி / [nari]. Kannada / ನರಿ / [nari].)
 
 }▲h
 
@@ -644,7 +643,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - musi o!r,v=ignore.(east asia, hausa? @ watsi)
 - cuna o!r=mind. =care.(hausa, swahili, zulu, xhosa, cosan, chichewa, lingela. cuz afrian is tooooo few. if not matter, maybe indonesian near's peduli?. or india's palvwa, or middle east htam. )
 - impe !r=empire.(arab, germany, english, spain, france, persia, philphine, russia, turkiye)
-- co = to.//as in i go to you.(어족 언어 원어 IPA인도유럽(인도아리아) 힌디어 को /ko/인도유럽(인도아리아) 우르두어 کو /ko/인도유럽(인도아리아) 벵골어 -কে /-ke/인도유럽(인도아리아) 마라티어 कडे /kəɖe/드라비다 타밀어 -க்கு /-kku/드라비다 텔루구어 -కి /-ki/드라비다 칸나다어 -ಗೆ /-ɡe/니제르콩고(반투) 스와힐리어 kwa /kwa/니제르콩고(반투) 줄루어 ku- /ku/니제르콩고(반투) 코사어 ku- /ku/니제르콩고(반투) 쇼나어 ku /ku/니제르콩고(반투) 치체와어 ku /ku/니제르콩고(반투) 키콩고어 ku /ku/오스트로네시아 인도네시아어 ke /kə/오스트로네시아 말레이어 ke /kə/오스트로네시아 마오리어 ki /ki/오스트로네시아 피지어 ki /ki/오스트로네시아 통가어 ki /ki/아프로아시아 소말리어 ku /ku/,)
+- co !prep= to. =into.//as in i go to you.(어족 언어 원어 IPA인도유럽(인도아리아) 힌디어 को /ko/인도유럽(인도아리아) 우르두어 کو /ko/인도유럽(인도아리아) 벵골어 -কে /-ke/인도유럽(인도아리아) 마라티어 कडे /kəɖe/드라비다 타밀어 -க்கு /-kku/드라비다 텔루구어 -కి /-ki/드라비다 칸나다어 -ಗೆ /-ɡe/니제르콩고(반투) 스와힐리어 kwa /kwa/니제르콩고(반투) 줄루어 ku- /ku/니제르콩고(반투) 코사어 ku- /ku/니제르콩고(반투) 쇼나어 ku /ku/니제르콩고(반투) 치체와어 ku /ku/니제르콩고(반투) 키콩고어 ku /ku/오스트로네시아 인도네시아어 ke /kə/오스트로네시아 말레이어 ke /kə/오스트로네시아 마오리어 ki /ki/오스트로네시아 피지어 ki /ki/오스트로네시아 통가어 ki /ki/아프로아시아 소말리어 ku /ku/,)
 - ida =.(end speech)
 - inti = wait.(arab, hindi, persia)
 - intr=between. =inter.(germany, english, spain, france ,hindi, indonesia, russia, telugu)
@@ -763,7 +762,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - lu o,n!p1=repeat.
 - lial o!p1=real .(europe lot. bit global)
 - seudo o!p1=fake.(Doycisa Englisa Espanisa Fransesa RusisaTurkisa)
-- leg !r=law.
+- selia !noun=law.(Swahili / sheria / \[ʃeˈria\]. Oromo / seera / \[seːra\]. Fula / sariya / \[sarija\]. cuz african is few.)
 - tolac o,o,n!r=push.(Russian / толкать / tɐɫˈkatʲ. Hausa / tura / túːràː. Tagalog / itulak / ʔiˈtulak. Hungarian / tol / tol. Assamese / ঠেলা / tʰela. Kazakh / итеру / ɪtʲɪˈrʊw. "cuz this langs is few")
 --  calot o,o,n!r=pull.
 - pesa !r=money.(Hindi / पैसा / pɛːsaː. Bengali / পয়সা / pɔjʃa. Urdu / پیسہ / pɛːsaː. Marathi / पैसा / pɛːsaː. Western Punjabi / پیسہ / pɛːsaː. Swahili / pesa / ˈpesa. Swahili / fedha / ˈfeða. Gujarati / પૈસા / pɛːsa. Bhojpuri / पइसा / pəisaː. Burmese / ပိုက်ဆံ / paɪʔsʰàɴ. Maithili / पैसा / pɛsa. Sindhi / پئسا / pəisaː. Nepali / पैसा / pʌisa. Assamese / পইচা / pɔisa.)
@@ -771,20 +770,20 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - economi !r=economy.(Doycisa Ökonomi. e Englisa economy. Espanisa economía. Fransesa économie. Indonesisa ekonomi. Pilipinasa ekonomiya. Rusisa экономия “ekonomiya”. Turkisa ekonomi)
 - luda !r=wheel.(Portuguese / roda / [ˈʁɔdɐ]. Indonesian / roda / [ˈroda]. Javanese / rodha / [roɖɔ]. Italian / ruota / [ˈrwɔːta]. Minnan / 輪仔 / [lun a]. Sundanese / roda / [roda]. Romanian / roată / [ˈro̯atə]. Greek / ρόδα / [ˈroða]. French / roue / [ʁu]. Cantonese / 轆 / [lʊk˥]. Thai / ล้อ / [lɔ́ː]. Lingala / roue / [ru]. Mandarin Chinese / 轮 / [lwən˧˥]. Shanghainese / 轮盘 / [ləŋ bø]. Hakka / 輪仔 / [lin e]. Spanish / rueda / [ˈrweða]. German / Rad / [ʁaːt].)
 - lezitu !r=receipt. =영수증.(Englisa Espanisa Fransesa Hindi IndonesisaItalisa Parsisa Pilipinasa Portugalsa Swahilisa Telugusa)
-- zyrla o!r=ride.(Hindi / चढ़ना / \[tʃəɽʱnaː\]. Bengali / চড়া / \[tʃɔɽa\]. Urdu / چڑھنا / \[tʃəɽʱnaː\]. Bhojpuri / चढ़ल / \[tʃəɽʱəl\]. Odia / ଚଢ଼ିବା / \[tʃɔɽʱiba\]. Maithili / चढ़ब / \[tʃəɽʱəb\]. Mandarin Chinese / 骑 / \[tɕʰi˧˥\])
+- zilai o!r=ride.(Hindi चढ़ना [tʃəɽʱnaː]. Bengali চড়া [tʃɔɽa]. Urdu چڑھنا [tʃəɽʱnaː]. Bhojpuri चढ़ल [tʃəɽʱəl]. Odia ଚଢ଼ିବା [tʃɔɽʱiba]. Maithili चढ़ब [tʃəɽʱəb]. Mandarin Chinese 骑 [tɕʰi˧˥]. English ride [raɪd]. Scots ride [rəid, raɪd]. German reiten [ˈraɪ̯tn̩]. Luxembourgish reiden [ˈʀɑɪ̯dən]. Dutch rijden [ˈrɛi̯də(n)]. Afrikaans ry [rəi]. Tok Pisin rait [raɪt])
 - vl !prep= object marker.(korean,)
 - pale = do.(Arabisa Indonesisa Portugalsa. there r other word so seems not lot use)
 - lega !r=legal.(europe)
 - leta !r=lying.(hindi, russia)
 -- atel o!verb=stand (on).(a)
 - lain !noun= line.(Spanish / línea / ˈlinea. Portuguese / linha / ˈliɲɐ. Russian / линия liniya / ˈlʲinʲɪjə. German / Linie / ˈliːni̯ə. Tagalog / linya / ˈlinja. Italian / linea / ˈlinea. Polish / linia / ˈlʲiɲja. Ukrainian / лінія liniya / ˈlʲinʲijɐ. Romanian / linie / ˈlinie. Cebuano / linya / ˈlinja. Czech / linie / ˈlɪnɪjɛ. English / line / laɪn. Hindi / लाइन lāin / laːɪn. French / ligne / liɲ. Bengali / লাইন lāin / lain. Japanese / ライン rain / ɾain. Nigerian Pidgin / line / lain. Burmese / မျဉ်း myin / mjɪ́ɴ. Dutch / lijn / lɛi̯n.)
-- laule = laurel.(yoruba, swahili, amhaeic, europe)
-- loya !noun= dream.(when sleep,)
+- laule = laurel.(yoruba, swahili, amharic, europe)
+- humrpa !verb=dream.(when sleep,Mandarin Chinese / 梦 / \[məŋ˥˩\]. Vietnamese / giấc mơ / \[zək˧˥ məː˧˧\]. Thai / ฝัน / \[fǎn\]. Standard Arabic / حلم / \[ħulm\]. Egyptian Arabic / حلم / \[ħɪlm\]. Amharic / ሕልም / \[hɨlm\]. Levantine Arabic / حلم / \[ħɪlm\]. Sudanese Arabic / حلم / \[ħɪlm\]. Sindhi / خواب / \[xʋaːbʊ\]. Hausa / mafarki / \[màfáɽkíː\].)
 - lisc = risk.(DoycisaEnglisa Espanisa Fransesa Indonesisa NiponsaRusisa Turkisa)
 - lrgi = 숫자적으로서 적은 것.(랜덤, 자연어서 존재 ㄴ인듯)
 -- igrl=
-- lau = raw.(dutch, africans,)
--- ual = ripe. done. cooked.
+- lau !adj= raw.(dutch, africans,)
+-- ual !adj= ripe. =done. =cooked.(a)
 - lame !v=touch. =touch part of.(arab, persia, turk)
 - lesi !n=word.(Doycisa ElinisaEnglisa Espanisa Fransesa Niponsa Pilipinasa Portugalsa Rusisa)
 -- lessna = dictionary.(word + group)
@@ -792,8 +791,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - lyu = into.(china, japan)
 - lapi = stick to.(slavic,turk,arabic)
 -- lahu !adj= adhere. =burning. =ablaze.
-- lca = there.(the + place marker)
-- lte = then.(the + time)
+- lca !noun= there.(the + place marker)
+- lte !noun= then.(the + time)
 - lesn !verb= to lesson.(global word?)
 - leci = light.(as in weight, kg. slavic cuz seems too few. german, france, spain, portugal.)
 -- icel = heavy.(a)
@@ -801,7 +800,8 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 -- lotoz = break.(broken + caustice verb marker)
 - ledil = edit.(English, French, Spanish, Portuguese, Italian, Romanian, Catalan, Galician, German, Dutch, Swedish, Danish, Norwegian, Icelandic, Polish, Czech, Slovak, Hungarian, Finnish, Estonian, Albanian, Maltese, Latvian, Lithuanian, Croatian, Serbian, Bosnian, Slovenian, Macedonian, Bulgarian, Ukrainian, Belarusian, Greek, Turkish (as loan), Indonesian, Malay, Filipino, Vietnamese (as loan), Korean (as loan), Japanese (as loan).German(redigieren, editieren), Dutch, Swedish, Danish, Norwegian, Icelandic, Russian, Polish, Czech, Slovak, Serbian, Croatian, Bosnian, Slovenian, Macedonian, Bulgarian, Ukrainian, Belarusian, Georgian, Mongolian, Armenian, Azerbaijani, Kazakh, Uzbek, Kyrgyz, Tajik, Persian (as loan), Turkish (editlemek. as loan), Indonesian (redaktur), Malay (redaktur), Filipino (redaktor).Arabic, Persian, Urdu, Ottoman Turkish, Azerbaijani (tədbir? not dil), Kazakh (тәділ?), Uzbek (tadil?), Tajik (таъдил), Pashto (تعدیل), Kurdish (تەعدیل), Sindhi (تعديل), Hindi (तादील, rare), Bengali (তাদীল, rare), Swahili (tadili? rare), Malay (tadil? rare), Indonesian (tadil? rare).)
 - lixg =URL. =link. (Afrikaans, Bosnian, Cebuano, Chichewa, Dutch, English, Esperanto (ligilo), Estonian, Filipino, Finnish, Frisian, German, Gujarati, Haitian Creole, Hawaiian (loulou), Hebrew (קישור), Hindi, Hmong, Hungarian, Icelandic (tengill), Igbo, Indonesian, Irish (nasc), Japanese, Javanese, Kannada, Kazakh, Khmer, Korean, Kurdish, Kyrgyz, Latin (Link), Latvian, Lithuanian, Luxembourgish, Macedonian, Malagasy, Malay, Malayalam, Maltese, Marathi, Mongolian, Myanmar, Nepali, Norwegian, Pashto, Persian, Polish, Punjabi, Romanian (legătură), Russian, Samoan, Scots Gaelic, Serbian, Sesotho, Shona, Sindhi, Sinhala, Slovak, Slovenian, Somali, Spanish (enlazar), Sundanese, Swahili, Swedish, Tajik, Tamil, Telugu, Thai, Turkish, Ukrainian, Urdu, Uzbek, Vietnamese, Welsh, Xhosa, Yiddish, Yoruba, Zulu, Aromanian, Brazilian Portuguese, Catalan, English (ligament), Esperanto (ligilo), French, Galician, Italian, Latin, Megleno-Romanian, Portuguese, Romanian, Sardinian, Spanish, Walloon)
-- lensb = practice, maneuvers, woodshed.(korea. china (liànxí). vietname (luyện tập). japan렌슈 (れんしゅう))
+- lensb = practice. =maneuvers. =woodshed.(korea. china (liànxí). vietname (luyện tập). japan렌슈 (れんしゅう))
+-- lensbz !verb=train. =training.(practice + caustive marker)
 - lienai !verb=see someone. =go out with. =be in a relationship.(korea 연애, china liàn'ài, vietname luyến ái. japanれんあい)
 
 }▲l
@@ -955,9 +955,8 @@ Xhosa ikati /iˈka.ti/.)
 - name !r=name.(Doycisa Name. Englisa name, nominate Espanisa nombre Fransesa nom. Hindiनाम “nam”. Indonesisa nama. Niponsa名前 “namae”. Taysaนาม “nam”. Telugusaనామము “namamu”)
 - syu !n=number.(china, korea cuz other lang is too long lot used word)
 - youhwi !verb=play. =노는 존재.(Koreasa 유희 “yuhwi”. Niponsa 遊戯 “yugi”. Putunhwa游戏 “yowxi”)
-- nrmz !r=넘치는 것.
 - nuc = nucleus.
-- namosacito = mosquit.(English mosquito /məˈskiːtoʊ/. French moustique /mus.tik/. Spanish mosquito /mosˈkito/. Portuguese mosquito /mosˈkitu/. Hindi मच्छर /mətʃ.tʃʰər/. Urdu مچھر /mətʃ.tʃʰər/. Bengali মশা /ˈmɔ.ʃa/. Punjabi ਮੱਛਰ /mətʃ.tʃʰər/. Indonesian nyamuk /ˈɲa.muk/. Malay nyamuk /ˈɲa.muk/. Filipino lamok /ˈla.mok/. Cebuano lamok /ˈla.mok/. Maori namu /ˈna.mu/. Samoan namu /ˈna.mu/. Tongan namu /ˈna.mu/)
+- namosac = mosquit.(English mosquito /məˈskiːtoʊ/. French moustique /mus.tik/. Spanish mosquito /mosˈkito/. Portuguese mosquito /mosˈkitu/. Hindi मच्छर /mətʃ.tʃʰər/. Urdu مچھر /mətʃ.tʃʰər/. Bengali মশা /ˈmɔ.ʃa/. Punjabi ਮੱਛਰ /mətʃ.tʃʰər/. Indonesian nyamuk /ˈɲa.muk/. Malay nyamuk /ˈɲa.muk/. Filipino lamok /ˈla.mok/. Cebuano lamok /ˈla.mok/. Maori namu /ˈna.mu/. Samoan namu /ˈna.mu/. Tongan namu /ˈna.mu/)
 - nuzila !adj=naked.(French déshabillé / nu /de.za.bi.je/ /ny/. Portuguese despido / nu /dɨʃˈpi.du/ /nu/. Italian svestito / nudo /zvesˈti.to/ /ˈnu.do/Catalan despullat / nu /dəs.puˈʎat/ /nu/. Latin exutus / nudus /ˈek.su.tus/ /ˈnu.dus/. Polish rozebrany / nagi /rɔˈzɛb.ra.nɨ/ /ˈna.ɡi/. Czech svlečený / nahý /ˈsvlɛ.tʃɛ.niː/ /ˈna.ɦiː/. Slovak vyzlečený / nahý /ˈviz.lɛ.tʃɛ.niː/ /ˈna.ɦiː/. Irish nocht /n̪ˠɔxt/. Welsh noeth /noːɨ̯θ/. Basque biluzi /biˈlu.s̻i/. Mongolian тайлагдсан / нүцгэн /ˈtʰai̯.ɬaɡ.təs/. /ˈnʉt͡s.ɡəŋ/Japanese 脱いだ / 裸 /ˈnu.i.da/ /ha.da.ka/. Swahili uchi / amevua /ˈu.tʃi/ /a.meˈvu.a/. Zulu -nqunu /ˈnǃu.nu/. Hausa tsirara /tsiˈra.ra/)
 -- alizun !verb=be wearing.(¡stative verb!. a.)
 - nelv !verb.=close to.
@@ -1042,6 +1041,7 @@ Chichewa siyani /si.ja.ni/. Tsonga tshika /tʃʰi.ka. /Chinese 省略 /ʂɤŋ˨�
 -- odem = sister.(sibling + female)
 -- oxbet= nibling.(sibling + child)
 - olenji = orange.(global. fruit)
+- obila !verb=force.(Mandarin Chinese / 逼 / \[pi˥\]. Spanish / obligar / \[oβliˈɣaɾ\]. French / obliger / \[ɔ.bli.ʒe\]. Portuguese / obrigar / \[obɾiˈɡaʁ\]. German / zwingen / \[ˈtsvɪŋən\]. Cantonese / 逼 / \[pɪk˥\]. Romanian / obliga / \[obliˈɡa\]. Hausa / tilasta / \[tìlástà\].)
 
 }▲o
 
@@ -1102,21 +1102,20 @@ Chichewa siyani /si.ja.ni/. Tsonga tshika /tʃʰi.ka. /Chinese 省略 /ʂɤŋ˨�
 -- eno !t=late. =후반
 - pr o,o!n= : . = per .(global word)
 - pol !r!noun=police.
-- plua !r=flower.(eng,spain,hindi,france)
+- pulago !r=flower.(English / flower / \[ˈflaʊər\]. Spanish / flor / \[floɾ\]. French / fleur / \[flœʁ\]. Portuguese / flor / \[floʁ\]. German / Blume / \[ˈbluːmə\]. German / Blüte / \[ˈblyːtə\]. Lingala / fololo / \[foˈlolo\]. Romanian / floare / \[ˈflo̯are\]. Dutch / bloem / \[blum\]. Persian / گل / \[ɡol\]. Korean / 꽃 / \[k͈ot̚\]. Pashto / ګل / \[ɡul\]. Uzbek / gul / \[ɡul\]. Sindhi / گل / \[ɡʊlʊ\]. Kurdish (Kurmanji) / kulîlk / \[kʊˈliːlk\]. Kurdish (Kurmanji) / gul / \[ɡʊl\]. Azerbaijani / gül / \[ɟyl\]. Kazakh / гүл / \[ɡʏl\]. Cantonese / 花 / \[faː˥\]. Hakka / 花 / \[fa\]. Burmese / ပန်း / \[páɴ\]. Khmer / ផ្កា / \[pʰkaː\]. Tagalog / bulaklak / \[bulakˈlak\]. Cebuano / bulak / \[ˈbulak\]. Hungarian / virág / \[ˈviraːɡ\]. Mandarin Chinese / 花 / \[xwɑ˥\]. Vietnamese / hoa / \[hwaː˧˧\]. Swahili / ua / \[ˈua\].)
 - pis !r=fee.
-- pix !r=flat.(chinese,korea,vietname)
-//-- xip !adj=arduous. =steep.(a)
--- xip !r=hill.
+- pilat !r=flat.(Mandarin Chinese / 平 / \[pʰiŋ˧˥\]. Vietnamese / phẳng / \[faŋ˧˩\]. Italian / piano / \[ˈpjaːno\]. Kurdish (Kurmanji) / pan / \[pɑːn\]. Malagasy / fisaka / \[ˈfisakə\]. Somali / fidsan / \[fidsan\]. Indonesian / rata / \[ˈrata\]. Japanese / 平ら / \[taiɾa\]. Japanese / 平たい / \[çiɾatai\]. Oromo / diriiraa / \[diriːraː\]. Thai / เรียบ / \[rîap\].Spanish / plano / \[ˈplano\]. French / plat / \[pla\]. Portuguese / plano / \[ˈplɐnu\]. German / flach / \[flax\]. Nigerian Pidgin / flat / \[flat\]. Italian / piatto / \[ˈpjatːo\]. Burmese / ပြား / \[pjá\]. Malayalam / പരന്ന / \[paranːa\]. Romanian / plat / \[plat\]. Dutch / plat / \[plɑt\]. Dutch / vlak / \[vlɑk\]. Greek / πλακέ / \[plaˈce\].)
+--talip !adj=arduous. =steep.(a)
+//-- talip !r=hill.(a)
 - pep !r=lung.
 - pas o!r=pass by.(무언가를 통과하여 지나가다)
 - anuni !r=bird.(콩고(nuni), 줄루(in-yoni), 코사(in-taka)인도네시아·말레이(manuk), 하와이·마오리·사모아·통가·피지(manu), 자바(manuk))
 - ac = if.(불가리아어: ако (ako) [아코] 세르비아어: ако (ako) [아코] 크로아티아어: ako [아코] 마케도니아어: ако (ako) [아코] 슬로바키아어: ak [아크] [[[[se. around spain. not common but noise distinguishable.]]]]  [[[[ or.. yoruba d bi. bambara s ni. polar s si. many european s si. hebrew s im. myanmar. ]]]])
 - pyes !r=foot.(spain, latin, german, hindi, italy)
--- pepl = kick.
--- peap !r=soccer.
+-- pitace = kick.(feet + attack)
 - pum !r=product.
 - dij o,o!p1= from .(slavic s ij. rumania, spain, portugal, persian)
-- ja o,o=for.(many slavic.....or li? hindi, urdu, punjab, arab, hebrew, amharic..)
+- ja o,o=for.(many slavic.....[[[[or li? hindi, urdu, punjab, arab, hebrew, amharic..]]]])
 - pocs = focus.(Doycisa Englisa Espanisa Fransesa Hindi Indonesisa Pilipinasa Rusisa)
 - pena = coward.
 -- anep = brave.
@@ -1170,9 +1169,11 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 ▼q{
 
 - x = tend to.(random)
+-- !noun=temperament. =disposition.(tend to + abstract noun marker)
 - man !r=male. =man.(DoycisaEnglisaEspanisaFransesaHindiKoreasaNiponsaParsisaPutunhwaVyetnamsa,tamil, malayam)
-- asan o,o!adj,adv=easy.(AzerbayjansaHindiParsisa)
--- musi o,o!p1=hard. =difficult.( 페르시아어·우르두어·힌디어·스와힐리어·하우사어·인도네시아어)
+- asan o,o!adj,adv=easy.(Hindi / आसान / \[aːsaːn\]. Urdu / آسان / \[aːsaːn\]. Indonesian / gampang / \[ˈɡampaŋ\]. Japanese / 簡単 / \[kantaɴ\]. Persian / آسان / \[ɒːˈsɒːn\]. Javanese / gampang / \[ɡampaŋ\]. Bhojpuri / आसान / \[aːsaːn\]. Minnan / 簡單 / \[kan tan\]. Sundanese / gampang / \[ɡampaŋ\]. Maithili / आसान / \[aːsaːn\]. Pashto / اسان / \[asaːn\]. Kurdish (Kurmanji) / hêsan / \[heːˈsɑːn\]. Azerbaijani / asan / \[ɑˈsɑn\]. Standard Arabic / سهل / \[sahl\]. Egyptian Arabic / سهل / \[sahl\]. Gujarati / સહેલું / \[səheːlũ\]. Levantine Arabic / سهل / \[sahl\]. Sudanese Arabic / ساهل / \[ˈsaːhil\]. Nepali / सजिलो / \[sʌdzilo\]. Marathi / सोपे / \[sopeː\]. Hausa / sauƙi / \[sàuƙíː\]. Western Punjabi / سوکھا / \[sɔkːʰaː\]. Oromo / salphaa / \[salpʼaː\].)
+-- mujcil o,o!p1=hard. =difficult.(Hindi / मुश्किल / \[mʊʃkɪl\]. Urdu / مشکل / \[mʊʃkɪl\]. Western Punjabi / مشکل / \[mʊʃkɪl\]. Czech / těžký / \[ˈcɛʃkiː\]. Japanese / 難しい / \[mɯzɯkaɕiː\]. Lingala / makasi / \[makasi\]. Lingala / ngumu / \[ˈⁿɡumu\].)
+--- mujcildo !noun=difficulty.(difficult + ity)
 - vxj =.(dont finish one place until met symbol that omit parameter.)
 
 }▲q
@@ -1192,7 +1193,7 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 //- da speech!r=.
 -- oyrl = recive.(a)
 - swi = city.(china, korea, japan, this word will be used lot so must short)
--  cati = among.(스와힐리어 링갈라어 키콩고어 줄루어 코사어 쇼나어 치체와어. cuz african tooo few!! arab near lang's "bein" is also good. antle of indoeuope have antle. madya of indoeurope and dravida)
+-  cati = among.(스와힐리어 링갈라어 키콩고어 줄루어 코사어 쇼나어 치체와어. cuz african tooo few!! [[[[arab near lang's "bein" is also good.]]]] [[[[antle of indoeuope have antle]]]]. [[[[madya of indoeurope and dravida]]]])
 
 }▲r
 
@@ -1273,7 +1274,6 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 -- srja = gender.(s)
 - //sah !r=stock. =share. =주식.
 - hal !r=letter. =글자.
-- syucla o,o,n!r=thank.
 - se !r=tax.
 - jagv !verb=awake.(india. not changement verb)
 - vgaj !verb=sleeping.(a)
@@ -1385,14 +1385,13 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 - tox c o!r=commonalities between 1 and 2 and.
 -- tou c o!r=c o!r=intersection of 1 and 2 and.
 -- qot c o!r=differences between 1 and 2 and.
-- tai o,o!r= instead .
- - tupyo o!r,verb=vote..
-- tlei = train. =training.
-- tigo = provide.(chinese.)
-- to = it.(slovacia, nepal, china)
+- tai o,o!r= instead of.
+ - botu o!r,verb=vote.(Hindi / वोट / \[ʋoːʈ\]. Spanish / votar / \[boˈtaɾ\]. French / voter / \[vɔ.te\]. Bengali / ভোট / \[bʱoʈ\]. Portuguese / votar / \[voˈtaʁ\]. Urdu / ووٹ / \[ʋoːʈ\]. Nigerian Pidgin / vote / \[vot\]. Telugu / ఓటు వేయు / \[oːʈu\]. Western Punjabi / ووٹ پاؤݨ / \[ʋoːʈ\]. Tagalog / bumoto / \[ˈboto\]. Tamil / ஓட்டு போடு / \[oːʈːu\]. Thai / โหวต / \[wòːt\]. Italian / votare / \[voˈtaːre\]. Bhojpuri / वोट / \[ʋoːʈ\]. Odia / ଭୋଟ / \[bʱoʈ\]. Lingala / kovota / \[vota\]. Malayalam / വോട്ട് / \[ʋoːʈːɯ̆\]. Maithili / वोट / \[ʋoːʈ\]. Sindhi / ووٽ / \[ʋoːʈʊ\]. Igbo / vootu / \[voːtu\]. Romanian / vota / \[voˈta\]. Nepali / भोट / \[bʱoʈ\]. Assamese / ভোট / \[bʱʊt\]. Cebuano / boto / \[ˈbutu\]. Zulu / ukuvota / \[ˈvota\]. Fula / wootaade / \[woːtaːde\]. Mandarin Chinese / 投票 / \[tʰoʊ˧˥ pʰjɑʊ˥˩\]. Japanese / 投票 / \[toːçjoː\]. Vietnamese / bỏ phiếu / \[ɓɔ˧˩ fiəw˧˥\]. Korean / 투표하다 / \[tʰu.pʰjo\]. Igbo / tuo vootu / \[tuo\].)
+- plode = provide.(English / provide / \[prəˈvaɪd\]. Spanish / proveer / \[pɾoβeˈeɾ\]. Spanish / proporcionar / \[pɾopoɾθjoˈnaɾ\]. Portuguese / prover / \[pɾoˈveʁ\]. Nigerian Pidgin / provide / \[proˈvaid\]. Italian / provvedere / \[provveˈdeːre\]. Gujarati / પૂરું પાડવું / \[puːrũ paːɖ\]. Hindi / प्रदान करना / \[prədaːn\]. Bengali / প্রদান করা / \[prodan\]. Kurdish (Kurmanji) / peyda kirin / \[pejˈdaː\]. Nepali / प्रदान गर्नु / \[prʌdan\]. Assamese / প্ৰদান কৰা / \[prɔdan\]. Khmer / ផ្តល់ / \[pʰdɑl\]. French / fournir / \[fuʁ.niʁ\]. Portuguese / fornecer / \[foʁneˈseʁ\]. Marathi / पुरवणे / \[purəʋ\]. Italian / fornire / \[forˈniːre\]. Romanian / furniza / \[furniˈza\]. Dutch / voorzien / \[vɔːrˈzin\]. Urdu / فراہم کرنا / \[fəraːɦəm\]. Western Punjabi / فراہم کرنا / \[fəraːɦəm\]. Persian / فراهم کردن / \[færɒːˈhæm\]. Amharic / አቀረበ / \[akʼərrəbə\]. Pashto / برابرول / \[baraːbar\]. Greek / παρέχω / \[paˈrexo\].)
+- to = it.(Hindi / वह / \[ʋoh\]. Spanish / lo / \[lo\]. Urdu / وہ / \[ʋoh\]. Turkish / o / \[o\]. Western Punjabi / اوہ / \[oː\]. Italian / lo / \[lo\]. Yoruba / ó / \[ó\]. Azerbaijani / o / \[o\]. Kazakh / ол / \[wol\]. Mandarin Chinese / 它 / \[tʰɑ˥\]. Bengali / এটা / \[eʈa\]. Bengali / সেটা / \[ʃeʈa\]. Russian / это / \[ˈɛtə\]. Sundanese / éta / \[eta\]. Indonesian / itu / \[ˈitu\]. Tagalog / ito / \[iˈto\]. Polish / to / \[tɔ\]. Greek / αυτό / \[afˈto\]. Czech / to / \[to\]. Russian / оно / \[ɐˈno\]. Vietnamese / nó / \[nɔ˧˥\]. Polish / ono / \[ˈɔnɔ\]. Ukrainian / воно / \[wɔˈnɔ\]. Sindhi / اهو / \[ʊho\]. Czech / ono / \[ˈono\]. Assamese / সেইটো / \[xeito\]. Nepali / त्यो / \[tjo\]. slovacia)
 -- tes = so.(as in i think so. it + be + true)
-- tu = to-infinitive. =infinitive.(as in to learing history is hard)
-- taji = crown.(Arabisa Hindi Parsisa Swahilisa Turkisa)
+- tu = to =infinitive marker.(as in to learing history is hard)
+- cilona = crown.(English / crown / \[kraʊn\]. Spanish / corona / \[koˈɾona\]. French / couronne / \[ku.ʁɔn\]. Portuguese / coroa / \[koˈɾoa\]. Russian / корона / \[kɐˈronə\]. German / Krone / \[ˈkʁoːnə\]. Nigerian Pidgin / kraun / \[kraun\]. Tagalog / korona / \[koˈɾona\]. Italian / corona / \[koˈroːna\]. Polish / korona / \[kɔˈrɔna\]. Ukrainian / корона / \[kɔˈrɔnɐ\]. Romanian / coroană / \[koˈro̯anə\]. Dutch / kroon / \[kroːn\]. Sinhala / කිරුළ / \[kiruɭa\]. Cebuano / korona / \[koˈɾona\]. Greek / κορώνα / \[koˈrona\]. Hungarian / korona / \[ˈkoronɒ\]. Czech / koruna / \[ˈkoruna\]. Telugu / కిరీటం / \[kiriːʈam\]. Tamil / கிரீடம் / \[kiriːɖam\]. Kannada / ಕಿರೀಟ / \[kiriːʈa\]. Malayalam / കിരീടം / \[kiriːɖam\].)
 - calci = leg.(tamil, malayama, cannada, telugu, hausa, indonesia, malay, thai. african and south east asia is few)
 - tlox = tight.
 -- xolt =loose. =baggy. =roomy.(a)
@@ -1404,14 +1403,15 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 - tlrg = truck.(global word)
 - tegsi = taxi.(global)
 - tena = again.(baseyu)
--- tenaz = repeat.(again + verb marker)
-- tyei = tea.(africa, europe. global word)
+- tyei !noun= tea.(africa, europe. global word)
 - tigvlisi = tiger.(europe, hebrew, swahili, zulu, hausa, amharic)
-- trn = turn.(global)
-- toile = toilet. =화장실.(global. room. )
-- tebal = lazy to.(Arabisa Parsisa Rumanisa Turkisa)
-- tajub = (feel) surprise (from).(어족 언어 원어 전체 IPA 뜻아프로아시아(셈) 아랍어 عجب /ˈʕa.dʒab/ 놀라움아프로아시아(셈) 아랍어 تعجب /taˈʕadʒ.dʒa.ba/ 놀라다아프로아시아(차드) 하우사어 al'ajabi /alˈʔaː.dʒa.bi/ 놀라운 것 아프로아시아(쿠시) 오로모어 ajaa'iba /a.dʒaː.ʔiˈba/ 놀라움인도유럽(이란) 페르시아어 تعجب /tæ.ʔædʒˈdʒob/ 놀라움인도유럽(인도아리아) 우르두어 تعجب /tə.ʔədʒˈdʒʊb/ 놀라움인도유럽(인도아리아) 힌디어 ताज्जुब /ˈtaːd.dʒʊb/ 놀라움투르크 터키어 teəccüb /teːdʒˈdʒyb/ 놀라움니제르콩고(반투) 스와힐리어 ajabu /aˈdʒa.bu/ 놀라운 것)
+- trn!verb = turn.(global)
+- toile !noun= toilet. =화장실.(global. room. )
+- lapo !adj=lazy.(Mandarin Chinese / 懒 / [lan˨˩]. Hausa / rago / [ràgóː]. Pashto / لټ / [laʈ]. Zulu / -vilapha / [ˈvilapʰa].)
+- tajab !verb=(feel) surprise (from).(Arabic / عجب / [ˈʕa.dʒab] / amazement. Arabic / تعجب / [taˈʕadʒ.dʒa.ba] / to be surprised. Hausa / al'ajabi / [alˈʔaː.dʒa.bi] / wonder. Oromo / ajaa'iba / [a.dʒaː.ʔiˈba] / amazement. Persian / تعجب / [tæ.ʔædʒˈdʒob] / amazement. Urdu / تعجب / [tə.ʔədʒˈdʒʊb] / amazement. Hindi / ताज्जुब / [ˈtaːd.dʒʊb] / amazement. Turkish / teəccüb / [teːdʒˈdʒyb] / amazement. Swahili / ajabu / [aˈdʒa.bu] / wonder.)
 - tlaceya = respiratory tract. =airway.(트라케아 / 트라키아: 영어(trachea), 이탈리아어(trachea), 알바니아어(trake), 인도네시아어(trakea), 말레이어(trakea), 타갈로그어(trakea), 조지아어(ტრაქეა - trakea), 메그렐어(ტრაქეა - trakea), 스반어(ტრაქეა - trakea), 바스크어(trakea), 카탈루냐어(tràquea), 갈리시아어(traquea), 루마니아어(trahee), 리투아니아어(trachėja), 라트비아어(traheja), 크로아티아어(traheja), 세르비아어(трахеја - traheja))
+- tawr !noun=tower.(Chinese / 塔 (tǎ) /tʰɑ˨˩˦/. Japanese / 塔 (tō) / タワー (tawā) /toː/ /ta.waː/. Korean / 탑 (tap) / 타워 (tawŏ) /tʰap̚/ /tʰa.wʌ/. Vietnamese / tháp /tʰaːp̚/. English / tower /ˈtaʊ.ər/.)
+- teip !noun=tape.(global)
 
 }▲t
 
@@ -1427,9 +1427,10 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 
 - ulle o,o!r=mention.(hindi @ उल्लेख. )
 - u !r= you.(dutch)
-- utal !r=north.(vietnam)
--- latu !r=south.
-- unga=united with.(~와 연합된)
+- utal !r=north.(Hindi / उत्तर / [ʊtːər]. Bengali / উত্তর / [utːor]. Indonesian / utara / [uˈtara]. Marathi / उत्तर / [utːər]. Telugu / ఉత్తరం / [utːaram]. Western Punjabi / اتر / [ʊtːər]. Gujarati / ઉત્તર / [utːər]. Kannada / ಉತ್ತರ / [utːara]. Bhojpuri / उत्तर / [utːər]. Odia / ଉତ୍ତର / [utːɔrɔ]. Maithili / उत्तर / [utːər]. Sindhi / اتر / [ʊtːərʊ]. Nepali / उत्तर / [uttʌr]. Assamese / উত্তৰ / [utːɔɹ]. Sinhala / උතුර / [utura].)
+-- latu !r=south.(a)
+- unga !verb=be united with.(~와 연합된)
+-- ungaz !verb=unite.(be united with + caustive verb)
 -- agnu = split.
 - upo = top.(india, english up)
 - undo = exercise.(korea, china, vietname, japan)
