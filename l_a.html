@@ -225,9 +225,9 @@
   left: 0;
   right: 0;
   bottom: 0;
-  height: 0.7em;
+  height: 0.48em; /* stopsection(1.1 * 0.7em)과 맞춘 체감 높이 */
   background: linear-gradient(to top,
-    #56B4E9 0%,
+    rgba(86, 180, 233, 0.35) 0%,
     rgba(86, 180, 233, 0) 100%);
   -webkit-mask-image: linear-gradient(to right,
     white 0%, white 40%, transparent 100%);
@@ -240,6 +240,7 @@
   pointer-events: none;
   z-index: -1;
 }
+
 
 /* 얇은 밑줄 — 오른쪽으로 흐려짐 */
 .bigsection::after {
@@ -490,7 +491,7 @@ oninput="document.documentElement.style.setProperty('--fontsize', (parseFloat(ge
 
 <button id="go_random" onclick="go_random()">go random</button>
 
-<input id = 'scale_of_scroll' class="bar_size" type="range" min="0" max="2" step="0.005" value="0.06"
+<input id = 'scale_of_scroll' class="bar_size" type="range" min="0" max="2" step="0.005" value="0.03"
 oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 
 <span class="slider-label" id="label_bar_size">size</span>
@@ -759,7 +760,7 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
  </details>
 
  <details>
-  <summary class="bigsection"> table of content</summary>
+  <summary class="bigsection">table of content</summary>
 <p></p>
   <pre>- overview.
 - table of content.(here)
@@ -888,7 +889,6 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 -- w and y that is in before vowel is vowel. 
 -- example sentence but the . exist as for reference not neccesarry:  "People who use Samin will probably understand pronunciation of something better without the international phonetic alphabet than those who use other international auxiliary language so as a result, this language is easier. " -> "pi.pl hu yu.j sa.min wil plo.ba.bvl.li rn.drl.s.ten.d p.lr.nrn.ysi.e.i.syrn o.bv ysrm.ydix be.lrl wi.daud di in.tr.ne.syr.nrl ypwr.ne.tig al.ypwr.bed den drj hu yuj a.drl in.tr.ne.syr.nrl og.jil.li.rl.li lex.gwi.j yso r.ys r li.jrl.t di.ys lex.gwi.j i.j i.ji.rl. ". but me and AI didnt know english pronunciation well.
  </pre><pre class="stopsection">▲- pronunciation</pre><p></p>
- </details>
  <details open>
   <summary class="bigsection">- word formation rule</summary>
   <p></p>
@@ -1033,23 +1033,37 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
 - globasa = rolled r, v, z, toki pona similar. homonyms. 
 - pandunia = not developed yet. but r, v, z. </pre>
   <p></p>
-  <pre class="stopsection">▲ why other IAL must not be IAL</pre>
+  <pre class="stopsection">▲ why other IAL must not be IAL</pre><p></p>
  </details>
  <details open>
-  <summary class="bigsection"> ☆ ~《《 complaint resolution 》》~ ☆.</summary>
+  <summary class="bigsection"> ☆ ~《《 complaint resolution 》》~ ☆.</summary><p></p>
   <details open>
-   <summary class="bigsection">- why perfectly logical IAL is impossible.</summary>
-   <pre>-- cuz its too difficult and inefficient and there are lieature problem. we can use infix notation to make a language perfect logical but it might must have seperate word for and for noun, and for verb, and for conjunction. </pre>
+   <summary class="bigsection">- why perfectly logical IAL is impossible.</summary><p></p>
+   <pre>-- cuz its too difficult and inefficient and there are lieature problem. we can use postfix notation to make a language perfect logical but it might must have seperate word for and for noun, and for verb, and for conjunction. and if we use postfix notation, we always convert mathematical things into postfixnotation, the world isnt ready. </pre><p></p>
    <details open>
-    <summary class="bigsection">-- how samin become perfectly logical IAL, if the world want. </summary>
+    <p></p>
+    <summary class="bigsection">-- how samin become perfectly logical IAL, if the world want. </summary><p></p>
     <pre>--- samin can be perfecrly logical IAL if the world want cuz it is already bit logical. we can use infix notation and OVS grammar. and we must defeine a setence into group of noun phrase. it might dont have verb so we must define word for love as something that love the parameter so "i love you" must become this sentence that include only noun pharse "i am something that love you". 
 
 ---- example sentence: "my name is elon musk" -> "(elon musk [word that unite words]) ((name i of) is)". 
 
----- we can temporally use this system using word "ai". and we must use ".." in end of sentence to claim the basic samin sentence is basic samin sentence. </pre><pre class="stopsection">▲-- how samin become perfectly logical IAL, if the world want. </pre>
+---- we can temporally use this system using word "yr". and we must use ".." in end of sentence to claim the basic samin sentence is basic samin sentence. </pre><pre class="stopsection">▲-- how samin become perfectly logical IAL, if the world want. </pre><p></p>
    </details>
    <pre class="stopsection">▲- why perfectly logical IAL is impossible</pre>
-  </details><pre class="stopsection">▲ ☆ ~《《 complaint resolution 》》~ ☆.</pre>
+   <details open>
+   <summary class="bigsection">-- SVO is racist. </summary><p></p>
+   <pre>--- the creator thought OVS is better cuz subject and verb is predictable than direct object but the location of preposition would be bad. the creator is reserching. </pre>
+   <p></p>
+   <pre class="stopsection">▲-- SVO is racist</pre>
+  </details><p></p>
+  </details><pre class="stopsection">▲ ☆ ~《《 complaint resolution 》》~ ☆.</pre><p></p>
+ </details>
+ <details open>
+  <summary class="bigsection">how to get money using this language</summary><p></p>
+  <pre>- Donation and advertising revenue will be distributed to specific individuals at a fixed ratio. As for the detailed criteria for paying those who promote this language, 50% goes to applicants, and the remaining 50% goes to people selected directly by the company. The revenue will probably be very small, so I am also considering paying out of my own pocket</pre>
+  <p></p>
+  <pre class="stopsection">▲ how to get money using this language</pre>
+  <p></p>
  </details>
 </body>
 </html>
