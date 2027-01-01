@@ -57,6 +57,7 @@ a mean adj.
 - -cul !noun= grand-.(zulu)
 - -six !noun= -cy.(chinese, english, africans, french, spainish, catalunya, galisia, swedish, norway, dannish, icelandic, tok pisin,)
 - [word]-lecx-[suffix] = literature marker.(from Reconquista, cuz sound good, just.)
+- -ai = suffix for adjective.(English -y [i]. English -ive [ɪv]. English -ish [ɪʃ]. Mandarin Chinese 性 [ɕiŋ]. Hindi -ई [iː]. Hindi -ईय [iːj]. Spanish -ivo [ˈiβo]. Standard Arabic -ي [ijj]. French -eux [ø]. French -if [if]. Bengali -ই [i]. Portuguese -ivo [ˈivu]. Urdu -ی [iː]. Indonesian -if [if]. Indonesian -is [is]. German -ig [ɪç]. German -lich [lɪç]. German -isch [ɪʃ]. Japanese -い [i]. Nigerian Pidgin -y [i]. Egyptian Arabic -ي [i]. Marathi -ई [iː]. Vietnamese tính [tiŋ]. Turkish -siz [siz]. Turkish -sel [sel]. Western Punjabi -ی [iː]. Tagalog -in [in]. Cantonese 性 [sɪŋ]. Wu (Shanghainese) 性 [ɕiŋ]. Persian -ی [iː]. Javanese sing [siŋ]. Italian -ivo [ˈivo]. Gujarati -ઈ [i]. Bhojpuri -ई [iː]. Levantine Arabic -ي [i]. Min Nan 的 [e]. Min Nan 性 [siŋ]. Hakka 性 [sin]. Sudanese Arabic -ي [i]. Ukrainian -ний [nɪj]. Maithili -ई [iː]. Uzbek -siz [siz]. Uzbek -iy [ij]. Sindhi -ي [iː]. Romanian -iv [iv]. Dutch -isch [is]. Kurdish (Kurmanji) -î [iː]. Nepali -ई [i]. Somali -leh [leh]. Azerbaijani -siz [siz]. Kazakh -сыз [səz]. Hungarian -i [i]. English -ic [ɪk]. Hindi -इक [ɪk]. Spanish -ico [ˈiko]. French -ique [ik]. Bengali -ইক [ik]. Portuguese -ico [ˈiku]. Japanese -的 [teki]. Marathi -इक [ik]. Turkish -ik [ik]. Italian -ico [ˈiko]. Gujarati -ઇક [ik]. Kannada -ಇಕ [ika]. Romanian -ic [ik]. Nepali -इक [ik]. Assamese -ইক [ik]. Sinhala -ඉක [ika]. Standard Arabic -ية [ijja]. Swahili -a [a]. Tamil -உள்ள [uɭɭa]. Amharic የ- [jə]. Kannada -ಆದ [aːda]. Odia -ଇଆ [ia]. Lingala ya [ja]. Malayalam -ആയ [aːja]. Malayalam -ഉള്ള [uɭɭa]. Assamese -ঈয়া [ija]. English -al [əl]. Spanish -al [al]. Spanish -able [ˈaβle]. French -able [abl]. Urdu -دار [daːr]. Indonesian -al [al]. Marathi -दार [daːr]. Western Punjabi -دار [daːr]. Italian -ale [ˈale]. Romanian -al [al]. Kurdish (Kurmanji) -dar [daːr]. Khmer ដែល [dael]. Bengali -ওয়ালা [wala]. Urdu والا [ʋaːlaː]. Telugu గల [ɡala]. Western Punjabi والا [ʋaːlaː]. Gujarati વાળું [ʋaːɭũ]. Bhojpuri वाला [waːlaː]. Maithili वला [ʋəla]. Sindhi وارو [ʋaːro]. Nepali वाला [waːla]. Urdu -انہ [aːna]. Japanese -な [na]. Telugu -ఐన [aina]. Hausa na [na]. Tagalog na [na]. Tamil -ஆன [aːna]. Thai น่า [nâː]. Igbo na- [na]. Cebuano nga [ŋa]. Javanese -an [an]. Sundanese -an [an]. Russian -ный [nɨj]. Egyptian Arabic -اني [aːni]. Levantine Arabic -اني [aːni]. Polish -ny [nɨ]. Czech -ný [niː]. Turkish -li [li]. Turkish -ci [dʒi]. Thai ที่ [tʰîː]. Yoruba -tí [tí]. Burmese တဲ့ [tɛ̰]. Uzbek -li [li]. Azerbaijani -li [li]. Azerbaijani -ci [dʒi]. Hausa mai [mai]. Tagalog ma- [ma]. Amharic -ኣማ [ama]. Malagasy ma- [ma]. Cebuano ma- [ma]. Portuguese -al [aw]. Portuguese -ável [ˈavew]. Egyptian Arabic -اوي [aːwi]. Amharic -ኣዊ [awi]. Oromo -aawaa [aːwaː]. Bengali -ঈয় [io]. Odia -ଇକ [ikɔ]. Greek -ικός [iˈkos]. Greek -ινός [iˈnos]. Yoruba oní- [oní])
 
 ▲-suffix that can be freely used
 
@@ -182,6 +183,8 @@ time: no.
 - aidolu = idol.(global, china, japan, it seems not good word)
 - ana = to. =infinitive marker.(Arabic an, Greek na, Hindi -nā, Malayalam -an. Swedish att /at/. Danish at /at/. Icelandic að /aːð/. French de / à /də/ /a/. Romanian a /a/. Greek να /na/. Irish a /ə/. urdu na. Malayalam an.)
 - albatlosi !noun=albatross.(English albatross /ˈæl.bə.tɾɒs/. German Albatros /ˈal.ba.tʁɔs/. Dutch albatros /ˈɑl.ba.tɾɔs/. Swedish albatross /ˈal.ba.tɾɔs/. Danish albatros /ˈal.ba.tʁɔs/. Norwegian albatross /ˈal.ba.tɾɔs/. Icelandic trosi /ˈtʰɾɔː.sɪ/. French albatros /al.ba.tʁos/. Spanish albatros /alˈβa.tɾos/. Portuguese albatroz /al.baˈtɾɔʃ/. Italian albatro /ˈal.ba.tɾo/. Romanian albatros /al.baˈtɾos/. Catalan albatros /əlˈβa.tɾos/. Latin Diomedea /di.oˈme.de.a/. Russian альбатрос /ɐlʲ.bɐˈtɾos/. Polish albatros /alˈba.tɾɔs/. Czech albatros /ˈal.ba.tɾos/. Ukrainian альбатрос /ɐlʲ.bɐˈtɾos/. Serbian албатрос /ˈal.ba.tɾos/. Croatian albatros /ˈal.ba.tɾos/. Bulgarian албатрос /ɐl.bɐˈtɾɔs/. Greek άλμπατρος /ˈal.ba.tɾos/. Finnish albatrossi /ˈal.bɑ.tɾos.si/. Estonian albatross /ˈal.bɑ.tɾosː/. Hungarian albatrosz /ˈal.bɒ.tɾos/. Irish albatras /ˈal.bə.tɾəs/. Welsh albatros /alˈba.tɾɔs/. Basque albatros /alˈba.tɾos/. Albanian albatros /alˈba.tɾos/. Maltese albatros /alˈba.tɾɔs/. Arabic قَطْرَس /ˈqatˤ.ɾas/. Hebrew אלבטרוס /al.baˈtɾos/. Persian آلباتروس /ɒl.bɒˈtɾos/. Turkish albatros /al.baˈtɾos/. Azerbaijani albatros /al.baˈtɾos/. Kazakh альбатрос /ɐlʲ.bɐˈtɾos/. Uzbek albatros /al.baˈtɾos/. Mongolian албатрос /al.baˈtɾos/. Armenian ալբատրոս /al.baˈtɾos/. Georgian ალბატროსი /al.baˈtɾo.si/. Hindi अल्बाट्रॉस /əlˈbaː.ʈɾɔs/. Urdu الباتروس /əlˈbaː.ʈɾos/. Bengali অ্যালবাট্রস /ˈæl.ba.ʈɾɔs/. Punjabi ਅਲਬਾਟਰਾਸ /əlˈbaː.ʈɾaːs/. Gujarati આલ્બાટ્રોસ /ˈaːl.baː.ʈɾos/. Marathi अल्बाट्रॉस /əlˈbaː.ʈɾɔs/. Nepali अल्बाट्रस /əlˈbaː.ʈɾəs/. Sinhala ඇල්බට්රෝස් /ˈæl.ba.ʈɾoːs/. Tamil அல்பட்ராஸ் /al.paˈʈɾaːs/. Telugu ఆల్బాట్రాస్ /ˈaːl.baː.ʈɾaːs/. Kannada ಆಲ್ಬಟ್ರಾಸ್ /ˈaːl.ba.ʈɾaːs/. Malayalam ആൽബട്രോസ് /ˈaːl.ba.ʈɾoːs/. Chinese 信天翁 /ɕin˥˩ tʰjɛn˥ wəŋ˥/. Japanese アホウドリ /a.hoː.do.ɾi/. Japanese アルバトロス /a.ɾɯ.ba.to.ɾo.sɯ/. Korean 신천옹 /ɕin.tɕʰʌn.oŋ/. Korean 알바트로스 /al.ba.tʰɯ.ɾo.sɯ/. Vietnamese hải âu lớn /haːj˨˩˦ ʔəw˧ ləːn˧˥/. Thai นกอัลบาทรอส /nok̚ ʔan.baːt̚.rɔːt̚/. Lao ນົກອານບາດຣອສ /nok̚ ʔaːn.baːt̚.ɾɔːt̚/. Khmer សត្វសមុទ្រ /sat samot/. Burmese အယ်လ်ဘာထရော့စ် /ɛl.ba.tʰə.ɾɔʔ/. Indonesian albatros /alˈba.tɾos/. Indonesian elang laut /ˈe.laŋ ˈla.ut/. Malay albatros /alˈba.tɾos/. Filipino albatros /alˈba.tɾos/. Cebuano albatros /alˈba.tɾos/. Javanese albatros /alˈba.tɾos/. Swahili albatrosi /al.baˈtɾo.si/. Swahili debe la bahari /ˈde.be la baˈha.ɾi/. Hausa albatros /al.baˈtɾos/. Zulu i-albatross /i.al.baˈtɾos/. Zulu unozulanyana /u.no.zu.laˈɲa.na/. Xhosa i-albatross /i.al.baˈtɾos/. Yoruba albatross /al.baˈtɾɔs/. Igbo albatross /al.baˈtɾɔs/. Somali albatros /al.baˈtɾos/. Amharic አልባትሮስ /al.baˈtɾos/. Oromo albatros /al.baˈtɾos/. Shona albatross /al.baˈtɾɔs/. Chichewa albatross /al.baˈtɾɔs/. Lingala albatros /al.baˈtɾos/. Kikongo albatros /al.baˈtɾos/. Wolof albatros /al.baˈtɾos/. Bambara albatros /al.baˈtɾos/. Fula albatros /al.baˈtɾos/. Sesotho albatross /al.baˈtɾɔs/. Tswana albatross /al.baˈtɾɔs/. Maori toroa /ˈto.ɾo.a/. Hawaiian ʻalbatros /ʔal.baˈtɾos/. Samoan albatross /al.baˈtɾos/. Tongan albatross /al.baˈtɾos/. Fijian albatross /al.baˈtɾos/.)
+- antr !verb=join.(English enter [ˈɛntər]. English penetrate [ˈpɛnətreɪt]. Spanish entrar [enˈtɾaɾ]. Spanish penetrar [peneˈtɾaɾ]. French entrer [ɑ̃tʁe]. French rentrer [ʁɑ̃tʁe]. French pénétrer [penetʁe]. Portuguese entrar [ẽˈtɾaʁ]. Portuguese penetrar [peneˈtɾaʁ]. Nigerian Pidgin enta [ˈɛnta]. Italian entrare [enˈtrare]. Italian penetrare [peneˈtrare]. Romanian a intra [inˈtra]. Malagasy miditra [miˈditrᵃ]. Hindi अंदर जाना [əndər dʒaːnaː]. Urdu اندر جانا [əndər dʒaːnaː]. Marathi आत जाणे [aːt dʒaːɳe]. Western Punjabi اندر جانا [ən̪dər]. Gujarati અંદર જવું [əndər dʒəʋũ])
+-- rtna !verb=leave.(a)
 
 }▲ a
 
@@ -214,7 +217,6 @@ time: no.
 -- jeyao !r=independent.(s)
 - b !v=become. =start. =begin.(Standard Arabic / بدأ / \[ˈbadaʔa\]. Egyptian Arabic / بدأ / \[ˈbadaʔ\]. Vietnamese / bắt đầu / \[ɓat˧˥ ɗəw˨˩\]. Sudanese Arabic / بدا / \[ˈbada\]. Lingala / kobanda / \[banda\]. Khmer / ចាប់ផ្តើម / \[cap pʰdaəm\]. Sinhala / පටන් ගන්නවා / \[paʈan\]. Kazakh / бастау / \[bɑsˈtɑw\]. Turkish / başlamak / \[baʃɫaˈmak\]. Levantine Arabic / بلّش / \[ˈballaʃ\]. Uzbek / boshlamoq / \[bɒʃlaˈmɒq\]. Azerbaijani / başlamaq / \[bɑʃlɑˈmɑx\]. English / begin / \[bɪˈɡɪn\]. German / beginnen / \[bəˈɡɪnən\]. Nigerian Pidgin / bigin / \[biˈɡin\]. Dutch / beginnen / \[bəˈɣɪnə(n)\]. Yoruba / bẹ̀rẹ̀ / \[bɛ̀rɛ̀\]. Somali / bilaabid / \[bilaːbid\]. Igbo / bido / \[bido\].)
 -- bnohuir = 꺼지다.(become + no + fire)
-- bmemb !v=join.(become + memebr)
 -- bsa = happen.(become + true)
 //-- biosa = conquer.
 -- bebi o!r=notice.(become + know. but pronunciation is changed for atached suffix)
@@ -279,6 +281,8 @@ time: no.
 - byoen = hospital.(korea 병원 (病院). china (bìngyuàn). vietname  (bệnh viện). japan  (びょういん))
 - bunaun !adj=brown.(Standard Arabic / بنّي / [ˈbunni]. Egyptian Arabic / بني / [ˈbunni]. Somali / bunni / [bunni]. English / brown / [braʊn]. French / brun / [bʁœ̃]. German / braun / [braʊn]. Nigerian Pidgin / braun / [braun]. Polish / brązowy / [brɔw̃ˈzɔvɨ]. Dutch / bruin / [brœyn]. Cebuano / brawon / [ˈbrawun]. Hindi / भूरा / [bʱuːraː]. Urdu / بھورا / [bʱuːraː]. Western Punjabi / بھورا / [pùːraː]. Gujarati / ભૂરું / [bʱuːrũ]. Bhojpuri / भूअर / [bʱuːər]. Maithili / भूरा / [bʱuːraː]. Hungarian / barna / [ˈbɒrnɒ]. Amharic / ቡናማ / [bunːama]. Oromo / bunaama / [bunaːma].)
 - yulan !verb=rain.(Hausa / ruwan sama / [rúwá]. Zulu / -na (imvula) / [imˈvula]. Lingala / kobeta mbula / [ˈmbula]. Tagalog / umulan / [uˈlan]. Malagasy / avy ny orana / [ˈuranə]. Cebuano / ulan / [uˈlan]. Mandarin Chinese / 下雨 / [ɕja˥˩ y˨˩].)
+- badusi !adj=evil. =wicked. =bad. =vicious.(Hindi दुष्ट [dʊʂʈ]. Bengali দুষ্ট [duʃʈo]. Marathi दुष्ट [duʂʈə]. Telugu దుష్ట [duʂʈa]. Gujarati દુષ્ટ [duʂʈə]. Kannada ದುಷ್ಟ [duʂʈa]. Odia ଦୁଷ୍ଟ [duʂʈɔ]. Malayalam ദുഷ്ട [duʂʈa]. Maithili दुष्ट [dʊʂʈ]. Dutch boos [boːs]. Nepali दुष्ट [dustʌ]. Assamese দুষ্ট [dusto]. Sinhala දුෂ්ට [duʃʈa]. English bad [bæd]. Hindi पापी [paːpiː]. Urdu بد [bəd]. Nigerian Pidgin bad [bad]. Persian بد [bæd]. Persian پلید [pæliːd]. Bhojpuri बाउर [baːur]. Min Nan 歹 [pʰãi]. Hakka 壞 [fai]. Pashto بد [bad]. Oromo badaa [baɗaː]. Standard Arabic شرير [ʃirriːr]. Hausa sharri [ʃarːi]. Persian شرور [ʃæruːr]. Pashto شریر [ʃariːr]. Somali shar leh [ʃar]. Azerbaijani şər [ʃæɾ]. Mandarin Chinese 邪恶 [ɕiɛ ɤ]. German schlecht [ʃlɛçt]. Turkish şer [ʃer]. Polish zły [zwɨ]. Dutch slecht [slɛxt]. Vietnamese xấu [səw]. Burmese ဆိုး [sʰó]. Japanese 悪い [waɾɯi])
+-- isudab !adj=kind.(a)
 
 }▲b
 
@@ -526,7 +530,6 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - goxg = announce.
 - glan = glad.(arab,germany,greek,english,spain,france,indonesia,tagalog, russia, swahili, turkiye)
 - gadi = angry.(arab, swahili)
--- idag = thank.(a)
 - galv = neck.(hindi, persia, turkiye)
 -- gaba = voice.(neck + sound)
 --- gabaz = pronounce.(voice + verb marker)
@@ -540,6 +543,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 - girl = gear.(global)
 - grn = gun.(global. nurf gun?)
 - gandox !verb= be touched. be moved.(korea 감동. china gǎndòng. vietname cảm động. japan かんどう)
+- geim !noun=game.(global)
 
 }▲g
 
@@ -557,7 +561,7 @@ data = data.(DoycisaEnglisaEspanisaHindiIndonesisaKoreasaNiponsaParsisaPilipinas
 
 ▲- h.proper noun
 
-- hoi !adj=cold.(mongol, igbo,russian)
+- salix !adj=cold.(English chilly [ˈtʃɪli]. Spanish gélido [ˈxeliðo]. Portuguese gélido [ˈʒɛlidu]. Turkish serin [seˈɾin]. Tamil சில்லென [tʃillena]. Italian gelido [ˈdʒɛlido]. Mandarin Chinese 凉 [liaŋ]. Vietnamese lạnh [laŋ]. Cantonese 冷 [laːŋ]. Cantonese 涼 [lœːŋ]. Hindi सर्द [sərd]. Urdu سرد [sərd]. Persian سرد [særd]. Uzbek salqin [salˈqin]. Kurdish (Kurmanji) sar [saːr]. Azerbaijani sərin [sæˈɾin]. Pashto سوړ [soɽ]. Standard Arabic بارد [baːrid]. Egyptian Arabic بارد [baːrid]. Egyptian Arabic برد [bard]. Swahili baridi [baˈridi]. Amharic ብርድ [bɨrd]. Levantine Arabic بارد [baːred]. Sudanese Arabic بارد [baːrid]. Spanish frío [ˈfɾio]. Spanish fresco [ˈfɾesko]. French froid [fʁwa]. French frais [fʁɛ]. Portuguese frio [ˈfɾiu]. Portuguese fresco [ˈfɾesku]. Italian freddo [ˈfreddo]. Italian fresco [ˈfresko]. Romanian frig [friɡ]. Japanese 寒い [samɯi]. Egyptian Arabic ساقع [saːʔiʕ]. Hausa sanyi [saɲi]. Levantine Arabic ساقع [saːʔeʕ]. Polish zimny [ˈʑimnɨ]. Telugu చల్లని [tʃallani]. Telugu చలి [tʃali]. Kannada ಚಳಿ [tʃaɭi]. Lingala malili [maˈlili]. English frigid [ˈfrɪdʒɪd])
 -- gola !adj=hot.(hindi, polish, urdu, bulgarian, persian,)
 - soti !r=sound.
 --- sonari = intrument.(music + tool)
@@ -753,7 +757,7 @@ Indonesisa Pilipinasa Rusisa Telugusa)
 - cu o!n=quantity of .
 -- mucu !r=population.(human + quantity)
 - litr n!r=A liter.(global)
-- l o!p1=the.(haiti creole??, french, italy, spain, portugal, catalunya, arab @ al?!?!?!?!?!?!?!?!!!!!!!?!!!?!)
+- l !adj=the.(haiti creole??, french, italy, spain, portugal, catalunya, arab @ al?!?!?!?!?!?!?!?!!!!!!!?!!!?!)
 -- ola !r=they.(turkiye, chezh, portugues, spainish, serbian, croatian,galysian, bengol, khajah, uzbek,)
 -- lma !r=he.(the + man)
 -- lni !r=she.(the + women)
@@ -932,7 +936,7 @@ Xhosa ikati /iˈka.ti/.)
 -- nico o!r=research.(intend + know)
 - ji o,o!p1= and .(swahili @ na)
 -- ijiu !r=we. =me and you.(me + and + you)
-- ini o!p1=this.(Tamil இது /ˈi.d̪u/. Telugu ఇది /ˈi.d̪i/. Kannada ಇದು /ˈi.d̪u/. Malayalam ഇത് /ˈi.t̪ɨ/. Sanskrit एषः /ˈeː.ʂɐh/Korean 이것 /i.ɡʌt̚/. Vietnamese này /naj˨˩/. Thai นี้ /niː˦˥/. Lao ນີ້ /niː˥˩/. Khmer នេះ /nih/. Indonesian ini /ˈi.ni/. Malay ini /ˈi.ni/. Javanese iki /ˈi.ki/. Cebuano kini /kiˈni/. Swahili hii /ˈhi.i/. Shona ichi /ˈi.tʃi/. Chichewa ichi /ˈi.tʃi/. Tongan ʻeni /ˈʔe.ni/)
+- nis o!p1=this.(Hindi यह [jəɦ]. Urdu یہ [jeː]. Punjabi ਇਹ [ɪh]. Nepali यो [jo]. Bengali এটি [eʈi]. English this [ðɪs]. Dutch dit [dɪt]. German dies [diːs]. Afrikaans hierdie [ˈɦiːrdi]. Portuguese isto [ˈiʃtu]. Persian این [in]. Thai นี้ [niː]. Lao ນີ້ [niː]. Khmer នេះ [nɛh]. Swahili hii [hii]. Yoruba eyi [èjí]. Burmese ဒီ [di]. Indonesian ini [ˈini]. Malay ini [ini]. Tagalog ito [iˈto]. Telugu ఇది [idi]. Kannada ಇದು [idu]. Malayalam ഇത് [itɯ̪]. Tamil இது [itɯ]. Cebuano kini [kiˈni]. Javanese iki [iki]. Sundanese ieu [iɤ]. Shona ichi [itʃi]. Malagasy ity [itʲ]. Korean 이것 [iɡʌ̹t̚])
 -- hiyo !r=here.(this + place marker)
 -- ihte !t=now.(this + time. seems not used lot, cuz the time is defautly now and must ditinguish for "l te"(the time or then))
 -- !adj=recent.(this + time + near)
@@ -1109,7 +1113,7 @@ Chichewa siyani /si.ja.ni/. Tsonga tshika /tʃʰi.ka. /Chinese 省略 /ʂɤŋ˨�
 - pep !r=lung.
 - pas o!r=pass by.(무언가를 통과하여 지나가다)
 - anuni !r=bird.(콩고(nuni), 줄루(in-yoni), 코사(in-taka)인도네시아·말레이(manuk), 하와이·마오리·사모아·통가·피지(manu), 자바(manuk))
-- ac = if.(불가리아어: ако (ako) [아코] 세르비아어: ако (ako) [아코] 크로아티아어: ako [아코] 마케도니아어: ако (ako) [아코] 슬로바키아어: ak [아크] [[[[se. around spain. not common but noise distinguishable.]]]]  [[[[ or.. yoruba d bi. bambara s ni. polar s si. many european s si. hebrew s im. myanmar. ]]]])
+- ac 3!=if. tt would be x3 if x1 is x2.(불가리아어: ако (ako) [아코] 세르비아어: ако (ako) [아코] 크로아티아어: ako [아코] 마케도니아어: ако (ako) [아코] 슬로바키아어: ak [아크] [[[[se. around spain. not common but noise distinguishable.]]]]  [[[[ or.. yoruba d bi. bambara s ni. polar s si. many european s si. hebrew s im. myanmar. ]]]])
 - pyes !r=foot.(spain, latin, german, hindi, italy)
 -- pitace = kick.(feet + attack)
 - pum !r=product.
@@ -1255,7 +1259,7 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 - colv n!r=short.(european,)
 -- vloc n!r=long.(a)
 --- vlodo = length.(long + degree marker)
-- r o,o,n!p2=by doing.(korean @ ~하여)
+- r !prep=by doing.(korean @ ~여)
 -- rnome !prep= without.(by doing + no + use)
 - suo !r=left.
 -- ous !r=right.(a)
@@ -1303,7 +1307,7 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 - sapi !adj= clean. =cleaned.
 -- ipas = dirty.
 - sis = system.
-- cac !prep=like. as in "he sleep 'like' bear".(slavic, rumania, arabic, hausa, swahili, piji, tagalog, uzbek, for subject. camo is best(west europe, middle east) but this word is used lot so it must be 3letters. and slavic is not many in this lang.)
+- cac !prep=like. as in "he sleep 'like' bear".(slavic, rumania, arabic, hausa, swahili, piji, tagalog, uzbek, for subject. camo is best(west europe, middle east) but this word is used lot so it must be 3letters. and slavic is not many in this lang.<in loglang, >)
 -- cacz = similar to. =be like.(like + verb marker)
 //- si = what.(veluil's 11111000)
 - saci = disease.(south east asian)
@@ -1373,7 +1377,6 @@ Xhosa ijuba /iˈdʒu.ɓa/. Swahili njiwa /ˈndʒi.wa/. Italian piccione /pitˈt�
 --- stbilr o!r=forgot.(stop + know +)
 --- styo o!r=lost.(stop + have)
 - rtu !r=tool.(a + tool marker)
--- nail !r=game.(enjoy + tool maker)
 -- masi !r=machine. =device. =apparatus.(머신 / 마신 / 마쉰: 영어(machine), 프랑스어(machine), 아랍어(ماكينة - mākīna / مكنة - makana), 페르시아어(ماشین - māshīn), 힌디어(मशीन - mashīn), 벵골어(মেশিন - meshin), 우르두어(مشین - mashīn), 태국어(แมชชีน - maetchin), 미얀마어(မက်ရှင်း - mat-shin), 스와힐리어(mashine), 하우사어(injin / mashin), 요루바어(ẹ̀rọ / mashíìnì), 일본어(マシン - mashin) 마시네 / 마히네 / 마시나: 독일어(Maschine), 네덜란드어(machine), 아프리칸스어(masjien), 덴마크어(maskine), 노르웨이어(maskin), 스웨덴어(maskin), 러시아어(машина - mashina), 우크라이나어(машина - mashina), 벨라루스어(машына - mashyna), 폴란드어(maszyna), 체코어(stroj / mašina), 슬로바키아어(stroj / mašina), 불가리아어(машина - mashina), 세르비아어(машина - mashina), 크로아티아어(mašina), 슬로베니아어(stroj / mašina), 루마니아어(mașină), 리투아니아어(mašina), 라트비아어(mašīna), 에스토니아어(masin), 핀란드어(kone / masiina), 조지아어(მანქანა - mankana), 카자흐어(мәшине - mäshine), 우즈베크어(mashina), 키르기스어(машина - mashina), 몽골어(машин - mashin) 마키나 / 마퀴나 / 메카니: 스페인어(máquina), 포르투갈어(máquina), 이탈리아어(macchina), 카탈루냐어(màquina), 갈리시아어(máquina), 바스크어(makina), 알바니아어(makinë), 그리스어(μηχανή - michaní), 튀르키예어(makine), 아제르바이잔어(maşın / mexanizm), 타갈로그어(makina), 세부아노어(makina), 말라가시어(milina / masinina), 케추아어(makina), 과라니어(mákina), 나바호어(béésh naalnishí / mákina) 메신 / 메스인: 인도네시아어(mesin), 말레이어(mesin), 자와어(mesin), 순다어(mesin))
 --- gurp !r=telephone.
 -- amuci !r=weapon.(china, korea, japan, English. arm. \[ɑːrm\]. Spanish. arma. \[ˈaɾma\]. French. arme. \[aʁm\]. Portuguese. arma. \[ˈaʁmɐ\]. Nigerian Pidgin. arms. \[ams\]. Tagalog. armas. \[ˈʔaɾmas\]. Italian. arma. \[ˈarma\]. Romanian. armă. \[ˈarmə\]. Cebuano. armas. \[ˈʔaɾmas\]. Greek. άρμα. \[ˈarma\]. Hindi. आयुध. \[aːjʊdʱ\]. Standard Arabic. عتاد. \[ʕataːd\]. Bengali. আয়ুধ. \[ajudʱ\]. Indonesian. alat perang. \[ˈalat pəˈraŋ\]. Telugu. ఆయుధం. \[aːjudʱam\]. Tamil. ஆயுதம். \[aːjudam\]. Thai. อาวุธ. \[ʔaːwút\]. Kannada. ಆಯುಧ. \[aːjudʱa\]. Malayalam. ആയുധം. \[aːjudʱam\]. Khmer. អាវុធ. \[ʔaːvut\]. Sinhala. ආයුධ. \[aːjudʱa\]. <bad word>)
@@ -1545,7 +1548,7 @@ yui o!=sole .(korean, korea, china. cuz other lang fucking even dont distinguish
 -- nes s!t=next.(europe)
 - zai v=draw.
 -- iaz = erase.(a)
-- saluda !noun= morning.(8~
+- saluda !noun= morning.(
 -- plan = lunch.(italian)
 -- adulas = night.(a)
 - zand = moon.

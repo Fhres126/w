@@ -386,6 +386,27 @@ details:not([open]) > summary {
   font-family: sans-serif;
   line-height: normal;
    }
+  .dict-btn {
+      position: static !important;
+   height: auto !important;
+   width: auto !important;
+   top: auto !important;
+  z-index: auto !important;
+
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0.5em 0.5em;
+  background: #444 !important;
+  color: #00ff88 !important;
+  border: none;
+  border-radius: 6px;
+  font-size: var(--fontsize);;
+  font-weight: 1000;
+  cursor: pointer;
+  font-family: sans-serif;
+  line-height: normal;
+  }
   /* ===== 테스트용 더미 광고 ===== */
 .ad-placeholder {
   position: relative;        /* ★ fixed 아님 → 스크롤과 함께 이동 */
@@ -863,7 +884,8 @@ oninput="speed_of_auto_scroll=this.value; update_autoscroll();">
   <pre>
 
 -- </pre>
-  <pre class="underlineclass">you can search words using this. https://fhres126.github.io/w/al_worddictionary.html</pre>
+  <pre class="underlineclass">you can search words using this. </pre><p></p>
+   <button class="dict-btn" onclick="window.open('https://fhres126.github.io/w/al_worddictionary.html', '_blank')">-- open word dictionary</button>
   <p></p>
   <pre class="stopsection">▲- before we begin</pre>
  </details>
